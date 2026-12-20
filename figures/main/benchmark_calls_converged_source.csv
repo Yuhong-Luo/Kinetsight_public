@@ -1,0 +1,84 @@
+group,case,method,x,converged,dft_calls,source,note
+kpoints,C-C coupling,KinetSight,111,True,16,data/ts_search/I/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,C-C coupling,KinetSight,331,True,14,data/ts_search/I/sweeps/EW10/331_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,C-C coupling,KinetSight,771,True,14,data/ts_search/I/sweeps/EW10/771_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,C-C coupling,KinetSight,991,True,13,data/ts_search/I/sweeps/EW10/991_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,C-C coupling,Original ML-NEB,111,True,64,evaluated_structures.traj,converged_output
+kpoints,C-C coupling,Original ML-NEB,331,True,75,evaluated_structures.traj,converged_output
+kpoints,C-C coupling,Original ML-NEB,771,True,72,evaluated_structures.traj,fmax=0.0452
+kpoints,C-C coupling,Original ML-NEB,991,True,68,data/ts_search/I/sweeps/MLNEB/991/evaluated_structures.traj,job 150061; fmax=0.044516
+kpoints,C-C coupling,ASE CI-NEB,111,True,420,60_BFGS_x_7_images,fmax=0.041632
+kpoints,Cu migration,KinetSight,111,True,7,data/ts_search/II/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,Cu migration,KinetSight,331,True,7,data/ts_search/II/sweeps/EW10/331_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,Cu migration,KinetSight,771,True,7,data/ts_search/II/sweeps/EW10/771_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,Cu migration,KinetSight,991,True,7,data/ts_search/II/sweeps/EW10/991_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,Cu migration,Original ML-NEB,111,True,65,evaluated_structures.traj,converged_output
+kpoints,Cu migration,Original ML-NEB,331,True,60,evaluated_structures.traj,converged_output
+kpoints,Cu migration,Original ML-NEB,771,True,59,evaluated_structures.traj,converged_output
+kpoints,Cu migration,Original ML-NEB,991,True,63,data/ts_search/II/sweeps/MLNEB/991/evaluated_structures.traj,job 130698; fmax=0.041278
+kpoints,Cu migration,ASE CI-NEB,111,True,301,43_BFGS_x_7_images,fmax=0.049113
+kpoints,NiCu CH activation,KinetSight,111,True,17,data/ts_search/III/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,NiCu CH activation,KinetSight,331,True,20,data/ts_search/III/sweeps/EW10/331_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,NiCu CH activation,KinetSight,771,True,17,data/ts_search/III/sweeps/EW10/771_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,NiCu CH activation,KinetSight,991,True,17,data/ts_search/III/sweeps/EW10/991_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,NiCu CH activation,Original ML-NEB,111,True,73,evaluated_structures.traj,converged_output
+kpoints,NiCu CH activation,Original ML-NEB,331,True,82,evaluated_structures.traj,converged_output
+kpoints,NiCu CH activation,Original ML-NEB,991,True,98,evaluated_structures.traj,converged_output
+kpoints,NiCu CH activation,ASE CI-NEB,111,True,1827,261_BFGS_x_7_images,fmax=0.047032
+kpoints,RhCu coupling,KinetSight,111,True,21,data/ts_search/IV/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,RhCu coupling,KinetSight,331,True,14,data/ts_search/IV/sweeps/EW10/331_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,RhCu coupling,KinetSight,771,True,14,data/ts_search/IV/sweeps/EW10/771_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,RhCu coupling,KinetSight,991,True,14,data/ts_search/IV/sweeps/EW10/991_n9/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+kpoints,RhCu coupling,Original ML-NEB,111,True,80,evaluated_structures.traj,converged_output
+kpoints,RhCu coupling,Original ML-NEB,331,True,56,evaluated_structures.traj,converged_output
+kpoints,RhCu coupling,Original ML-NEB,771,True,57,evaluated_structures.traj,converged_output
+kpoints,RhCu coupling,Original ML-NEB,991,True,57,evaluated_structures.traj,converged_output
+kpoints,RhCu coupling,ASE CI-NEB,111,True,2002,286_BFGS_x_7_images,fmax=0.048816
+images,C-C coupling,KinetSight,7,True,18,data/ts_search/I/sweeps/EW10/111_n7/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,C-C coupling,KinetSight,9,True,16,data/ts_search/I/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,C-C coupling,KinetSight,15,True,16,data/ts_search/I/sweeps/EW10/111_n15/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,C-C coupling,KinetSight,23,True,17,data/ts_search/I/sweeps/EW10/111_n23/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,C-C coupling,Original ML-NEB,7,True,69,evaluated_structures.traj,converged_output
+images,C-C coupling,Original ML-NEB,9,True,64,evaluated_structures.traj,converged_output
+images,C-C coupling,Original ML-NEB,15,True,76,evaluated_structures.traj,converged_output
+images,C-C coupling,Original ML-NEB,23,True,87,evaluated_structures.traj,converged_output
+images,C-C coupling,ASE CI-NEB,9,True,420,60_BFGS_x_7_images,fmax=0.041632
+images,C-C coupling,ASE CI-NEB,7,True,345,69_BFGS_x_5_images,fmax=0.037817
+images,Cu migration,KinetSight,7,True,7,data/ts_search/II/sweeps/EW10/111_n7/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,Cu migration,KinetSight,9,True,7,data/ts_search/II/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,Cu migration,KinetSight,15,True,7,data/ts_search/II/sweeps/EW10/111_n15/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,Cu migration,KinetSight,23,True,7,data/ts_search/II/sweeps/EW10/111_n23/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,Cu migration,Original ML-NEB,7,True,53,evaluated_structures.traj,converged_output
+images,Cu migration,Original ML-NEB,9,True,65,evaluated_structures.traj,converged_output
+images,Cu migration,Original ML-NEB,15,True,55,evaluated_structures.traj,converged_output
+images,Cu migration,Original ML-NEB,23,True,52,evaluated_structures.traj,converged_output
+images,Cu migration,ASE CI-NEB,7,True,235,47_BFGS_x_5_images,fmax=0.049474
+images,Cu migration,ASE CI-NEB,9,True,301,43_BFGS_x_7_images,fmax=0.049113
+images,Cu migration,ASE CI-NEB,15,True,520,40_BFGS_x_13_images,fmax=0.048431
+images,NiCu CH activation,KinetSight,9,True,17,data/ts_search/III/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,NiCu CH activation,KinetSight,7,True,19,data/ts_search/III/sweeps/EW10/111_n7/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,NiCu CH activation,KinetSight,15,True,31,data/ts_search/III/sweeps/EW10/111_n15/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,NiCu CH activation,Original ML-NEB,7,True,84,evaluated_structures.traj,converged_output
+images,NiCu CH activation,Original ML-NEB,9,True,73,evaluated_structures.traj,converged_output
+images,NiCu CH activation,Original ML-NEB,15,True,98,evaluated_structures.traj,converged_output
+images,NiCu CH activation,Original ML-NEB,23,True,96,evaluated_structures.traj,converged_output
+images,NiCu CH activation,ASE CI-NEB,7,True,1105,221_BFGS_x_5_images,fmax=0.034362
+images,NiCu CH activation,ASE CI-NEB,9,True,1827,261_BFGS_x_7_images,fmax=0.047032
+images,NiCu CH activation,ASE CI-NEB,15,True,3107,239_BFGS_x_13_images,fmax=0.049908
+images,RhCu coupling,KinetSight,7,True,81,data/ts_search/IV/sweeps/EW10/111_n7/training_set.traj,EW-CI-NEB; 10x spring range; converged
+images,RhCu coupling,KinetSight,9,True,21,data/ts_search/IV/EW10/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,RhCu coupling,KinetSight,15,True,27,data/ts_search/IV/sweeps/EW10/111_n15/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,RhCu coupling,KinetSight,23,True,36,data/ts_search/IV/sweeps/EW10/111_n23/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,RhCu coupling,Original ML-NEB,7,True,86,evaluated_structures.traj,converged_output
+images,RhCu coupling,Original ML-NEB,9,True,80,evaluated_structures.traj,converged_output
+images,RhCu coupling,Original ML-NEB,15,True,97,evaluated_structures.traj,converged_output
+images,RhCu coupling,Original ML-NEB,23,True,103,evaluated_structures.traj,converged_output
+images,RhCu coupling,ASE CI-NEB,9,True,2002,286_BFGS_x_7_images,fmax=0.048816
+images,NiCu CH activation,KinetSight,23,True,21,data/ts_search/III/sweeps/EW10/111_n23/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
+images,C-C coupling,ASE CI-NEB,15,True,767,data/ts_search/I/sweeps/direct/15/ase-cineb.log,fmax=0.042722; 59 BFGS rows x 13 moving images
+images,Cu migration,ASE CI-NEB,23,True,1218,data/ts_search/II/sweeps/direct/23/ase-cineb.log,fmax=0.045430; 58 BFGS rows x 21 moving images
+images,NiCu CH activation,ASE CI-NEB,23,True,7371,data/ts_search/III/sweeps/direct/23/ase-cineb.log,fmax=0.040443; 351 BFGS rows x 21 moving images
+images,RhCu coupling,ASE CI-NEB,15,True,11011,data/ts_search/IV/sweeps/direct/15/ase-cineb.log,fmax=0.043705; 847 BFGS rows x 13 moving images
+images,C-C coupling,ASE CI-NEB,23,True,1470,data/ts_search/I/sweeps/direct/23/ase-cineb.log,fmax=0.049381; 70 BFGS rows x 21 moving images
+images,RhCu coupling,ASE CI-NEB,7,True,265,data/ts_search/IV/sweeps/direct/7/ase-cineb.log,fmax=0.038330; 53 BFGS rows x 5 moving images
+images,RhCu coupling,ASE CI-NEB,23,True,9891,data/ts_search/IV/sweeps/direct/23/ase-cineb.log,fmax=0.043571; 471 BFGS rows x 21 moving images

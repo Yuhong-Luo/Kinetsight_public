@@ -1,0 +1,17 @@
+No.,System,Start,"DFT calls, VASP-CG","DFT calls, MLP–GP CG","fmax, VASP-CG (eV Å−1)","fmax, MLP–GP CG (eV Å−1)",ΔE (meV)
+1,Graphene monovacancy,original,49,30,0.025,0.029,+1.0
+,,MACE,44,31,0.028,0.030,−0.3
+2,Epoxide on graphene,original,50,66,0.026,0.030,+5.9
+,,MACE,44,28,0.018,0.025,+0.7
+3,SrTiO3 with O vacancy,original,14,10,0.013,0.018,−122.0a
+,,MACE,6,3,0.023,0.011,−122.1a
+4,"CsPbBr3, tilted",original,43,10,0.025,0.021,+8.3a
+,,MACE,3,1,0.029,0.017,+14.8a
+5,CO2/Cu(100),original,240,99,0.025,0.026,+8.4
+,,MACE,41,6,0.024,0.029,−0.4
+6,Benzene/Ag(111),original,30,4,0.029,0.013,−9.4
+,,MACE,47,17,0.029,0.020,+0.0
+7,Thiophene/MoS2,original,59,25,0.029,0.026,+0.8
+,,MACE,26,16,0.022,0.014,+0.0
+8,CH3 + CH/Cu(111),original,216,138,0.016,0.024,+1.0
+,,MACE,47,6,0.019,0.030,+2.7

@@ -1,0 +1,19 @@
+[
+  {
+    "dft_step": 0,
+    "true_energy": -128.62203918,
+    "true_fmax": 0.01733841832463388,
+    "reason": "initial",
+    "mode": "path_repair",
+    "surrogate_optimizer": "cg",
+    "acceptance_policy": "energy_armijo",
+    "energy_kind": "TOTEN",
+    "dft_calls": 1,
+    "geometry_queries": 1,
+    "vasp_runs": 1,
+    "charge_single_points": 0,
+    "ionic_force_evaluations": 1,
+    "converged": true,
+    "final_best_fmax": 0.01733841832463388
+  }
+]

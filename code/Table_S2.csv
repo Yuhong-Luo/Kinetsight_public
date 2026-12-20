@@ -1,0 +1,11 @@
+Name in the code,Score that is maximized
+ucb,E + κu
+"ucb_squared, ucb_power","E + κu², E + κuγ"
+gp_ucb,E + C[ln(t + 1)/n]1/2 u
+uncertainty_parity,"as Eq. S7, alternating between u and E + u below the threshold"
+residual_then_ucb,"|E − EMLP| above the threshold, E + u below it"
+"multi_objective, multiplicative","weighted sum or product of E, u and the energy slope"
+"position_weighted, local_max",E + κu with additional weight near energy maxima
+"residual_risk_ucb, force_bottleneck_ucb",Ẽ + κũ + λ × (scaled curvature or slope)
+unc_adaptive_ucb,E + κu with κ adapted to recent uncertainties
+ts_kg,expected reduction of variance at the probable transition state

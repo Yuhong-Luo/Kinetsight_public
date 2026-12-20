@@ -1,0 +1,17 @@
+k_mesh,start,method,dft_calls,final_fmax_ev_a,final_energy_ev,converged,potcar_group,functional,source_directory
+1x1x1,Original,VASP-CG,74,0.018101,-63.300556,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k1/original
+1x1x1,MACE-preoptimized,VASP-CG,207,0.017845,-63.482446,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k1/mace
+3x3x1,Original,VASP-CG,216,0.016112,-69.197818,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/VASP_CG/12_ch3_ch_cu_k3/original
+3x3x1,MACE-preoptimized,VASP-CG,47,0.018602,-68.990503,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/VASP_CG/12_ch3_ch_cu_k3/mace
+7x7x1,Original,VASP-CG,222,0.017920,-69.302503,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k7/original
+7x7x1,MACE-preoptimized,VASP-CG,69,0.019336,-69.090603,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k7/mace
+9x9x1,Original,VASP-CG,250,0.014394,-69.304693,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k9/original
+9x9x1,MACE-preoptimized,VASP-CG,56,0.016929,-69.093703,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/VASP_CG/k9/mace
+3x3x1,Original,MLP-GP CG,138,0.023687,-69.196827,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/mlp_gp_cg_runs/12_ch3_ch_cu_k3/original
+3x3x1,MACE-preoptimized,MLP-GP CG,6,0.029562,-68.987802,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/mlp_gp_cg_runs/12_ch3_ch_cu_k3/mace
+1x1x1,Original,MLP-GP CG,79,0.023944,-63.300096,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k1/original
+1x1x1,MACE-preoptimized,MLP-GP CG,81,0.027715,-63.167673,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k1/mace
+7x7x1,Original,MLP-GP CG,163,0.025047,-69.299793,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k7/original_cont1
+7x7x1,MACE-preoptimized,MLP-GP CG,5,0.020627,-69.087764,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k7/mace
+9x9x1,Original,MLP-GP CG,108,0.016302,-69.301469,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k9/original_cont2
+9x9x1,MACE-preoptimized,MLP-GP CG,8,0.024815,-69.093383,True,Cu_22Jun2005,optB86b-vdW,data/geometry_optimization/kmesh/MLP_GP_CG/12_rhcu_saa_k9/mace

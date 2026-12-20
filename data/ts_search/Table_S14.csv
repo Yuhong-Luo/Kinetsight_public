@@ -1,0 +1,5 @@
+Reaction,"DFT calls, off / on","SCF steps, off / on","Steps per call, off / on",Change per call,"Wall time (s), off / on",Change in wall time
+I,13 / 13,1662 / 1161,127.8 / 89.3,−30%,8666 / 6446,−26%
+II,5 / 5,497 / 311,99.4 / 62.2,−37%,9309 / 5645,−39%
+III,18 / 18,657 / 551,36.5 / 30.6,−16%,10845 / 12382,+14%
+IV,18 / 21,590 / 607,32.8 / 28.9,−12%,6213 / 6924,+11%

@@ -1,0 +1,32 @@
+[
+  {
+    "ase_step": 0,
+    "dft_calls": 1,
+    "energy": -128.63578771,
+    "true_fmax": 0.031084324683029546
+  },
+  {
+    "ase_step": 1,
+    "dft_calls": 2,
+    "energy": -128.63585,
+    "true_fmax": 0.0317262190151931
+  },
+  {
+    "ase_step": 2,
+    "dft_calls": 3,
+    "energy": -128.63597459,
+    "true_fmax": 0.03381304084225493
+  },
+  {
+    "ase_step": 3,
+    "dft_calls": 4,
+    "energy": -128.6361574,
+    "true_fmax": 0.0322144703510705
+  },
+  {
+    "ase_step": 4,
+    "dft_calls": 5,
+    "energy": -128.63639265,
+    "true_fmax": 0.0294936509438896
+  }
+]

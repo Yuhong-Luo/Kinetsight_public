@@ -1,0 +1,7 @@
+No.,System,Start,VASP-CG,FIRE,MLP–GP CG
+5,CO2/Cu(100),original,240,80,99
+,,MACE,41,29,6
+6,Benzene/Ag(111),original,30,22,4
+,,MACE,47,21,17
+7,Thiophene/MoS2,original,59,69,25
+,,MACE,26,28,16

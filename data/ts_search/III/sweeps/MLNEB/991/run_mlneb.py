@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Original ML-NEB run for Ni coupling, KPOINT=991."""
+
+from __future__ import annotations
+
+import copy
+from pathlib import Path
+import sys
+
+import matplotlib
+matplotlib.use("Agg")
+
+from ase.calculators.vasp import Vasp
+from catlearn.optimize.mlneb import MLNEB
+from catlearn.optimize.tools import plotneb
+
+
+sys.stdout.reconfigure(line_buffering=True)
+sys.stderr.reconfigure(line_buffering=True)
+
+for stale in (
+    "evaluated_structures.traj",
+    "results_neb.csv",
+    "results_neb_interpolation.csv",
+    "last_predicted_path.traj",
+    "all_predicted_paths.traj",
+    "ML-NEB.traj",
+    "MLNEB.pdf",
+):
+    Path(stale).unlink(missing_ok=True)
+
+ase_calculator = Vasp(
+    command=None,
+    encut=400,
+    xc="optB86b-vdw",
+    ldipol=True,
+    idipol=3,
+    lwave=False,
+    lcharg=False,
+    ismear=1,
+    sigma=0.1,
+    algo="Fast",
+    ediffg=-0.02,
+    ediff=1e-5,
+    prec="Accurate",
+    ispin=1,
+    nelm=300,
+    lreal="Auto",
+    lasph=True,
+    npar=2,
+
+    kpts=(9, 9, 1),
+    nsw=0,
+    ibrion=-1,
+)
+
+neb = MLNEB(
+    start="initial.traj",
+    end="final.traj",
+    ase_calc=copy.deepcopy(ase_calculator),
+    n_images=9,
+    interpolation="idpp",
+    mic=True,
+)
+
+neb.run(fmax=0.05, trajectory="ML-NEB.traj")
+plotneb(trajectory="ML-NEB.traj", view_path=False)

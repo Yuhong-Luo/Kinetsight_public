@@ -1,0 +1,9 @@
+Reaction,Method,Predicted Ea (eV),DFT at same structure (eV),Surrogate error (meV),Structure error (meV),DFT fmax (eV Å−1),Projected coordinate
+I,KinetSight,0.7974,0.8016,−4.2,+6.8,0.044,0.574
+I,ML-NEB,0.8027,0.8030,−0.3,+8.2,0.043,0.579
+II,KinetSight,0.5175,0.5095,+8.0,+1.0,0.030,0.576
+II,ML-NEB,0.5142,0.5169,−2.8,+8.5,0.047,0.576
+III,KinetSight,1.0972,1.0999,−2.7,+2.5,0.041,0.277
+III,ML-NEB,1.1943,1.1923,+2.0,+94.9,0.045,0.526
+IV,KinetSight,0.5323,0.5304,+1.9,+1.9,0.021,0.193
+IV,ML-NEB,0.5326,0.5323,+0.3,+3.7,0.045,0.203

@@ -1,0 +1,5 @@
+KPOINTS 1x1x1
+0
+Monkhorst-Pack
+1 1 1
+0 0 0

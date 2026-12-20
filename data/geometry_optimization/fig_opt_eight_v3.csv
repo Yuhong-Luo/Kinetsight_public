@@ -1,0 +1,33 @@
+system,label,source_key,start,method,dft_calls,final_energy_eV,signed_delta_eV,absolute_delta,unit,different_settings
+1,Graphene monovacancy,01,Original start,VASP-CG,49,-647.22711,0.00000,0.00000,meV,False
+1,Graphene monovacancy,01,Original start,MLP–GP CG,30,-647.22611389,0.00099611,0.99611000,meV,False
+2,Epoxide on graphene,02,Original start,VASP-CG,50,-465.05089,0.00000,0.00000,meV,False
+2,Epoxide on graphene,02,Original start,MLP–GP CG,66,-465.04499581,0.00589419,5.89419000,meV,False
+3,SrTiO₃ oxygen vacancy,03,Original start,VASP-CG,14,-310.64716,0.00000,0.00000,meV,True
+3,SrTiO₃ oxygen vacancy,03,Original start,MLP–GP CG,10,-310.76911118,-0.12195118,121.95118000,meV,True
+4,CsPbBr₃ tilt,05,Original start,VASP-CG,43,-128.63244,0.00000,0.00000,meV,True
+4,CsPbBr₃ tilt,05,Original start,MLP–GP CG,10,-128.62413508,0.00830492,8.30492000,meV,True
+5,CO₂ on Cu(100),06,Original start,VASP-CG,240,-242.39048,0.00000,0.00000,meV,False
+5,CO₂ on Cu(100),06,Original start,MLP–GP CG,99,-242.38209232,0.00838768,8.38768000,meV,False
+6,Benzene on Ag(111),13,Original start,VASP-CG,30,-39.643916,0.000000,0.000000,meV,False
+6,Benzene on Ag(111),13,Original start,MLP–GP CG,4,-39.65327371,-0.00935771,9.35771000,meV,False
+7,Thiophene on MoS₂,17,Original start,VASP-CG,59,-279.59239,0.00000,0.00000,meV,False
+7,Thiophene on MoS₂,17,Original start,MLP–GP CG,25,-279.59156495,0.00082505,0.82505000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,Original start,VASP-CG,216,-69.197818,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,Original start,MLP–GP CG,138,-69.196827,0.000991,0.991000,meV,False
+1,Graphene monovacancy,01,MACE-preoptimised start,VASP-CG,44,-647.22703,0.00000,0.00000,meV,False
+1,Graphene monovacancy,01,MACE-preoptimised start,MLP–GP CG,31,-647.22728346,-0.00025346,0.25346000,meV,False
+2,Epoxide on graphene,02,MACE-preoptimised start,VASP-CG,44,-465.05176,0.00000,0.00000,meV,False
+2,Epoxide on graphene,02,MACE-preoptimised start,MLP–GP CG,28,-465.05109004,0.00066996,0.66996000,meV,False
+3,SrTiO₃ oxygen vacancy,03,MACE-preoptimised start,VASP-CG,6,-310.647,0.000,0.000,meV,True
+3,SrTiO₃ oxygen vacancy,03,MACE-preoptimised start,MLP–GP CG,3,-310.76909582,-0.12209582,122.09582000,meV,True
+4,CsPbBr₃ tilt,05,MACE-preoptimised start,VASP-CG,3,-128.63688,0.00000,0.00000,meV,True
+4,CsPbBr₃ tilt,05,MACE-preoptimised start,MLP–GP CG,1,-128.62203918,0.01484082,14.84082000,meV,True
+5,CO₂ on Cu(100),06,MACE-preoptimised start,VASP-CG,41,-242.38324,0.00000,0.00000,meV,False
+5,CO₂ on Cu(100),06,MACE-preoptimised start,MLP–GP CG,6,-242.38368183,-0.00044183,0.44183000,meV,False
+6,Benzene on Ag(111),13,MACE-preoptimised start,VASP-CG,47,-39.652014,0.000000,0.000000,meV,False
+6,Benzene on Ag(111),13,MACE-preoptimised start,MLP–GP CG,17,-39.65200303,0.00001097,0.01097000,meV,False
+7,Thiophene on MoS₂,17,MACE-preoptimised start,VASP-CG,26,-279.59306,0.00000,0.00000,meV,False
+7,Thiophene on MoS₂,17,MACE-preoptimised start,MLP–GP CG,16,-279.59305768,0.00000232,0.00232000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,MACE-preoptimised start,VASP-CG,47,-68.990503,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,MACE-preoptimised start,MLP–GP CG,6,-68.987802,0.002701,2.701000,meV,False

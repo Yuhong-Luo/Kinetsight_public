@@ -1,0 +1,966 @@
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-07-04 03:45:18 |             0.000000|             0.000000|      0.000000|      0.000000|  0.009488|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+================================================================================
+ML-NEB run() configuration
+================================================================================
+  Acquisition function     : uncertainty_then_ucb
+      └─ rule              : argmax(uncertainty) until max(uncertainty) < unc_convergence; then argmax(E + uncertainty).
+  Convergence (real fmax)  : 0.05 eV/A
+  Convergence (path 2s)    : 0.05 eV
+  Max BO iterations        : unlimited
+  Inner ML steps (ml_steps): 750
+  MDMin dt                 : 0.025
+  Sequential mode          : False
+  full_output (per-MDMin)  : False
+  Number of images         : 9
+  Spring constant          : 1.3711055240774628
+  Initial path distance    : 4.255477 A
+  Endpoint energies        : E_initial=-3.658854  E_final=-3.721390
+  Constraint mask          : 141 free DOF indices
+  GP eval_gradients flag   : True
+  GP grad-aug covariance   : YES (RBFKernelGrad / MultitaskGaussianLikelihood)
+  GP force evaluation      : analytic
+  GP hyperparameter opt    : scipy_lbfgsb
+  GP optimizer max iter    : None
+  Early stoppers           :
+      └─ max_uncertainty (max_step=0.25, rollback=ON)
+      └─ energy_above_max (margin=0.2, rollback=ON)
+================================================================================
+[CHGCAR] no matching wavefunction found, running fresh SCF
+[CHGCAR] saved new wavefunction to saved_wavefunctions
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-07-04 06:42:08 |             0.000000|             0.000000|      0.000000|      0.000000|  0.009488|
+| ML-NEB |     1| 2026-07-04 06:42:08 |             0.000000|             0.000000|      0.000000|      0.000000|  3.837687|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+[hb 06:42:08  +   0.00s / iter     0.00s / run 10610.23s] BO iter 2: START (n_train=3)
+[hb 06:42:08  +   0.00s / iter     0.00s / run 10610.23s] BO iter 2: GP training started (n_train=3, d_free=141)
+
+
+Training a Gaussian process...
+Number of training points: 3
+Gaussian process trained.
+[hb 06:42:10  +   1.77s / iter     1.77s / run 10612.00s] BO iter 2: GP training DONE
+[hb 06:42:10  +   0.01s / iter     1.78s / run 10612.01s] BO iter 2: inner cycle 0/2 building NEB images (n_images=9)
+[hb 06:42:10  +   0.00s / iter     1.78s / run 10612.01s] BO iter 2: cycle 0 computing initial-path GP energies+forces (9 images)
+[hb 06:42:25  +  15.23s / iter    17.00s / run 10627.24s] BO iter 2: cycle 0 initial-path unc_max=0.0216 (threshold=0.2500)
+[hb 06:42:25  +   0.01s / iter    17.01s / run 10627.24s] BO iter 2 cycle 0 MDMin step 1/750 starting (unc_max=0.0216)
+[hb 06:42:40  +  15.20s / iter    32.22s / run 10642.45s] BO iter 2 cycle 0 MDMin step 1 done in 7.67s  unc_max=0.0216 e_max=-459.9276 max_target=-3.6589
+[hb 06:42:40  +   0.01s / iter    32.22s / run 10642.45s] BO iter 2 cycle 0 MDMin step 2/750 starting (unc_max=0.0216)
+[hb 06:42:55  +  15.13s / iter    47.36s / run 10657.59s] BO iter 2 cycle 0 MDMin step 2 done in 7.59s  unc_max=0.0216 e_max=-459.9938 max_target=-3.6589
+[hb 06:42:55  +   0.01s / iter    47.36s / run 10657.59s] BO iter 2 cycle 0 MDMin step 3/750 starting (unc_max=0.0216)
+[hb 06:43:11  +  15.20s / iter    62.56s / run 10672.79s] BO iter 2 cycle 0 MDMin step 3 done in 7.60s  unc_max=0.0216 e_max=-460.0968 max_target=-3.6589
+[hb 06:43:11  +   0.01s / iter    62.56s / run 10672.79s] BO iter 2 cycle 0 MDMin step 4/750 starting (unc_max=0.0216)
+[hb 06:43:26  +  15.14s / iter    77.70s / run 10687.93s] BO iter 2 cycle 0 MDMin step 4 done in 7.59s  unc_max=0.0217 e_max=-460.2272 max_target=-3.6589
+[hb 06:43:26  +   0.01s / iter    77.71s / run 10687.94s] BO iter 2 cycle 0 MDMin step 5/750 starting (unc_max=0.0217)
+[hb 06:43:41  +  15.12s / iter    92.83s / run 10703.06s] BO iter 2 cycle 0 MDMin step 5 done in 7.59s  unc_max=0.0218 e_max=-460.3737 max_target=-3.6589
+[hb 06:43:41  +   0.01s / iter    92.83s / run 10703.06s] BO iter 2 cycle 0 MDMin step 6/750 starting (unc_max=0.0218)
+[hb 06:43:56  +  15.10s / iter   107.93s / run 10718.17s] BO iter 2 cycle 0 MDMin step 6 done in 7.57s  unc_max=0.0221 e_max=-460.5251 max_target=-3.6589
+[hb 06:43:56  +   0.01s / iter   107.94s / run 10718.17s] BO iter 2 cycle 0 MDMin step 7/750 starting (unc_max=0.0221)
+[hb 06:44:11  +  15.14s / iter   123.08s / run 10733.31s] BO iter 2 cycle 0 MDMin step 7 done in 7.58s  unc_max=0.0225 e_max=-460.6714 max_target=-3.6589
+[hb 06:44:11  +   0.01s / iter   123.09s / run 10733.32s] BO iter 2 cycle 0 MDMin step 8/750 starting (unc_max=0.0225)
+[hb 06:44:26  +  15.13s / iter   138.22s / run 10748.45s] BO iter 2 cycle 0 MDMin step 8 done in 7.60s  unc_max=0.0230 e_max=-460.8049 max_target=-3.6589
+[hb 06:44:26  +   0.01s / iter   138.23s / run 10748.46s] BO iter 2 cycle 0 MDMin step 9/750 starting (unc_max=0.0230)
+[hb 06:44:41  +  15.13s / iter   153.36s / run 10763.59s] BO iter 2 cycle 0 MDMin step 9 done in 7.59s  unc_max=0.0239 e_max=-460.9207 max_target=-3.6589
+[hb 06:44:41  +   0.01s / iter   153.36s / run 10763.59s] BO iter 2 cycle 0 MDMin step 10/750 starting (unc_max=0.0239)
+[hb 06:44:57  +  15.11s / iter   168.47s / run 10778.70s] BO iter 2 cycle 0 MDMin step 10 done in 7.57s  unc_max=0.0249 e_max=-461.0164 max_target=-3.6589
+[hb 06:44:57  +   0.01s / iter   168.47s / run 10778.70s] BO iter 2 cycle 0 MDMin step 11/750 starting (unc_max=0.0249)
+[hb 06:45:12  +  15.09s / iter   183.57s / run 10793.80s] BO iter 2 cycle 0 MDMin step 11 done in 7.57s  unc_max=0.0269 e_max=-461.0931 max_target=-3.6589
+[hb 06:45:12  +   0.01s / iter   183.57s / run 10793.81s] BO iter 2 cycle 0 MDMin step 12/750 starting (unc_max=0.0269)
+[hb 06:45:27  +  15.13s / iter   198.70s / run 10808.94s] BO iter 2 cycle 0 MDMin step 12 done in 7.59s  unc_max=0.0291 e_max=-461.1535 max_target=-3.6589
+[hb 06:45:27  +   0.01s / iter   198.71s / run 10808.94s] BO iter 2 cycle 0 MDMin step 13/750 starting (unc_max=0.0291)
+[hb 06:45:42  +  15.14s / iter   213.85s / run 10824.08s] BO iter 2 cycle 0 MDMin step 13 done in 7.61s  unc_max=0.0313 e_max=-461.2010 max_target=-3.6589
+[hb 06:45:42  +   0.01s / iter   213.86s / run 10824.09s] BO iter 2 cycle 0 MDMin step 14/750 starting (unc_max=0.0313)
+[hb 06:45:57  +  15.18s / iter   229.04s / run 10839.27s] BO iter 2 cycle 0 MDMin step 14 done in 7.59s  unc_max=0.0335 e_max=-461.2395 max_target=-3.6589
+[hb 06:45:57  +   0.01s / iter   229.04s / run 10839.27s] BO iter 2 cycle 0 MDMin step 15/750 starting (unc_max=0.0335)
+[hb 06:46:12  +  15.20s / iter   244.24s / run 10854.47s] BO iter 2 cycle 0 MDMin step 15 done in 7.61s  unc_max=0.0356 e_max=-461.2709 max_target=-3.6589
+[hb 06:46:12  +   0.01s / iter   244.25s / run 10854.48s] BO iter 2 cycle 0 MDMin step 16/750 starting (unc_max=0.0356)
+[hb 06:46:28  +  15.15s / iter   259.40s / run 10869.63s] BO iter 2 cycle 0 MDMin step 16 done in 7.60s  unc_max=0.0377 e_max=-461.2971 max_target=-3.6589
+[hb 06:46:28  +   0.01s / iter   259.40s / run 10869.63s] BO iter 2 cycle 0 MDMin step 17/750 starting (unc_max=0.0377)
+[hb 06:46:43  +  15.16s / iter   274.57s / run 10884.80s] BO iter 2 cycle 0 MDMin step 17 done in 7.61s  unc_max=0.0399 e_max=-461.3187 max_target=-3.6589
+[hb 06:46:43  +   0.01s / iter   274.57s / run 10884.80s] BO iter 2 cycle 0 MDMin step 18/750 starting (unc_max=0.0399)
+[hb 06:46:58  +  15.20s / iter   289.78s / run 10900.01s] BO iter 2 cycle 0 MDMin step 18 done in 7.62s  unc_max=0.0421 e_max=-461.3369 max_target=-3.6589
+[hb 06:46:58  +   0.01s / iter   289.78s / run 10900.01s] BO iter 2 cycle 0 MDMin step 19/750 starting (unc_max=0.0421)
+[hb 06:47:13  +  15.33s / iter   305.12s / run 10915.35s] BO iter 2 cycle 0 MDMin step 19 done in 7.69s  unc_max=0.0442 e_max=-461.3522 max_target=-3.6589
+[hb 06:47:13  +   0.01s / iter   305.12s / run 10915.35s] BO iter 2 cycle 0 MDMin step 20/750 starting (unc_max=0.0442)
+[hb 06:47:28  +  15.17s / iter   320.29s / run 10930.52s] BO iter 2 cycle 0 MDMin step 20 done in 7.61s  unc_max=0.0464 e_max=-461.3651 max_target=-3.6589
+[hb 06:47:28  +   0.01s / iter   320.30s / run 10930.53s] BO iter 2 cycle 0 MDMin step 21/750 starting (unc_max=0.0464)
+[hb 06:47:44  +  15.20s / iter   335.50s / run 10945.73s] BO iter 2 cycle 0 MDMin step 21 done in 7.61s  unc_max=0.0485 e_max=-461.3762 max_target=-3.6589
+[hb 06:47:44  +   0.01s / iter   335.50s / run 10945.73s] BO iter 2 cycle 0 MDMin step 22/750 starting (unc_max=0.0485)
+[hb 06:47:59  +  15.17s / iter   350.67s / run 10960.90s] BO iter 2 cycle 0 MDMin step 22 done in 7.62s  unc_max=0.0505 e_max=-461.3860 max_target=-3.6589
+[hb 06:47:59  +   0.01s / iter   350.68s / run 10960.91s] BO iter 2 cycle 0 MDMin step 23/750 starting (unc_max=0.0505)
+[hb 06:48:14  +  15.18s / iter   365.86s / run 10976.09s] BO iter 2 cycle 0 MDMin step 23 done in 7.62s  unc_max=0.0525 e_max=-461.3948 max_target=-3.6589
+[hb 06:48:14  +   0.01s / iter   365.87s / run 10976.10s] BO iter 2 cycle 0 MDMin step 24/750 starting (unc_max=0.0525)
+[hb 06:48:29  +  15.15s / iter   381.02s / run 10991.25s] BO iter 2 cycle 0 MDMin step 24 done in 7.60s  unc_max=0.0544 e_max=-461.4027 max_target=-3.6589
+[hb 06:48:29  +   0.01s / iter   381.03s / run 10991.26s] BO iter 2 cycle 0 MDMin step 25/750 starting (unc_max=0.0544)
+[hb 06:48:44  +  15.16s / iter   396.19s / run 11006.42s] BO iter 2 cycle 0 MDMin step 25 done in 7.61s  unc_max=0.0562 e_max=-461.4100 max_target=-3.6589
+[hb 06:48:44  +   0.01s / iter   396.19s / run 11006.42s] BO iter 2 cycle 0 MDMin step 26/750 starting (unc_max=0.0562)
+[hb 06:48:59  +  15.18s / iter   411.37s / run 11021.60s] BO iter 2 cycle 0 MDMin step 26 done in 7.61s  unc_max=0.0581 e_max=-461.4168 max_target=-3.6589
+[hb 06:49:00  +   0.01s / iter   411.38s / run 11021.61s] BO iter 2 cycle 0 MDMin step 27/750 starting (unc_max=0.0581)
+[hb 06:49:15  +  15.20s / iter   426.58s / run 11036.81s] BO iter 2 cycle 0 MDMin step 27 done in 7.64s  unc_max=0.0599 e_max=-461.4229 max_target=-3.6589
+[hb 06:49:15  +   0.01s / iter   426.59s / run 11036.82s] BO iter 2 cycle 0 MDMin step 28/750 starting (unc_max=0.0599)
+[hb 06:49:30  +  15.18s / iter   441.77s / run 11052.00s] BO iter 2 cycle 0 MDMin step 28 done in 7.62s  unc_max=0.0618 e_max=-461.4283 max_target=-3.6589
+[hb 06:49:30  +   0.01s / iter   441.77s / run 11052.00s] BO iter 2 cycle 0 MDMin step 29/750 starting (unc_max=0.0618)
+[hb 06:49:45  +  15.16s / iter   456.94s / run 11067.17s] BO iter 2 cycle 0 MDMin step 29 done in 7.60s  unc_max=0.0636 e_max=-461.4333 max_target=-3.6589
+[hb 06:49:45  +   0.01s / iter   456.94s / run 11067.17s] BO iter 2 cycle 0 MDMin step 30/750 starting (unc_max=0.0636)
+[hb 06:50:00  +  15.16s / iter   472.10s / run 11082.34s] BO iter 2 cycle 0 MDMin step 30 done in 7.60s  unc_max=0.0654 e_max=-461.4363 max_target=-3.6589
+[hb 06:50:00  +   0.01s / iter   472.11s / run 11082.34s] BO iter 2 cycle 0 MDMin step 31/750 starting (unc_max=0.0654)
+[hb 06:50:15  +  15.20s / iter   487.31s / run 11097.54s] BO iter 2 cycle 0 MDMin step 31 done in 7.64s  unc_max=0.0654 e_max=-461.4363 max_target=-3.6589
+[hb 06:50:15  +   0.01s / iter   487.31s / run 11097.54s] BO iter 2 cycle 0 MDMin step 32/750 starting (unc_max=0.0654)
+[hb 06:50:31  +  15.21s / iter   502.52s / run 11112.75s] BO iter 2 cycle 0 MDMin step 32 done in 7.63s  unc_max=0.0654 e_max=-461.4364 max_target=-3.6589
+[hb 06:50:31  +   0.01s / iter   502.53s / run 11112.76s] BO iter 2 cycle 0 MDMin step 33/750 starting (unc_max=0.0654)
+[hb 06:50:46  +  15.19s / iter   517.71s / run 11127.94s] BO iter 2 cycle 0 MDMin step 33 done in 7.60s  unc_max=0.0654 e_max=-461.4364 max_target=-3.6589
+[hb 06:50:46  +   0.01s / iter   517.72s / run 11127.95s] BO iter 2 cycle 0 MDMin step 34/750 starting (unc_max=0.0654)
+[hb 06:51:01  +  15.22s / iter   532.94s / run 11143.17s] BO iter 2 cycle 0 MDMin step 34 done in 7.65s  unc_max=0.0654 e_max=-461.4365 max_target=-3.6589
+[hb 06:51:01  +   0.01s / iter   532.94s / run 11143.18s] BO iter 2 cycle 0 MDMin step 35/750 starting (unc_max=0.0654)
+[hb 06:51:16  +  15.24s / iter   548.19s / run 11158.42s] BO iter 2 cycle 0 MDMin step 35 done in 7.67s  unc_max=0.0654 e_max=-461.4365 max_target=-3.6589
+[hb 06:51:16  +   0.01s / iter   548.19s / run 11158.42s] BO iter 2 cycle 0 MDMin step 36/750 starting (unc_max=0.0654)
+[hb 06:51:31  +  15.13s / iter   563.32s / run 11173.56s] BO iter 2 cycle 0 MDMin step 36 done in 7.64s  unc_max=0.0654 e_max=-461.4366 max_target=-3.6589
+[hb 06:51:31  +   0.01s / iter   563.33s / run 11173.56s] BO iter 2 cycle 0 MDMin step 37/750 starting (unc_max=0.0654)
+[hb 06:51:47  +  15.15s / iter   578.48s / run 11188.72s] BO iter 2 cycle 0 MDMin step 37 done in 7.57s  unc_max=0.0654 e_max=-461.4367 max_target=-3.6589
+[hb 06:51:47  +   0.01s / iter   578.49s / run 11188.72s] BO iter 2 cycle 0 MDMin step 38/750 starting (unc_max=0.0654)
+[hb 06:52:02  +  15.18s / iter   593.67s / run 11203.90s] BO iter 2 cycle 0 MDMin step 38 done in 7.61s  unc_max=0.0654 e_max=-461.4368 max_target=-3.6589
+[hb 06:52:02  +   0.01s / iter   593.67s / run 11203.90s] BO iter 2 cycle 0 MDMin step 39/750 starting (unc_max=0.0654)
+[hb 06:52:17  +  15.21s / iter   608.88s / run 11219.12s] BO iter 2 cycle 0 MDMin step 39 done in 7.64s  unc_max=0.0654 e_max=-461.4369 max_target=-3.6589
+[hb 06:52:17  +   0.01s / iter   608.89s / run 11219.12s] BO iter 2 cycle 0 MDMin step 40/750 starting (unc_max=0.0654)
+[hb 06:52:32  +  15.16s / iter   624.05s / run 11234.28s] BO iter 2 cycle 0 MDMin step 40 done in 7.61s  unc_max=0.0655 e_max=-461.4370 max_target=-3.6589
+[hb 06:52:32  +   0.01s / iter   624.06s / run 11234.29s] BO iter 2 cycle 0 MDMin step 41/750 starting (unc_max=0.0655)
+[hb 06:52:47  +  15.18s / iter   639.24s / run 11249.47s] BO iter 2 cycle 0 MDMin step 41 done in 7.61s  unc_max=0.0655 e_max=-461.4372 max_target=-3.6589
+[hb 06:52:47  +   0.01s / iter   639.24s / run 11249.48s] BO iter 2 cycle 0 MDMin step 42/750 starting (unc_max=0.0655)
+[hb 06:53:03  +  15.18s / iter   654.43s / run 11264.66s] BO iter 2 cycle 0 MDMin step 42 done in 7.61s  unc_max=0.0655 e_max=-461.4374 max_target=-3.6589
+[hb 06:53:03  +   0.01s / iter   654.43s / run 11264.67s] BO iter 2 cycle 0 MDMin step 43/750 starting (unc_max=0.0655)
+[hb 06:53:18  +  15.19s / iter   669.62s / run 11279.85s] BO iter 2 cycle 0 MDMin step 43 done in 7.63s  unc_max=0.0656 e_max=-461.4375 max_target=-3.6589
+[hb 06:53:18  +   0.01s / iter   669.63s / run 11279.86s] BO iter 2 cycle 0 MDMin step 44/750 starting (unc_max=0.0656)
+[hb 06:53:33  +  15.16s / iter   684.79s / run 11295.02s] BO iter 2 cycle 0 MDMin step 44 done in 7.60s  unc_max=0.0657 e_max=-461.4377 max_target=-3.6589
+[hb 06:53:33  +   0.01s / iter   684.80s / run 11295.03s] BO iter 2 cycle 0 MDMin step 45/750 starting (unc_max=0.0657)
+[hb 06:53:48  +  15.18s / iter   699.98s / run 11310.21s] BO iter 2 cycle 0 MDMin step 45 done in 7.62s  unc_max=0.0658 e_max=-461.4380 max_target=-3.6589
+[hb 06:53:48  +   0.01s / iter   699.99s / run 11310.22s] BO iter 2 cycle 0 MDMin step 46/750 starting (unc_max=0.0658)
+[hb 06:54:03  +  15.19s / iter   715.18s / run 11325.41s] BO iter 2 cycle 0 MDMin step 46 done in 7.61s  unc_max=0.0659 e_max=-461.4382 max_target=-3.6589
+[hb 06:54:03  +   0.01s / iter   715.19s / run 11325.42s] BO iter 2 cycle 0 MDMin step 47/750 starting (unc_max=0.0659)
+[hb 06:54:19  +  15.23s / iter   730.42s / run 11340.65s] BO iter 2 cycle 0 MDMin step 47 done in 7.65s  unc_max=0.0660 e_max=-461.4384 max_target=-3.6589
+[hb 06:54:19  +   0.01s / iter   730.43s / run 11340.66s] BO iter 2 cycle 0 MDMin step 48/750 starting (unc_max=0.0660)
+[hb 06:54:34  +  15.19s / iter   745.61s / run 11355.84s] BO iter 2 cycle 0 MDMin step 48 done in 7.62s  unc_max=0.0661 e_max=-461.4386 max_target=-3.6589
+[hb 06:54:34  +   0.01s / iter   745.62s / run 11355.85s] BO iter 2 cycle 0 MDMin step 49/750 starting (unc_max=0.0661)
+[hb 06:54:49  +  15.20s / iter   760.82s / run 11371.05s] BO iter 2 cycle 0 MDMin step 49 done in 7.62s  unc_max=0.0662 e_max=-461.4389 max_target=-3.6589
+[hb 06:54:49  +   0.01s / iter   760.82s / run 11371.05s] BO iter 2 cycle 0 MDMin step 50/750 starting (unc_max=0.0662)
+[hb 06:55:04  +  15.16s / iter   775.99s / run 11386.22s] BO iter 2 cycle 0 MDMin step 50 done in 7.60s  unc_max=0.0663 e_max=-461.4391 max_target=-3.6589
+[hb 06:55:04  +   0.01s / iter   775.99s / run 11386.22s] BO iter 2 cycle 0 MDMin step 51/750 starting (unc_max=0.0663)
+[hb 06:55:19  +  15.20s / iter   791.19s / run 11401.42s] BO iter 2 cycle 0 MDMin step 51 done in 7.64s  unc_max=0.0664 e_max=-461.4394 max_target=-3.6589
+[hb 06:55:19  +   0.01s / iter   791.19s / run 11401.43s] BO iter 2 cycle 0 MDMin step 52/750 starting (unc_max=0.0664)
+[hb 06:55:35  +  15.20s / iter   806.39s / run 11416.62s] BO iter 2 cycle 0 MDMin step 52 done in 7.62s  unc_max=0.0666 e_max=-461.4397 max_target=-3.6589
+[hb 06:55:35  +   0.01s / iter   806.40s / run 11416.63s] BO iter 2 cycle 0 MDMin step 53/750 starting (unc_max=0.0666)
+[hb 06:55:50  +  15.18s / iter   821.58s / run 11431.81s] BO iter 2 cycle 0 MDMin step 53 done in 7.60s  unc_max=0.0667 e_max=-461.4399 max_target=-3.6589
+[hb 06:55:50  +   0.01s / iter   821.59s / run 11431.82s] BO iter 2 cycle 0 MDMin step 54/750 starting (unc_max=0.0667)
+[hb 06:56:05  +  15.20s / iter   836.79s / run 11447.02s] BO iter 2 cycle 0 MDMin step 54 done in 7.62s  unc_max=0.0668 e_max=-461.4402 max_target=-3.6589
+[hb 06:56:05  +   0.01s / iter   836.79s / run 11447.02s] BO iter 2 cycle 0 MDMin step 55/750 starting (unc_max=0.0668)
+[hb 06:56:20  +  15.21s / iter   852.00s / run 11462.23s] BO iter 2 cycle 0 MDMin step 55 done in 7.63s  unc_max=0.0670 e_max=-461.4405 max_target=-3.6589
+[hb 06:56:20  +   0.01s / iter   852.01s / run 11462.24s] BO iter 2 cycle 0 MDMin step 56/750 starting (unc_max=0.0670)
+[hb 06:56:35  +  15.20s / iter   867.20s / run 11477.43s] BO iter 2 cycle 0 MDMin step 56 done in 7.62s  unc_max=0.0671 e_max=-461.4408 max_target=-3.6589
+[hb 06:56:35  +   0.01s / iter   867.21s / run 11477.44s] BO iter 2 cycle 0 MDMin step 57/750 starting (unc_max=0.0671)
+[hb 06:56:51  +  15.20s / iter   882.40s / run 11492.64s] BO iter 2 cycle 0 MDMin step 57 done in 7.61s  unc_max=0.0673 e_max=-461.4410 max_target=-3.6589
+[hb 06:56:51  +   0.01s / iter   882.41s / run 11492.64s] BO iter 2 cycle 0 MDMin step 58/750 starting (unc_max=0.0673)
+[hb 06:57:06  +  15.20s / iter   897.61s / run 11507.84s] BO iter 2 cycle 0 MDMin step 58 done in 7.64s  unc_max=0.0674 e_max=-461.4414 max_target=-3.6589
+[hb 06:57:06  +   0.01s / iter   897.62s / run 11507.85s] BO iter 2 cycle 0 MDMin step 59/750 starting (unc_max=0.0674)
+[hb 06:57:21  +  15.20s / iter   912.81s / run 11523.04s] BO iter 2 cycle 0 MDMin step 59 done in 7.63s  unc_max=0.0676 e_max=-461.4415 max_target=-3.6589
+[hb 06:57:21  +   0.01s / iter   912.82s / run 11523.05s] BO iter 2 cycle 0 MDMin step 60/750 starting (unc_max=0.0676)
+[hb 06:57:36  +  15.18s / iter   928.00s / run 11538.23s] BO iter 2 cycle 0 MDMin step 60 done in 7.62s  unc_max=0.0677 e_max=-461.4419 max_target=-3.6589
+[hb 06:57:36  +   0.01s / iter   928.01s / run 11538.24s] BO iter 2 cycle 0 MDMin step 61/750 starting (unc_max=0.0677)
+[hb 06:57:51  +  15.18s / iter   943.19s / run 11553.42s] BO iter 2 cycle 0 MDMin step 61 done in 7.61s  unc_max=0.0679 e_max=-461.4422 max_target=-3.6589
+[hb 06:57:51  +   0.01s / iter   943.20s / run 11553.43s] BO iter 2 cycle 0 MDMin step 62/750 starting (unc_max=0.0679)
+[hb 06:58:06  +  15.03s / iter   958.23s / run 11568.46s] BO iter 2 cycle 0 MDMin step 62 done in 7.62s  unc_max=0.0681 e_max=-461.4425 max_target=-3.6589
+[hb 06:58:06  +   0.01s / iter   958.23s / run 11568.47s] BO iter 2 cycle 0 MDMin step 63/750 starting (unc_max=0.0681)
+[hb 06:58:21  +  15.02s / iter   973.26s / run 11583.49s] BO iter 2 cycle 0 MDMin step 63 done in 7.56s  unc_max=0.0682 e_max=-461.4429 max_target=-3.6589
+[hb 06:58:21  +   0.01s / iter   973.26s / run 11583.49s] BO iter 2 cycle 0 MDMin step 64/750 starting (unc_max=0.0682)
+[hb 06:58:36  +  14.99s / iter   988.25s / run 11598.49s] BO iter 2 cycle 0 MDMin step 64 done in 7.51s  unc_max=0.0684 e_max=-461.4432 max_target=-3.6589
+[hb 06:58:36  +   0.01s / iter   988.26s / run 11598.49s] BO iter 2 cycle 0 MDMin step 65/750 starting (unc_max=0.0684)
+[hb 06:58:51  +  15.08s / iter  1003.34s / run 11613.57s] BO iter 2 cycle 0 MDMin step 65 done in 7.52s  unc_max=0.0686 e_max=-461.4435 max_target=-3.6589
+[hb 06:58:51  +   0.01s / iter  1003.35s / run 11613.58s] BO iter 2 cycle 0 MDMin step 66/750 starting (unc_max=0.0686)
+[hb 06:59:07  +  15.16s / iter  1018.51s / run 11628.74s] BO iter 2 cycle 0 MDMin step 66 done in 7.59s  unc_max=0.0687 e_max=-461.4438 max_target=-3.6589
+[hb 06:59:07  +   0.01s / iter  1018.51s / run 11628.74s] BO iter 2 cycle 0 MDMin step 67/750 starting (unc_max=0.0687)
+[hb 06:59:22  +  15.13s / iter  1033.64s / run 11643.87s] BO iter 2 cycle 0 MDMin step 67 done in 7.59s  unc_max=0.0689 e_max=-461.4442 max_target=-3.6589
+[hb 06:59:22  +   0.01s / iter  1033.65s / run 11643.88s] BO iter 2 cycle 0 MDMin step 68/750 starting (unc_max=0.0689)
+[hb 06:59:37  +  15.11s / iter  1048.76s / run 11658.99s] BO iter 2 cycle 0 MDMin step 68 done in 7.58s  unc_max=0.0691 e_max=-461.4445 max_target=-3.6589
+[hb 06:59:37  +   0.01s / iter  1048.77s / run 11659.00s] BO iter 2 cycle 0 MDMin step 69/750 starting (unc_max=0.0691)
+[hb 06:59:52  +  15.10s / iter  1063.87s / run 11674.10s] BO iter 2 cycle 0 MDMin step 69 done in 7.53s  unc_max=0.0693 e_max=-461.4446 max_target=-3.6589
+[hb 06:59:52  +   0.01s / iter  1063.87s / run 11674.11s] BO iter 2 cycle 0 MDMin step 70/750 starting (unc_max=0.0693)
+[hb 07:00:07  +  15.22s / iter  1079.10s / run 11689.33s] BO iter 2 cycle 0 MDMin step 70 done in 7.62s  unc_max=0.0695 e_max=-461.4450 max_target=-3.6589
+[hb 07:00:07  +   0.01s / iter  1079.10s / run 11689.33s] BO iter 2 cycle 0 MDMin step 71/750 starting (unc_max=0.0695)
+[hb 07:00:22  +  15.19s / iter  1094.29s / run 11704.52s] BO iter 2 cycle 0 MDMin step 71 done in 7.62s  unc_max=0.0697 e_max=-461.4454 max_target=-3.6589
+[hb 07:00:22  +   0.01s / iter  1094.29s / run 11704.52s] BO iter 2 cycle 0 MDMin step 72/750 starting (unc_max=0.0697)
+[hb 07:00:38  +  15.21s / iter  1109.51s / run 11719.74s] BO iter 2 cycle 0 MDMin step 72 done in 7.63s  unc_max=0.0699 e_max=-461.4456 max_target=-3.6589
+[hb 07:00:38  +   0.01s / iter  1109.51s / run 11719.75s] BO iter 2 cycle 0 MDMin step 73/750 starting (unc_max=0.0699)
+[hb 07:00:53  +  15.20s / iter  1124.72s / run 11734.95s] BO iter 2 cycle 0 MDMin step 73 done in 7.62s  unc_max=0.0700 e_max=-461.4459 max_target=-3.6589
+[hb 07:00:53  +   0.01s / iter  1124.72s / run 11734.95s] BO iter 2 cycle 0 MDMin step 74/750 starting (unc_max=0.0700)
+[hb 07:01:08  +  15.25s / iter  1139.98s / run 11750.21s] BO iter 2 cycle 0 MDMin step 74 done in 7.62s  unc_max=0.0702 e_max=-461.4463 max_target=-3.6589
+[hb 07:01:08  +   0.01s / iter  1139.98s / run 11750.21s] BO iter 2 cycle 0 MDMin step 75/750 starting (unc_max=0.0702)
+[hb 07:01:23  +  15.22s / iter  1155.20s / run 11765.43s] BO iter 2 cycle 0 MDMin step 75 done in 7.64s  unc_max=0.0704 e_max=-461.4467 max_target=-3.6589
+[hb 07:01:23  +   0.01s / iter  1155.20s / run 11765.44s] BO iter 2 cycle 0 MDMin step 76/750 starting (unc_max=0.0704)
+[hb 07:01:39  +  15.24s / iter  1170.45s / run 11780.68s] BO iter 2 cycle 0 MDMin step 76 done in 7.63s  unc_max=0.0706 e_max=-461.4469 max_target=-3.6589
+[hb 07:01:39  +   0.01s / iter  1170.45s / run 11780.68s] BO iter 2 cycle 0 MDMin step 77/750 starting (unc_max=0.0706)
+[hb 07:01:54  +  15.14s / iter  1185.59s / run 11795.82s] BO iter 2 cycle 0 MDMin step 77 done in 7.49s  unc_max=0.0708 e_max=-461.4473 max_target=-3.6589
+[hb 07:01:54  +   0.01s / iter  1185.60s / run 11795.83s] BO iter 2 cycle 0 MDMin step 78/750 starting (unc_max=0.0708)
+[hb 07:02:09  +  15.16s / iter  1200.75s / run 11810.99s] BO iter 2 cycle 0 MDMin step 78 done in 7.51s  unc_max=0.0710 e_max=-461.4476 max_target=-3.6589
+[hb 07:02:09  +   0.01s / iter  1200.76s / run 11810.99s] BO iter 2 cycle 0 MDMin step 79/750 starting (unc_max=0.0710)
+[hb 07:02:24  +  15.27s / iter  1216.04s / run 11826.27s] BO iter 2 cycle 0 MDMin step 79 done in 7.66s  unc_max=0.0712 e_max=-461.4478 max_target=-3.6589
+[hb 07:02:24  +   0.01s / iter  1216.04s / run 11826.27s] BO iter 2 cycle 0 MDMin step 80/750 starting (unc_max=0.0712)
+[hb 07:02:39  +  15.27s / iter  1231.31s / run 11841.54s] BO iter 2 cycle 0 MDMin step 80 done in 7.66s  unc_max=0.0714 e_max=-461.4481 max_target=-3.6589
+[hb 07:02:39  +   0.01s / iter  1231.32s / run 11841.55s] BO iter 2 cycle 0 MDMin step 81/750 starting (unc_max=0.0714)
+[hb 07:02:55  +  15.16s / iter  1246.48s / run 11856.71s] BO iter 2 cycle 0 MDMin step 81 done in 7.70s  unc_max=0.0716 e_max=-461.4485 max_target=-3.6589
+[hb 07:02:55  +   0.01s / iter  1246.48s / run 11856.71s] BO iter 2 cycle 0 MDMin step 82/750 starting (unc_max=0.0716)
+[hb 07:03:10  +  15.02s / iter  1261.51s / run 11871.74s] BO iter 2 cycle 0 MDMin step 82 done in 7.51s  unc_max=0.0718 e_max=-461.4488 max_target=-3.6589
+[hb 07:03:10  +   0.01s / iter  1261.51s / run 11871.75s] BO iter 2 cycle 0 MDMin step 83/750 starting (unc_max=0.0718)
+[hb 07:03:25  +  14.99s / iter  1276.51s / run 11886.74s] BO iter 2 cycle 0 MDMin step 83 done in 7.51s  unc_max=0.0720 e_max=-461.4491 max_target=-3.6589
+[hb 07:03:25  +   0.01s / iter  1276.51s / run 11886.74s] BO iter 2 cycle 0 MDMin step 84/750 starting (unc_max=0.0720)
+[hb 07:03:40  +  15.00s / iter  1291.51s / run 11901.74s] BO iter 2 cycle 0 MDMin step 84 done in 7.51s  unc_max=0.0722 e_max=-461.4494 max_target=-3.6589
+[hb 07:03:40  +   0.01s / iter  1291.52s / run 11901.75s] BO iter 2 cycle 0 MDMin step 85/750 starting (unc_max=0.0722)
+[hb 07:03:55  +  15.11s / iter  1306.63s / run 11916.86s] BO iter 2 cycle 0 MDMin step 85 done in 7.54s  unc_max=0.0725 e_max=-461.4497 max_target=-3.6589
+[hb 07:03:55  +   0.01s / iter  1306.63s / run 11916.86s] BO iter 2 cycle 0 MDMin step 86/750 starting (unc_max=0.0725)
+[hb 07:04:10  +  15.20s / iter  1321.83s / run 11932.06s] BO iter 2 cycle 0 MDMin step 86 done in 7.72s  unc_max=0.0727 e_max=-461.4501 max_target=-3.6589
+[hb 07:04:10  +   0.01s / iter  1321.84s / run 11932.07s] BO iter 2 cycle 0 MDMin step 87/750 starting (unc_max=0.0727)
+[hb 07:04:25  +  15.14s / iter  1336.98s / run 11947.21s] BO iter 2 cycle 0 MDMin step 87 done in 7.68s  unc_max=0.0729 e_max=-461.4502 max_target=-3.6589
+[hb 07:04:25  +   0.01s / iter  1336.99s / run 11947.22s] BO iter 2 cycle 0 MDMin step 88/750 starting (unc_max=0.0729)
+[hb 07:04:40  +  15.13s / iter  1352.12s / run 11962.35s] BO iter 2 cycle 0 MDMin step 88 done in 7.70s  unc_max=0.0731 e_max=-461.4506 max_target=-3.6589
+[hb 07:04:40  +   0.01s / iter  1352.12s / run 11962.35s] BO iter 2 cycle 0 MDMin step 89/750 starting (unc_max=0.0731)
+[hb 07:04:55  +  15.13s / iter  1367.25s / run 11977.48s] BO iter 2 cycle 0 MDMin step 89 done in 7.68s  unc_max=0.0733 e_max=-461.4509 max_target=-3.6589
+[hb 07:04:55  +   0.01s / iter  1367.26s / run 11977.49s] BO iter 2 cycle 0 MDMin step 90/750 starting (unc_max=0.0733)
+[hb 07:05:11  +  15.16s / iter  1382.42s / run 11992.65s] BO iter 2 cycle 0 MDMin step 90 done in 7.68s  unc_max=0.0735 e_max=-461.4511 max_target=-3.6589
+[hb 07:05:11  +   0.01s / iter  1382.43s / run 11992.66s] BO iter 2 cycle 0 MDMin step 91/750 starting (unc_max=0.0735)
+[hb 07:05:26  +  15.13s / iter  1397.56s / run 12007.79s] BO iter 2 cycle 0 MDMin step 91 done in 7.68s  unc_max=0.0737 e_max=-461.4515 max_target=-3.6589
+[hb 07:05:26  +   0.01s / iter  1397.57s / run 12007.80s] BO iter 2 cycle 0 MDMin step 92/750 starting (unc_max=0.0737)
+[hb 07:05:41  +  15.12s / iter  1412.69s / run 12022.92s] BO iter 2 cycle 0 MDMin step 92 done in 7.68s  unc_max=0.0739 e_max=-461.4518 max_target=-3.6589
+[hb 07:05:41  +   0.01s / iter  1412.70s / run 12022.93s] BO iter 2 cycle 0 MDMin step 93/750 starting (unc_max=0.0739)
+[hb 07:05:56  +  15.13s / iter  1427.83s / run 12038.06s] BO iter 2 cycle 0 MDMin step 93 done in 7.68s  unc_max=0.0741 e_max=-461.4520 max_target=-3.6589
+[hb 07:05:56  +   0.01s / iter  1427.83s / run 12038.06s] BO iter 2 cycle 0 MDMin step 94/750 starting (unc_max=0.0741)
+[hb 07:06:11  +  15.17s / iter  1443.00s / run 12053.23s] BO iter 2 cycle 0 MDMin step 94 done in 7.70s  unc_max=0.0743 e_max=-461.4524 max_target=-3.6589
+[hb 07:06:11  +   0.01s / iter  1443.00s / run 12053.24s] BO iter 2 cycle 0 MDMin step 95/750 starting (unc_max=0.0743)
+[hb 07:06:26  +  15.11s / iter  1458.12s / run 12068.35s] BO iter 2 cycle 0 MDMin step 95 done in 7.67s  unc_max=0.0745 e_max=-461.4525 max_target=-3.6589
+[hb 07:06:26  +   0.01s / iter  1458.12s / run 12068.35s] BO iter 2 cycle 0 MDMin step 96/750 starting (unc_max=0.0745)
+[hb 07:06:41  +  15.12s / iter  1473.25s / run 12083.48s] BO iter 2 cycle 0 MDMin step 96 done in 7.49s  unc_max=0.0747 e_max=-461.4529 max_target=-3.6589
+[hb 07:06:41  +   0.01s / iter  1473.25s / run 12083.48s] BO iter 2 cycle 0 MDMin step 97/750 starting (unc_max=0.0747)
+[hb 07:06:56  +  15.11s / iter  1488.37s / run 12098.60s] BO iter 2 cycle 0 MDMin step 97 done in 7.65s  unc_max=0.0749 e_max=-461.4530 max_target=-3.6589
+[hb 07:06:57  +   0.01s / iter  1488.37s / run 12098.60s] BO iter 2 cycle 0 MDMin step 98/750 starting (unc_max=0.0749)
+[hb 07:07:11  +  14.89s / iter  1503.27s / run 12113.50s] BO iter 2 cycle 0 MDMin step 98 done in 7.47s  unc_max=0.0751 e_max=-461.4533 max_target=-3.6589
+[hb 07:07:11  +   0.01s / iter  1503.27s / run 12113.50s] BO iter 2 cycle 0 MDMin step 99/750 starting (unc_max=0.0751)
+[hb 07:07:26  +  14.77s / iter  1518.04s / run 12128.27s] BO iter 2 cycle 0 MDMin step 99 done in 7.40s  unc_max=0.0753 e_max=-461.4536 max_target=-3.6589
+[hb 07:07:26  +   0.01s / iter  1518.04s / run 12128.28s] BO iter 2 cycle 0 MDMin step 100/750 starting (unc_max=0.0753)
+[hb 07:07:41  +  15.22s / iter  1533.26s / run 12143.50s] BO iter 2 cycle 0 MDMin step 100 done in 7.58s  unc_max=0.0755 e_max=-461.4539 max_target=-3.6589
+[hb 07:07:41  +   0.01s / iter  1533.27s / run 12143.50s] BO iter 2 cycle 0 MDMin step 101/750 starting (unc_max=0.0755)
+[hb 07:07:57  +  15.32s / iter  1548.59s / run 12158.82s] BO iter 2 cycle 0 MDMin step 101 done in 7.68s  unc_max=0.0756 e_max=-461.4541 max_target=-3.6589
+[hb 07:07:57  +   0.01s / iter  1548.60s / run 12158.83s] BO iter 2 cycle 0 MDMin step 102/750 starting (unc_max=0.0756)
+[hb 07:08:12  +  15.33s / iter  1563.93s / run 12174.16s] BO iter 2 cycle 0 MDMin step 102 done in 7.68s  unc_max=0.0760 e_max=-461.4543 max_target=-3.6589
+[hb 07:08:12  +   0.01s / iter  1563.93s / run 12174.17s] BO iter 2 cycle 0 MDMin step 103/750 starting (unc_max=0.0760)
+[hb 07:08:27  +  15.32s / iter  1579.25s / run 12189.49s] BO iter 2 cycle 0 MDMin step 103 done in 7.69s  unc_max=0.0764 e_max=-461.4546 max_target=-3.6589
+[hb 07:08:27  +   0.01s / iter  1579.26s / run 12189.49s] BO iter 2 cycle 0 MDMin step 104/750 starting (unc_max=0.0764)
+[hb 07:08:43  +  15.17s / iter  1594.43s / run 12204.66s] BO iter 2 cycle 0 MDMin step 104 done in 7.57s  unc_max=0.0768 e_max=-461.4547 max_target=-3.6589
+[hb 07:08:43  +   0.01s / iter  1594.44s / run 12204.67s] BO iter 2 cycle 0 MDMin step 105/750 starting (unc_max=0.0768)
+[hb 07:08:58  +  15.14s / iter  1609.57s / run 12219.80s] BO iter 2 cycle 0 MDMin step 105 done in 7.53s  unc_max=0.0773 e_max=-461.4550 max_target=-3.6589
+[hb 07:08:58  +   0.01s / iter  1609.58s / run 12219.81s] BO iter 2 cycle 0 MDMin step 106/750 starting (unc_max=0.0773)
+[hb 07:09:13  +  15.05s / iter  1624.63s / run 12234.86s] BO iter 2 cycle 0 MDMin step 106 done in 7.53s  unc_max=0.0777 e_max=-461.4552 max_target=-3.6589
+[hb 07:09:13  +   0.01s / iter  1624.63s / run 12234.86s] BO iter 2 cycle 0 MDMin step 107/750 starting (unc_max=0.0777)
+[hb 07:09:28  +  15.14s / iter  1639.78s / run 12250.01s] BO iter 2 cycle 0 MDMin step 107 done in 7.66s  unc_max=0.0781 e_max=-461.4554 max_target=-3.6589
+[hb 07:09:28  +   0.01s / iter  1639.78s / run 12250.01s] BO iter 2 cycle 0 MDMin step 108/750 starting (unc_max=0.0781)
+[hb 07:09:43  +  15.15s / iter  1654.93s / run 12265.16s] BO iter 2 cycle 0 MDMin step 108 done in 7.66s  unc_max=0.0786 e_max=-461.4557 max_target=-3.6589
+[hb 07:09:43  +   0.01s / iter  1654.94s / run 12265.17s] BO iter 2 cycle 0 MDMin step 109/750 starting (unc_max=0.0786)
+[hb 07:09:58  +  15.14s / iter  1670.08s / run 12280.31s] BO iter 2 cycle 0 MDMin step 109 done in 7.65s  unc_max=0.0790 e_max=-461.4559 max_target=-3.6589
+[hb 07:09:58  +   0.01s / iter  1670.08s / run 12280.31s] BO iter 2 cycle 0 MDMin step 110/750 starting (unc_max=0.0790)
+[hb 07:10:13  +  15.15s / iter  1685.24s / run 12295.47s] BO iter 2 cycle 0 MDMin step 110 done in 7.66s  unc_max=0.0798 e_max=-461.4560 max_target=-3.6589
+[hb 07:10:13  +   0.01s / iter  1685.24s / run 12295.48s] BO iter 2 cycle 0 MDMin step 111/750 starting (unc_max=0.0798)
+[hb 07:10:29  +  15.13s / iter  1700.38s / run 12310.61s] BO iter 2 cycle 0 MDMin step 111 done in 7.65s  unc_max=0.0806 e_max=-461.4562 max_target=-3.6589
+[hb 07:10:29  +   0.01s / iter  1700.38s / run 12310.61s] BO iter 2 cycle 0 MDMin step 112/750 starting (unc_max=0.0806)
+[hb 07:10:44  +  15.20s / iter  1715.58s / run 12325.81s] BO iter 2 cycle 0 MDMin step 112 done in 7.64s  unc_max=0.0814 e_max=-461.4564 max_target=-3.6589
+[hb 07:10:44  +   0.01s / iter  1715.58s / run 12325.82s] BO iter 2 cycle 0 MDMin step 113/750 starting (unc_max=0.0814)
+[hb 07:10:59  +  15.10s / iter  1730.68s / run 12340.91s] BO iter 2 cycle 0 MDMin step 113 done in 7.51s  unc_max=0.0823 e_max=-461.4567 max_target=-3.6589
+[hb 07:10:59  +   0.01s / iter  1730.69s / run 12340.92s] BO iter 2 cycle 0 MDMin step 114/750 starting (unc_max=0.0823)
+[hb 07:11:14  +  15.03s / iter  1745.72s / run 12355.95s] BO iter 2 cycle 0 MDMin step 114 done in 7.55s  unc_max=0.0831 e_max=-461.4568 max_target=-3.6589
+[hb 07:11:14  +   0.01s / iter  1745.73s / run 12355.96s] BO iter 2 cycle 0 MDMin step 115/750 starting (unc_max=0.0831)
+[hb 07:11:29  +  15.14s / iter  1760.86s / run 12371.09s] BO iter 2 cycle 0 MDMin step 115 done in 7.54s  unc_max=0.0840 e_max=-461.4570 max_target=-3.6589
+[hb 07:11:29  +   0.01s / iter  1760.87s / run 12371.10s] BO iter 2 cycle 0 MDMin step 116/750 starting (unc_max=0.0840)
+[hb 07:11:44  +  15.23s / iter  1776.10s / run 12386.33s] BO iter 2 cycle 0 MDMin step 116 done in 7.64s  unc_max=0.0849 e_max=-461.4570 max_target=-3.6589
+[hb 07:11:44  +   0.01s / iter  1776.11s / run 12386.34s] BO iter 2 cycle 0 MDMin step 117/750 starting (unc_max=0.0849)
+[hb 07:11:59  +  15.23s / iter  1791.34s / run 12401.57s] BO iter 2 cycle 0 MDMin step 117 done in 7.64s  unc_max=0.0859 e_max=-461.4574 max_target=-3.6589
+[hb 07:11:59  +   0.01s / iter  1791.34s / run 12401.57s] BO iter 2 cycle 0 MDMin step 118/750 starting (unc_max=0.0859)
+[hb 07:12:15  +  15.23s / iter  1806.57s / run 12416.80s] BO iter 2 cycle 0 MDMin step 118 done in 7.64s  unc_max=0.0868 e_max=-461.4575 max_target=-3.6589
+[hb 07:12:15  +   0.01s / iter  1806.58s / run 12416.81s] BO iter 2 cycle 0 MDMin step 119/750 starting (unc_max=0.0868)
+[hb 07:12:30  +  15.23s / iter  1821.81s / run 12432.04s] BO iter 2 cycle 0 MDMin step 119 done in 7.65s  unc_max=0.0878 e_max=-461.4577 max_target=-3.6589
+[hb 07:12:30  +   0.01s / iter  1821.81s / run 12432.05s] BO iter 2 cycle 0 MDMin step 120/750 starting (unc_max=0.0878)
+[hb 07:12:45  +  15.12s / iter  1836.93s / run 12447.17s] BO iter 2 cycle 0 MDMin step 120 done in 7.52s  unc_max=0.0888 e_max=-461.4578 max_target=-3.6589
+[hb 07:12:45  +   0.01s / iter  1836.94s / run 12447.17s] BO iter 2 cycle 0 MDMin step 121/750 starting (unc_max=0.0888)
+[hb 07:13:00  +  15.11s / iter  1852.05s / run 12462.28s] BO iter 2 cycle 0 MDMin step 121 done in 7.52s  unc_max=0.0898 e_max=-461.4580 max_target=-3.6589
+[hb 07:13:00  +   0.01s / iter  1852.06s / run 12462.29s] BO iter 2 cycle 0 MDMin step 122/750 starting (unc_max=0.0898)
+[hb 07:13:15  +  15.15s / iter  1867.21s / run 12477.44s] BO iter 2 cycle 0 MDMin step 122 done in 7.55s  unc_max=0.0909 e_max=-461.4581 max_target=-3.6589
+[hb 07:13:15  +   0.01s / iter  1867.21s / run 12477.45s] BO iter 2 cycle 0 MDMin step 123/750 starting (unc_max=0.0909)
+[hb 07:13:31  +  15.23s / iter  1882.44s / run 12492.67s] BO iter 2 cycle 0 MDMin step 123 done in 7.63s  unc_max=0.0919 e_max=-461.4583 max_target=-3.6589
+[hb 07:13:31  +   0.01s / iter  1882.45s / run 12492.68s] BO iter 2 cycle 0 MDMin step 124/750 starting (unc_max=0.0919)
+[hb 07:13:46  +  15.24s / iter  1897.68s / run 12507.92s] BO iter 2 cycle 0 MDMin step 124 done in 7.65s  unc_max=0.0930 e_max=-461.4585 max_target=-3.6589
+[hb 07:13:46  +   0.01s / iter  1897.69s / run 12507.92s] BO iter 2 cycle 0 MDMin step 125/750 starting (unc_max=0.0930)
+[hb 07:14:01  +  15.28s / iter  1912.97s / run 12523.20s] BO iter 2 cycle 0 MDMin step 125 done in 7.69s  unc_max=0.0941 e_max=-461.4585 max_target=-3.6589
+[hb 07:14:01  +   0.01s / iter  1912.97s / run 12523.21s] BO iter 2 cycle 0 MDMin step 126/750 starting (unc_max=0.0941)
+[hb 07:14:16  +  15.26s / iter  1928.23s / run 12538.46s] BO iter 2 cycle 0 MDMin step 126 done in 7.67s  unc_max=0.0952 e_max=-461.4586 max_target=-3.6589
+[hb 07:14:16  +   0.01s / iter  1928.24s / run 12538.47s] BO iter 2 cycle 0 MDMin step 127/750 starting (unc_max=0.0952)
+[hb 07:14:31  +  15.05s / iter  1943.28s / run 12553.51s] BO iter 2 cycle 0 MDMin step 127 done in 7.49s  unc_max=0.0963 e_max=-461.4587 max_target=-3.6589
+[hb 07:14:31  +   0.01s / iter  1943.29s / run 12553.52s] BO iter 2 cycle 0 MDMin step 128/750 starting (unc_max=0.0963)
+[hb 07:14:47  +  15.12s / iter  1958.41s / run 12568.64s] BO iter 2 cycle 0 MDMin step 128 done in 7.52s  unc_max=0.0973 e_max=-461.4588 max_target=-3.6589
+[hb 07:14:47  +   0.01s / iter  1958.42s / run 12568.65s] BO iter 2 cycle 0 MDMin step 129/750 starting (unc_max=0.0973)
+[hb 07:15:02  +  15.08s / iter  1973.49s / run 12583.72s] BO iter 2 cycle 0 MDMin step 129 done in 7.49s  unc_max=0.0981 e_max=-461.4588 max_target=-3.6589
+[hb 07:15:02  +   0.01s / iter  1973.50s / run 12583.73s] BO iter 2 cycle 0 MDMin step 130/750 starting (unc_max=0.0981)
+[hb 07:15:17  +  15.12s / iter  1988.62s / run 12598.85s] BO iter 2 cycle 0 MDMin step 130 done in 7.54s  unc_max=0.0987 e_max=-461.4590 max_target=-3.6589
+[hb 07:15:17  +   0.01s / iter  1988.63s / run 12598.86s] BO iter 2 cycle 0 MDMin step 131/750 starting (unc_max=0.0987)
+[hb 07:15:32  +  15.11s / iter  2003.74s / run 12613.97s] BO iter 2 cycle 0 MDMin step 131 done in 7.53s  unc_max=0.0992 e_max=-461.4591 max_target=-3.6589
+[hb 07:15:32  +   0.01s / iter  2003.74s / run 12613.98s] BO iter 2 cycle 0 MDMin step 132/750 starting (unc_max=0.0992)
+[hb 07:15:47  +  15.13s / iter  2018.88s / run 12629.11s] BO iter 2 cycle 0 MDMin step 132 done in 7.54s  unc_max=0.0998 e_max=-461.4591 max_target=-3.6589
+[hb 07:15:47  +   0.01s / iter  2018.88s / run 12629.11s] BO iter 2 cycle 0 MDMin step 133/750 starting (unc_max=0.0998)
+[hb 07:16:02  +  15.10s / iter  2033.99s / run 12644.22s] BO iter 2 cycle 0 MDMin step 133 done in 7.53s  unc_max=0.1003 e_max=-461.4590 max_target=-3.6589
+[hb 07:16:02  +   0.01s / iter  2033.99s / run 12644.22s] BO iter 2 cycle 0 MDMin step 134/750 starting (unc_max=0.1003)
+[hb 07:16:17  +  15.05s / iter  2049.04s / run 12659.27s] BO iter 2 cycle 0 MDMin step 134 done in 7.58s  unc_max=0.1009 e_max=-461.4591 max_target=-3.6589
+[hb 07:16:17  +   0.01s / iter  2049.05s / run 12659.28s] BO iter 2 cycle 0 MDMin step 135/750 starting (unc_max=0.1009)
+[hb 07:16:32  +  15.01s / iter  2064.05s / run 12674.28s] BO iter 2 cycle 0 MDMin step 135 done in 7.53s  unc_max=0.1015 e_max=-461.4593 max_target=-3.6589
+[hb 07:16:32  +   0.01s / iter  2064.06s / run 12674.29s] BO iter 2 cycle 0 MDMin step 136/750 starting (unc_max=0.1015)
+[hb 07:16:47  +  15.01s / iter  2079.07s / run 12689.30s] BO iter 2 cycle 0 MDMin step 136 done in 7.53s  unc_max=0.1021 e_max=-461.4594 max_target=-3.6589
+[hb 07:16:47  +   0.01s / iter  2079.07s / run 12689.30s] BO iter 2 cycle 0 MDMin step 137/750 starting (unc_max=0.1021)
+[hb 07:17:02  +  15.01s / iter  2094.08s / run 12704.31s] BO iter 2 cycle 0 MDMin step 137 done in 7.52s  unc_max=0.1027 e_max=-461.4594 max_target=-3.6589
+[hb 07:17:02  +   0.01s / iter  2094.09s / run 12704.32s] BO iter 2 cycle 0 MDMin step 138/750 starting (unc_max=0.1027)
+[hb 07:17:17  +  15.04s / iter  2109.12s / run 12719.35s] BO iter 2 cycle 0 MDMin step 138 done in 7.54s  unc_max=0.1033 e_max=-461.4594 max_target=-3.6589
+[hb 07:17:17  +   0.01s / iter  2109.13s / run 12719.36s] BO iter 2 cycle 0 MDMin step 139/750 starting (unc_max=0.1033)
+[hb 07:17:32  +  15.03s / iter  2124.16s / run 12734.39s] BO iter 2 cycle 0 MDMin step 139 done in 7.54s  unc_max=0.1039 e_max=-461.4595 max_target=-3.6589
+[hb 07:17:32  +   0.01s / iter  2124.17s / run 12734.40s] BO iter 2 cycle 0 MDMin step 140/750 starting (unc_max=0.1039)
+[hb 07:17:47  +  15.02s / iter  2139.18s / run 12749.41s] BO iter 2 cycle 0 MDMin step 140 done in 7.53s  unc_max=0.1045 e_max=-461.4594 max_target=-3.6589
+[hb 07:17:47  +   0.01s / iter  2139.19s / run 12749.42s] BO iter 2 cycle 0 MDMin step 141/750 starting (unc_max=0.1045)
+[hb 07:18:02  +  15.02s / iter  2154.21s / run 12764.44s] BO iter 2 cycle 0 MDMin step 141 done in 7.54s  unc_max=0.1051 e_max=-461.4594 max_target=-3.6589
+[hb 07:18:02  +   0.01s / iter  2154.22s / run 12764.45s] BO iter 2 cycle 0 MDMin step 142/750 starting (unc_max=0.1051)
+[hb 07:18:17  +  15.02s / iter  2169.24s / run 12779.47s] BO iter 2 cycle 0 MDMin step 142 done in 7.55s  unc_max=0.1058 e_max=-461.4594 max_target=-3.6589
+[hb 07:18:17  +   0.01s / iter  2169.24s / run 12779.47s] BO iter 2 cycle 0 MDMin step 143/750 starting (unc_max=0.1058)
+[hb 07:18:32  +  14.98s / iter  2184.22s / run 12794.45s] BO iter 2 cycle 0 MDMin step 143 done in 7.50s  unc_max=0.1064 e_max=-461.4596 max_target=-3.6589
+[hb 07:18:32  +   0.01s / iter  2184.23s / run 12794.46s] BO iter 2 cycle 0 MDMin step 144/750 starting (unc_max=0.1064)
+[hb 07:18:48  +  15.26s / iter  2199.49s / run 12809.72s] BO iter 2 cycle 0 MDMin step 144 done in 7.65s  unc_max=0.1071 e_max=-461.4597 max_target=-3.6589
+[hb 07:18:48  +   0.01s / iter  2199.49s / run 12809.73s] BO iter 2 cycle 0 MDMin step 145/750 starting (unc_max=0.1071)
+[hb 07:19:03  +  15.22s / iter  2214.71s / run 12824.94s] BO iter 2 cycle 0 MDMin step 145 done in 7.65s  unc_max=0.1078 e_max=-461.4596 max_target=-3.6589
+[hb 07:19:03  +   0.01s / iter  2214.72s / run 12824.95s] BO iter 2 cycle 0 MDMin step 146/750 starting (unc_max=0.1078)
+[hb 07:19:18  +  15.21s / iter  2229.92s / run 12840.15s] BO iter 2 cycle 0 MDMin step 146 done in 7.61s  unc_max=0.1085 e_max=-461.4597 max_target=-3.6589
+[hb 07:19:18  +   0.01s / iter  2229.93s / run 12840.16s] BO iter 2 cycle 0 MDMin step 147/750 starting (unc_max=0.1085)
+[hb 07:19:33  +  15.16s / iter  2245.09s / run 12855.32s] BO iter 2 cycle 0 MDMin step 147 done in 7.61s  unc_max=0.1092 e_max=-461.4598 max_target=-3.6589
+[hb 07:19:33  +   0.01s / iter  2245.10s / run 12855.33s] BO iter 2 cycle 0 MDMin step 148/750 starting (unc_max=0.1092)
+[hb 07:19:48  +  15.12s / iter  2260.22s / run 12870.45s] BO iter 2 cycle 0 MDMin step 148 done in 7.50s  unc_max=0.1099 e_max=-461.4599 max_target=-3.6589
+[hb 07:19:48  +   0.01s / iter  2260.22s / run 12870.45s] BO iter 2 cycle 0 MDMin step 149/750 starting (unc_max=0.1099)
+[hb 07:20:03  +  15.09s / iter  2275.32s / run 12885.55s] BO iter 2 cycle 0 MDMin step 149 done in 7.47s  unc_max=0.1106 e_max=-461.4599 max_target=-3.6589
+[hb 07:20:03  +   0.01s / iter  2275.32s / run 12885.55s] BO iter 2 cycle 0 MDMin step 150/750 starting (unc_max=0.1106)
+[hb 07:20:19  +  15.11s / iter  2290.43s / run 12900.66s] BO iter 2 cycle 0 MDMin step 150 done in 7.50s  unc_max=0.1113 e_max=-461.4599 max_target=-3.6589
+[hb 07:20:19  +   0.01s / iter  2290.44s / run 12900.67s] BO iter 2 cycle 0 MDMin step 151/750 starting (unc_max=0.1113)
+[hb 07:20:34  +  15.09s / iter  2305.52s / run 12915.75s] BO iter 2 cycle 0 MDMin step 151 done in 7.50s  unc_max=0.1121 e_max=-461.4599 max_target=-3.6589
+[hb 07:20:34  +   0.01s / iter  2305.53s / run 12915.76s] BO iter 2 cycle 0 MDMin step 152/750 starting (unc_max=0.1121)
+[hb 07:20:49  +  15.10s / iter  2320.63s / run 12930.86s] BO iter 2 cycle 0 MDMin step 152 done in 7.48s  unc_max=0.1128 e_max=-461.4600 max_target=-3.6589
+[hb 07:20:49  +   0.01s / iter  2320.64s / run 12930.87s] BO iter 2 cycle 0 MDMin step 153/750 starting (unc_max=0.1128)
+[hb 07:21:04  +  15.08s / iter  2335.72s / run 12945.95s] BO iter 2 cycle 0 MDMin step 153 done in 7.46s  unc_max=0.1136 e_max=-461.4600 max_target=-3.6589
+[hb 07:21:04  +   0.01s / iter  2335.72s / run 12945.96s] BO iter 2 cycle 0 MDMin step 154/750 starting (unc_max=0.1136)
+[hb 07:21:19  +  15.16s / iter  2350.89s / run 12961.12s] BO iter 2 cycle 0 MDMin step 154 done in 7.55s  unc_max=0.1144 e_max=-461.4601 max_target=-3.6589
+[hb 07:21:19  +   0.01s / iter  2350.89s / run 12961.12s] BO iter 2 cycle 0 MDMin step 155/750 starting (unc_max=0.1144)
+[hb 07:21:34  +  15.12s / iter  2366.02s / run 12976.25s] BO iter 2 cycle 0 MDMin step 155 done in 7.50s  unc_max=0.1152 e_max=-461.4601 max_target=-3.6589
+[hb 07:21:34  +   0.01s / iter  2366.02s / run 12976.25s] BO iter 2 cycle 0 MDMin step 156/750 starting (unc_max=0.1152)
+[hb 07:21:49  +  14.96s / iter  2380.98s / run 12991.21s] BO iter 2 cycle 0 MDMin step 156 done in 7.49s  unc_max=0.1160 e_max=-461.4602 max_target=-3.6589
+[hb 07:21:49  +   0.01s / iter  2380.98s / run 12991.22s] BO iter 2 cycle 0 MDMin step 157/750 starting (unc_max=0.1160)
+[hb 07:22:04  +  14.94s / iter  2395.93s / run 13006.16s] BO iter 2 cycle 0 MDMin step 157 done in 7.50s  unc_max=0.1168 e_max=-461.4602 max_target=-3.6589
+[hb 07:22:04  +   0.01s / iter  2395.93s / run 13006.16s] BO iter 2 cycle 0 MDMin step 158/750 starting (unc_max=0.1168)
+[hb 07:22:19  +  14.92s / iter  2410.86s / run 13021.09s] BO iter 2 cycle 0 MDMin step 158 done in 7.51s  unc_max=0.1176 e_max=-461.4602 max_target=-3.6589
+[hb 07:22:19  +   0.01s / iter  2410.86s / run 13021.09s] BO iter 2: inner loop DONE (ml_cycles_used=0, mdmin_steps_total=158, reason=MDMin converged in 158 steps)
+[hb 07:22:26  +   7.47s / iter  2418.33s / run 13028.56s] BO iter 2: acquisition 'uncertainty_then_ucb' picking next image
+[hb 07:22:26  +   0.03s / iter  2418.36s / run 13028.59s] BO iter 2: acquisition picked image 3 (interior idx=2)
+[hb 07:22:26  +   0.00s / iter  2418.36s / run 13028.59s] BO iter 2: REAL CALCULATOR (VASP) starting on image 3
+[CHGCAR] reusing wavefunction from saved_wavefunctions/01
+[hb 08:39:11  +4604.91s / iter  7023.27s / run 17633.50s] BO iter 2: REAL CALCULATOR (VASP) DONE in 4604.90s (E_true=-461.7866, E_delta=-3.7670, fmax_true=0.3287, fmax_delta=0.3628)
+
+
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-07-04 08:39:11 |             0.000000|             0.000000|      0.000000|      0.000000|  0.009488|
+| ML-NEB |     1| 2026-07-04 08:39:11 |             0.000000|             0.000000|      0.000000|      0.000000|  3.837687|
+| ML-NEB |     2| 2026-07-04 08:39:11 |             0.740330|             0.526010|      0.117580|      0.071580|  0.328747|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+
+[BO iteration 2] timing breakdown
+      GP training (covariance fit)        1.766s
+      Inner NEB loop (MDMin total)     40m 9.097s
+        └─ avg per MDMin step             7.594s
+      Acquisition function                0.030s
+      Real calculator (e.g. VASP)      76m44.898s
+      Bookkeeping (CSV+traj+print)        0.286s
+      TOTAL iteration                  117m 3.577s
+      ML cycles used                   : 0  (0=initial path, 1=last predicted path)
+      MDMin steps performed            : 158
+      Inner-loop exit reason           : MDMin converged in 158 steps
+      Acquisition picked image         : 3 (out of 9; interior idx=2)
+      GP training-set size             : 4
+      GP optimised kernel              : [{'type': 'gaussian', 'width': 1.6079990863800049, 'dimension': 'single', 'scaling': 0.03739752992987633, 'bounds': ((0.1, 4.2554767868359935),), 'scaling_bounds': ((0.03739752630108905, 0.03739752630108905),)}, {'type': 'noise_multi', 'hyperparameters': [0.004999999422580004, 0.0005000000819563866], 'bounds': ((0.001, 0.005), (0.0005, 0.002))}]
+      Predicted MEP (per-image diagnostics):
+          idx |   E (eV)    | fmax (GP) |  2s unc (eV)
+            0 |  -462.20048 |    0.0111 |     0.000000
+            1 |  -462.07649 |    0.2079 |     0.034219
+            2 |  -461.77197 |    0.2077 |     0.079763
+            3 |  -461.61294 |    0.1470 |     0.117585
+            4 |  -461.46015 |    0.0100 |     0.091415
+            5 |  -461.55871 |    0.1974 |     0.082066
+            6 |  -461.78628 |    0.2206 |     0.066647
+            7 |  -461.95033 |    0.1034 |     0.029349
+            8 |  -461.98616 |    0.0095 |     0.000000
+
+[hb 08:39:12  +   0.00s / iter     0.00s / run 17633.81s] BO iter 3: START (n_train=4)
+[hb 08:39:12  +   0.00s / iter     0.00s / run 17633.81s] BO iter 3: GP training started (n_train=4, d_free=141)
+
+
+Training a Gaussian process...
+Number of training points: 4
+Gaussian process trained.
+[hb 08:39:14  +   2.36s / iter     2.36s / run 17636.17s] BO iter 3: GP training DONE
+[hb 08:39:14  +   0.01s / iter     2.37s / run 17636.18s] BO iter 3: inner cycle 0/2 building NEB images (n_images=9)
+[hb 08:39:14  +   0.00s / iter     2.37s / run 17636.18s] BO iter 3: cycle 0 computing initial-path GP energies+forces (9 images)
+[hb 08:39:29  +  15.25s / iter    17.62s / run 17651.43s] BO iter 3: cycle 0 initial-path unc_max=0.0261 (threshold=0.2500)
+[hb 08:39:29  +   0.05s / iter    17.66s / run 17651.48s] BO iter 3 cycle 0 MDMin step 1/750 starting (unc_max=0.0261)
+[hb 08:39:45  +  15.16s / iter    32.83s / run 17666.64s] BO iter 3 cycle 0 MDMin step 1 done in 7.65s  unc_max=0.0261 e_max=-459.9313 max_target=-3.6589
+[hb 08:39:45  +   0.01s / iter    32.83s / run 17666.65s] BO iter 3 cycle 0 MDMin step 2/750 starting (unc_max=0.0261)
+[hb 08:40:00  +  15.04s / iter    47.87s / run 17681.69s] BO iter 3 cycle 0 MDMin step 2 done in 7.54s  unc_max=0.0261 e_max=-459.9980 max_target=-3.6589
+[hb 08:40:00  +   0.01s / iter    47.88s / run 17681.69s] BO iter 3 cycle 0 MDMin step 3/750 starting (unc_max=0.0261)
+[hb 08:40:15  +  15.07s / iter    62.95s / run 17696.76s] BO iter 3 cycle 0 MDMin step 3 done in 7.58s  unc_max=0.0261 e_max=-460.1020 max_target=-3.6589
+[hb 08:40:15  +   0.01s / iter    62.95s / run 17696.76s] BO iter 3 cycle 0 MDMin step 4/750 starting (unc_max=0.0261)
+[hb 08:40:30  +  15.06s / iter    78.01s / run 17711.82s] BO iter 3 cycle 0 MDMin step 4 done in 7.55s  unc_max=0.0262 e_max=-460.2337 max_target=-3.6589
+[hb 08:40:30  +   0.01s / iter    78.01s / run 17711.83s] BO iter 3 cycle 0 MDMin step 5/750 starting (unc_max=0.0262)
+[hb 08:40:45  +  15.13s / iter    93.14s / run 17726.96s] BO iter 3 cycle 0 MDMin step 5 done in 7.60s  unc_max=0.0263 e_max=-460.3821 max_target=-3.6589
+[hb 08:40:45  +   0.01s / iter    93.15s / run 17726.96s] BO iter 3 cycle 0 MDMin step 6/750 starting (unc_max=0.0263)
+[hb 08:41:00  +  15.13s / iter   108.29s / run 17742.10s] BO iter 3 cycle 0 MDMin step 6 done in 7.59s  unc_max=0.0266 e_max=-460.5357 max_target=-3.6589
+[hb 08:41:00  +   0.01s / iter   108.29s / run 17742.10s] BO iter 3 cycle 0 MDMin step 7/750 starting (unc_max=0.0266)
+[hb 08:41:15  +  15.08s / iter   123.37s / run 17757.19s] BO iter 3 cycle 0 MDMin step 7 done in 7.60s  unc_max=0.0270 e_max=-460.6846 max_target=-3.6589
+[hb 08:41:15  +   0.01s / iter   123.38s / run 17757.19s] BO iter 3 cycle 0 MDMin step 8/750 starting (unc_max=0.0270)
+[hb 08:41:30  +  15.01s / iter   138.39s / run 17772.20s] BO iter 3 cycle 0 MDMin step 8 done in 7.53s  unc_max=0.0275 e_max=-460.8212 max_target=-3.6589
+[hb 08:41:30  +   0.01s / iter   138.40s / run 17772.21s] BO iter 3 cycle 0 MDMin step 9/750 starting (unc_max=0.0275)
+[hb 08:41:45  +  15.01s / iter   153.40s / run 17787.22s] BO iter 3 cycle 0 MDMin step 9 done in 7.53s  unc_max=0.0283 e_max=-460.9405 max_target=-3.6589
+[hb 08:41:45  +   0.01s / iter   153.41s / run 17787.22s] BO iter 3 cycle 0 MDMin step 10/750 starting (unc_max=0.0283)
+[hb 08:42:00  +  15.04s / iter   168.45s / run 17802.26s] BO iter 3 cycle 0 MDMin step 10 done in 7.54s  unc_max=0.0293 e_max=-461.0405 max_target=-3.6589
+[hb 08:42:00  +   0.01s / iter   168.45s / run 17802.27s] BO iter 3 cycle 0 MDMin step 11/750 starting (unc_max=0.0293)
+[hb 08:42:15  +  15.06s / iter   183.51s / run 17817.32s] BO iter 3 cycle 0 MDMin step 11 done in 7.56s  unc_max=0.0305 e_max=-461.1221 max_target=-3.6589
+[hb 08:42:15  +   0.01s / iter   183.52s / run 17817.33s] BO iter 3 cycle 0 MDMin step 12/750 starting (unc_max=0.0305)
+[hb 08:42:30  +  15.05s / iter   198.57s / run 17832.38s] BO iter 3 cycle 0 MDMin step 12 done in 7.56s  unc_max=0.0324 e_max=-461.1877 max_target=-3.6589
+[hb 08:42:30  +   0.01s / iter   198.58s / run 17832.39s] BO iter 3 cycle 0 MDMin step 13/750 starting (unc_max=0.0324)
+[hb 08:42:45  +  15.03s / iter   213.60s / run 17847.42s] BO iter 3 cycle 0 MDMin step 13 done in 7.56s  unc_max=0.0344 e_max=-461.2413 max_target=-3.6589
+[hb 08:42:45  +   0.01s / iter   213.61s / run 17847.42s] BO iter 3 cycle 0 MDMin step 14/750 starting (unc_max=0.0344)
+[hb 08:43:00  +  15.07s / iter   228.68s / run 17862.50s] BO iter 3 cycle 0 MDMin step 14 done in 7.58s  unc_max=0.0363 e_max=-461.2861 max_target=-3.6589
+[hb 08:43:00  +   0.01s / iter   228.69s / run 17862.50s] BO iter 3 cycle 0 MDMin step 15/750 starting (unc_max=0.0363)
+[hb 08:43:15  +  15.08s / iter   243.77s / run 17877.58s] BO iter 3 cycle 0 MDMin step 15 done in 7.59s  unc_max=0.0381 e_max=-461.3247 max_target=-3.6589
+[hb 08:43:15  +   0.01s / iter   243.77s / run 17877.59s] BO iter 3 cycle 0 MDMin step 16/750 starting (unc_max=0.0381)
+[hb 08:43:30  +  14.74s / iter   258.51s / run 17892.33s] BO iter 3 cycle 0 MDMin step 16 done in 7.41s  unc_max=0.0399 e_max=-461.3581 max_target=-3.6589
+[hb 08:43:30  +   0.01s / iter   258.52s / run 17892.33s] BO iter 3 cycle 0 MDMin step 17/750 starting (unc_max=0.0399)
+[hb 08:43:45  +  14.70s / iter   273.22s / run 17907.03s] BO iter 3 cycle 0 MDMin step 17 done in 7.38s  unc_max=0.0415 e_max=-461.3876 max_target=-3.6589
+[hb 08:43:45  +   0.01s / iter   273.22s / run 17907.04s] BO iter 3 cycle 0 MDMin step 18/750 starting (unc_max=0.0415)
+[hb 08:44:00  +  14.93s / iter   288.16s / run 17921.97s] BO iter 3 cycle 0 MDMin step 18 done in 7.40s  unc_max=0.0431 e_max=-461.4140 max_target=-3.6589
+[hb 08:44:00  +   0.01s / iter   288.16s / run 17921.98s] BO iter 3 cycle 0 MDMin step 19/750 starting (unc_max=0.0431)
+[hb 08:44:15  +  15.11s / iter   303.27s / run 17937.08s] BO iter 3 cycle 0 MDMin step 19 done in 7.58s  unc_max=0.0447 e_max=-461.4376 max_target=-3.6589
+[hb 08:44:15  +   0.01s / iter   303.28s / run 17937.09s] BO iter 3 cycle 0 MDMin step 20/750 starting (unc_max=0.0447)
+[hb 08:44:30  +  15.04s / iter   318.31s / run 17952.13s] BO iter 3 cycle 0 MDMin step 20 done in 7.51s  unc_max=0.0461 e_max=-461.4588 max_target=-3.6589
+[hb 08:44:30  +   0.01s / iter   318.32s / run 17952.13s] BO iter 3 cycle 0 MDMin step 21/750 starting (unc_max=0.0461)
+[hb 08:44:45  +  15.06s / iter   333.38s / run 17967.20s] BO iter 3 cycle 0 MDMin step 21 done in 7.54s  unc_max=0.0475 e_max=-461.4784 max_target=-3.6589
+[hb 08:44:45  +   0.01s / iter   333.39s / run 17967.20s] BO iter 3 cycle 0 MDMin step 22/750 starting (unc_max=0.0475)
+[hb 08:45:00  +  14.97s / iter   348.36s / run 17982.18s] BO iter 3 cycle 0 MDMin step 22 done in 7.53s  unc_max=0.0488 e_max=-461.4963 max_target=-3.6589
+[hb 08:45:00  +   0.01s / iter   348.37s / run 17982.18s] BO iter 3 cycle 0 MDMin step 23/750 starting (unc_max=0.0488)
+[hb 08:45:15  +  15.06s / iter   363.43s / run 17997.24s] BO iter 3 cycle 0 MDMin step 23 done in 7.56s  unc_max=0.0499 e_max=-461.5124 max_target=-3.6589
+[hb 08:45:15  +   0.01s / iter   363.43s / run 17997.25s] BO iter 3 cycle 0 MDMin step 24/750 starting (unc_max=0.0499)
+[hb 08:45:30  +  14.96s / iter   378.40s / run 18012.21s] BO iter 3 cycle 0 MDMin step 24 done in 7.51s  unc_max=0.0510 e_max=-461.5275 max_target=-3.6589
+[hb 08:45:30  +   0.01s / iter   378.40s / run 18012.22s] BO iter 3 cycle 0 MDMin step 25/750 starting (unc_max=0.0510)
+[hb 08:45:45  +  14.99s / iter   393.40s / run 18027.21s] BO iter 3 cycle 0 MDMin step 25 done in 7.53s  unc_max=0.0521 e_max=-461.5411 max_target=-3.6589
+[hb 08:45:45  +   0.01s / iter   393.40s / run 18027.22s] BO iter 3 cycle 0 MDMin step 26/750 starting (unc_max=0.0521)
+[hb 08:46:00  +  14.98s / iter   408.38s / run 18042.20s] BO iter 3 cycle 0 MDMin step 26 done in 7.52s  unc_max=0.0531 e_max=-461.5533 max_target=-3.6589
+[hb 08:46:00  +   0.01s / iter   408.39s / run 18042.20s] BO iter 3 cycle 0 MDMin step 27/750 starting (unc_max=0.0531)
+[hb 08:46:15  +  15.03s / iter   423.41s / run 18057.23s] BO iter 3 cycle 0 MDMin step 27 done in 7.55s  unc_max=0.0541 e_max=-461.5642 max_target=-3.6589
+[hb 08:46:15  +   0.01s / iter   423.42s / run 18057.23s] BO iter 3 cycle 0 MDMin step 28/750 starting (unc_max=0.0541)
+[hb 08:46:30  +  15.08s / iter   438.50s / run 18072.32s] BO iter 3 cycle 0 MDMin step 28 done in 7.62s  unc_max=0.0553 e_max=-461.5735 max_target=-3.6589
+[hb 08:46:30  +   0.01s / iter   438.51s / run 18072.32s] BO iter 3 cycle 0 MDMin step 29/750 starting (unc_max=0.0553)
+[hb 08:46:46  +  15.32s / iter   453.82s / run 18087.64s] BO iter 3 cycle 0 MDMin step 29 done in 7.68s  unc_max=0.0565 e_max=-461.5816 max_target=-3.6589
+[hb 08:46:46  +   0.01s / iter   453.83s / run 18087.64s] BO iter 3 cycle 0 MDMin step 30/750 starting (unc_max=0.0565)
+[hb 08:47:01  +  15.24s / iter   469.07s / run 18102.88s] BO iter 3 cycle 0 MDMin step 30 done in 7.64s  unc_max=0.0576 e_max=-461.5881 max_target=-3.6589
+[hb 08:47:01  +   0.01s / iter   469.07s / run 18102.89s] BO iter 3 cycle 0 MDMin step 31/750 starting (unc_max=0.0576)
+[hb 08:47:16  +  15.28s / iter   484.36s / run 18118.17s] BO iter 3 cycle 0 MDMin step 31 done in 7.70s  unc_max=0.0587 e_max=-461.5936 max_target=-3.6589
+[hb 08:47:16  +   0.01s / iter   484.36s / run 18118.18s] BO iter 3 cycle 0 MDMin step 32/750 starting (unc_max=0.0587)
+[hb 08:47:31  +  14.88s / iter   499.24s / run 18133.06s] BO iter 3 cycle 0 MDMin step 32 done in 7.47s  unc_max=0.0597 e_max=-461.5979 max_target=-3.6589
+[hb 08:47:31  +   0.01s / iter   499.25s / run 18133.06s] BO iter 3 cycle 0 MDMin step 33/750 starting (unc_max=0.0597)
+[hb 08:47:46  +  14.91s / iter   514.16s / run 18147.97s] BO iter 3 cycle 0 MDMin step 33 done in 7.48s  unc_max=0.0607 e_max=-461.6012 max_target=-3.6589
+[hb 08:47:46  +   0.01s / iter   514.17s / run 18147.98s] BO iter 3 cycle 0 MDMin step 34/750 starting (unc_max=0.0607)
+[hb 08:48:01  +  15.02s / iter   529.19s / run 18163.00s] BO iter 3 cycle 0 MDMin step 34 done in 7.49s  unc_max=0.0618 e_max=-461.6035 max_target=-3.6589
+[hb 08:48:01  +   0.01s / iter   529.19s / run 18163.01s] BO iter 3 cycle 0 MDMin step 35/750 starting (unc_max=0.0618)
+[hb 08:48:16  +  15.24s / iter   544.44s / run 18178.25s] BO iter 3 cycle 0 MDMin step 35 done in 7.66s  unc_max=0.0624 e_max=-461.6031 max_target=-3.6589
+[hb 08:48:16  +   0.01s / iter   544.44s / run 18178.26s] BO iter 3 cycle 0 MDMin step 36/750 starting (unc_max=0.0624)
+[hb 08:48:31  +  15.24s / iter   559.69s / run 18193.50s] BO iter 3 cycle 0 MDMin step 36 done in 7.64s  unc_max=0.0624 e_max=-461.6032 max_target=-3.6589
+[hb 08:48:31  +   0.01s / iter   559.69s / run 18193.51s] BO iter 3 cycle 0 MDMin step 37/750 starting (unc_max=0.0624)
+[hb 08:48:47  +  15.10s / iter   574.79s / run 18208.61s] BO iter 3 cycle 0 MDMin step 37 done in 7.63s  unc_max=0.0625 e_max=-461.6032 max_target=-3.6589
+[hb 08:48:47  +   0.01s / iter   574.80s / run 18208.61s] BO iter 3 cycle 0 MDMin step 38/750 starting (unc_max=0.0625)
+[hb 08:49:02  +  15.01s / iter   589.81s / run 18223.62s] BO iter 3 cycle 0 MDMin step 38 done in 7.52s  unc_max=0.0625 e_max=-461.6034 max_target=-3.6589
+[hb 08:49:02  +   0.01s / iter   589.82s / run 18223.63s] BO iter 3 cycle 0 MDMin step 39/750 starting (unc_max=0.0625)
+[hb 08:49:17  +  15.03s / iter   604.85s / run 18238.66s] BO iter 3 cycle 0 MDMin step 39 done in 7.55s  unc_max=0.0625 e_max=-461.6036 max_target=-3.6589
+[hb 08:49:17  +   0.01s / iter   604.85s / run 18238.67s] BO iter 3 cycle 0 MDMin step 40/750 starting (unc_max=0.0625)
+[hb 08:49:32  +  15.00s / iter   619.85s / run 18253.67s] BO iter 3 cycle 0 MDMin step 40 done in 7.53s  unc_max=0.0625 e_max=-461.6039 max_target=-3.6589
+[hb 08:49:32  +   0.01s / iter   619.86s / run 18253.67s] BO iter 3 cycle 0 MDMin step 41/750 starting (unc_max=0.0625)
+[hb 08:49:47  +  15.01s / iter   634.87s / run 18268.68s] BO iter 3 cycle 0 MDMin step 41 done in 7.52s  unc_max=0.0626 e_max=-461.6041 max_target=-3.6589
+[hb 08:49:47  +   0.01s / iter   634.87s / run 18268.69s] BO iter 3 cycle 0 MDMin step 42/750 starting (unc_max=0.0626)
+[hb 08:50:02  +  15.00s / iter   649.87s / run 18283.68s] BO iter 3 cycle 0 MDMin step 42 done in 7.53s  unc_max=0.0626 e_max=-461.6044 max_target=-3.6589
+[hb 08:50:02  +   0.01s / iter   649.88s / run 18283.69s] BO iter 3 cycle 0 MDMin step 43/750 starting (unc_max=0.0626)
+[hb 08:50:17  +  15.03s / iter   664.90s / run 18298.72s] BO iter 3 cycle 0 MDMin step 43 done in 7.56s  unc_max=0.0626 e_max=-461.6047 max_target=-3.6589
+[hb 08:50:17  +   0.01s / iter   664.91s / run 18298.72s] BO iter 3 cycle 0 MDMin step 44/750 starting (unc_max=0.0626)
+[hb 08:50:32  +  14.99s / iter   679.90s / run 18313.72s] BO iter 3 cycle 0 MDMin step 44 done in 7.52s  unc_max=0.0627 e_max=-461.6051 max_target=-3.6589
+[hb 08:50:32  +   0.01s / iter   679.91s / run 18313.72s] BO iter 3 cycle 0 MDMin step 45/750 starting (unc_max=0.0627)
+[hb 08:50:47  +  15.01s / iter   694.91s / run 18328.73s] BO iter 3 cycle 0 MDMin step 45 done in 7.53s  unc_max=0.0627 e_max=-461.6054 max_target=-3.6589
+[hb 08:50:47  +   0.01s / iter   694.92s / run 18328.73s] BO iter 3 cycle 0 MDMin step 46/750 starting (unc_max=0.0627)
+[hb 08:51:02  +  15.00s / iter   709.92s / run 18343.74s] BO iter 3 cycle 0 MDMin step 46 done in 7.52s  unc_max=0.0628 e_max=-461.6055 max_target=-3.6589
+[hb 08:51:02  +   0.01s / iter   709.93s / run 18343.74s] BO iter 3 cycle 0 MDMin step 47/750 starting (unc_max=0.0628)
+[hb 08:51:17  +  15.01s / iter   724.94s / run 18358.75s] BO iter 3 cycle 0 MDMin step 47 done in 7.55s  unc_max=0.0629 e_max=-461.6056 max_target=-3.6589
+[hb 08:51:17  +   0.01s / iter   724.95s / run 18358.76s] BO iter 3 cycle 0 MDMin step 48/750 starting (unc_max=0.0629)
+[hb 08:51:32  +  14.99s / iter   739.94s / run 18373.75s] BO iter 3 cycle 0 MDMin step 48 done in 7.52s  unc_max=0.0629 e_max=-461.6058 max_target=-3.6589
+[hb 08:51:32  +   0.01s / iter   739.94s / run 18373.76s] BO iter 3 cycle 0 MDMin step 49/750 starting (unc_max=0.0629)
+[hb 08:51:47  +  14.98s / iter   754.92s / run 18388.73s] BO iter 3 cycle 0 MDMin step 49 done in 7.52s  unc_max=0.0630 e_max=-461.6059 max_target=-3.6589
+[hb 08:51:47  +   0.01s / iter   754.93s / run 18388.74s] BO iter 3 cycle 0 MDMin step 50/750 starting (unc_max=0.0630)
+[hb 08:52:02  +  15.16s / iter   770.09s / run 18403.90s] BO iter 3 cycle 0 MDMin step 50 done in 7.57s  unc_max=0.0631 e_max=-461.6060 max_target=-3.6589
+[hb 08:52:02  +   0.01s / iter   770.09s / run 18403.91s] BO iter 3 cycle 0 MDMin step 51/750 starting (unc_max=0.0631)
+[hb 08:52:17  +  15.27s / iter   785.36s / run 18419.18s] BO iter 3 cycle 0 MDMin step 51 done in 7.68s  unc_max=0.0631 e_max=-461.6061 max_target=-3.6589
+[hb 08:52:17  +   0.01s / iter   785.37s / run 18419.18s] BO iter 3 cycle 0 MDMin step 52/750 starting (unc_max=0.0631)
+[hb 08:52:32  +  15.19s / iter   800.56s / run 18434.37s] BO iter 3 cycle 0 MDMin step 52 done in 7.62s  unc_max=0.0632 e_max=-461.6062 max_target=-3.6589
+[hb 08:52:32  +   0.01s / iter   800.56s / run 18434.38s] BO iter 3 cycle 0 MDMin step 53/750 starting (unc_max=0.0632)
+[hb 08:52:47  +  15.21s / iter   815.77s / run 18449.58s] BO iter 3 cycle 0 MDMin step 53 done in 7.63s  unc_max=0.0633 e_max=-461.6064 max_target=-3.6589
+[hb 08:52:47  +   0.01s / iter   815.77s / run 18449.59s] BO iter 3 cycle 0 MDMin step 54/750 starting (unc_max=0.0633)
+[hb 08:53:03  +  15.24s / iter   831.01s / run 18464.82s] BO iter 3 cycle 0 MDMin step 54 done in 7.65s  unc_max=0.0634 e_max=-461.6064 max_target=-3.6589
+[hb 08:53:03  +   0.01s / iter   831.02s / run 18464.83s] BO iter 3 cycle 0 MDMin step 55/750 starting (unc_max=0.0634)
+[hb 08:53:18  +  15.25s / iter   846.27s / run 18480.08s] BO iter 3 cycle 0 MDMin step 55 done in 7.67s  unc_max=0.0634 e_max=-461.6066 max_target=-3.6589
+[hb 08:53:18  +   0.01s / iter   846.27s / run 18480.09s] BO iter 3 cycle 0 MDMin step 56/750 starting (unc_max=0.0634)
+[hb 08:53:33  +  15.21s / iter   861.49s / run 18495.30s] BO iter 3 cycle 0 MDMin step 56 done in 7.63s  unc_max=0.0635 e_max=-461.6067 max_target=-3.6589
+[hb 08:53:33  +   0.01s / iter   861.49s / run 18495.31s] BO iter 3 cycle 0 MDMin step 57/750 starting (unc_max=0.0635)
+[hb 08:53:48  +  15.12s / iter   876.61s / run 18510.42s] BO iter 3 cycle 0 MDMin step 57 done in 7.64s  unc_max=0.0636 e_max=-461.6068 max_target=-3.6589
+[hb 08:53:48  +   0.01s / iter   876.61s / run 18510.43s] BO iter 3 cycle 0 MDMin step 58/750 starting (unc_max=0.0636)
+[hb 08:54:03  +  15.09s / iter   891.71s / run 18525.52s] BO iter 3 cycle 0 MDMin step 58 done in 7.63s  unc_max=0.0637 e_max=-461.6069 max_target=-3.6589
+[hb 08:54:03  +   0.01s / iter   891.71s / run 18525.53s] BO iter 3 cycle 0 MDMin step 59/750 starting (unc_max=0.0637)
+[hb 08:54:19  +  15.11s / iter   906.82s / run 18540.63s] BO iter 3 cycle 0 MDMin step 59 done in 7.66s  unc_max=0.0638 e_max=-461.6070 max_target=-3.6589
+[hb 08:54:19  +   0.01s / iter   906.82s / run 18540.64s] BO iter 3 cycle 0 MDMin step 60/750 starting (unc_max=0.0638)
+[hb 08:54:34  +  15.11s / iter   921.93s / run 18555.75s] BO iter 3 cycle 0 MDMin step 60 done in 7.64s  unc_max=0.0639 e_max=-461.6072 max_target=-3.6589
+[hb 08:54:34  +   0.01s / iter   921.94s / run 18555.75s] BO iter 3 cycle 0 MDMin step 61/750 starting (unc_max=0.0639)
+[hb 08:54:49  +  15.10s / iter   937.04s / run 18570.85s] BO iter 3 cycle 0 MDMin step 61 done in 7.51s  unc_max=0.0640 e_max=-461.6072 max_target=-3.6589
+[hb 08:54:49  +   0.01s / iter   937.05s / run 18570.86s] BO iter 3 cycle 0 MDMin step 62/750 starting (unc_max=0.0640)
+[hb 08:55:04  +  15.11s / iter   952.15s / run 18585.97s] BO iter 3 cycle 0 MDMin step 62 done in 7.53s  unc_max=0.0641 e_max=-461.6073 max_target=-3.6589
+[hb 08:55:04  +   0.01s / iter   952.16s / run 18585.97s] BO iter 3 cycle 0 MDMin step 63/750 starting (unc_max=0.0641)
+[hb 08:55:19  +  15.13s / iter   967.29s / run 18601.11s] BO iter 3 cycle 0 MDMin step 63 done in 7.55s  unc_max=0.0642 e_max=-461.6075 max_target=-3.6589
+[hb 08:55:19  +   0.01s / iter   967.30s / run 18601.11s] BO iter 3 cycle 0 MDMin step 64/750 starting (unc_max=0.0642)
+[hb 08:55:34  +  15.09s / iter   982.39s / run 18616.20s] BO iter 3 cycle 0 MDMin step 64 done in 7.51s  unc_max=0.0643 e_max=-461.6075 max_target=-3.6589
+[hb 08:55:34  +   0.01s / iter   982.40s / run 18616.21s] BO iter 3 cycle 0 MDMin step 65/750 starting (unc_max=0.0643)
+[hb 08:55:49  +  15.10s / iter   997.50s / run 18631.31s] BO iter 3 cycle 0 MDMin step 65 done in 7.51s  unc_max=0.0644 e_max=-461.6077 max_target=-3.6589
+[hb 08:55:49  +   0.01s / iter   997.51s / run 18631.32s] BO iter 3 cycle 0 MDMin step 66/750 starting (unc_max=0.0644)
+[hb 08:56:04  +  15.12s / iter  1012.63s / run 18646.44s] BO iter 3 cycle 0 MDMin step 66 done in 7.53s  unc_max=0.0645 e_max=-461.6079 max_target=-3.6589
+[hb 08:56:04  +   0.01s / iter  1012.63s / run 18646.45s] BO iter 3 cycle 0 MDMin step 67/750 starting (unc_max=0.0645)
+[hb 08:56:19  +  15.13s / iter  1027.77s / run 18661.58s] BO iter 3 cycle 0 MDMin step 67 done in 7.56s  unc_max=0.0646 e_max=-461.6079 max_target=-3.6589
+[hb 08:56:19  +   0.01s / iter  1027.77s / run 18661.58s] BO iter 3 cycle 0 MDMin step 68/750 starting (unc_max=0.0646)
+[hb 08:56:35  +  15.08s / iter  1042.85s / run 18676.67s] BO iter 3 cycle 0 MDMin step 68 done in 7.51s  unc_max=0.0647 e_max=-461.6082 max_target=-3.6589
+[hb 08:56:35  +   0.01s / iter  1042.86s / run 18676.67s] BO iter 3 cycle 0 MDMin step 69/750 starting (unc_max=0.0647)
+[hb 08:56:50  +  15.08s / iter  1057.95s / run 18691.76s] BO iter 3 cycle 0 MDMin step 69 done in 7.51s  unc_max=0.0649 e_max=-461.6083 max_target=-3.6589
+[hb 08:56:50  +   0.01s / iter  1057.95s / run 18691.76s] BO iter 3 cycle 0 MDMin step 70/750 starting (unc_max=0.0649)
+[hb 08:57:05  +  15.11s / iter  1073.06s / run 18706.87s] BO iter 3 cycle 0 MDMin step 70 done in 7.52s  unc_max=0.0650 e_max=-461.6084 max_target=-3.6589
+[hb 08:57:05  +   0.01s / iter  1073.06s / run 18706.88s] BO iter 3 cycle 0 MDMin step 71/750 starting (unc_max=0.0650)
+[hb 08:57:20  +  15.12s / iter  1088.18s / run 18722.00s] BO iter 3 cycle 0 MDMin step 71 done in 7.54s  unc_max=0.0651 e_max=-461.6086 max_target=-3.6589
+[hb 08:57:20  +   0.01s / iter  1088.19s / run 18722.00s] BO iter 3 cycle 0 MDMin step 72/750 starting (unc_max=0.0651)
+[hb 08:57:35  +  15.10s / iter  1103.29s / run 18737.10s] BO iter 3 cycle 0 MDMin step 72 done in 7.51s  unc_max=0.0652 e_max=-461.6087 max_target=-3.6589
+[hb 08:57:35  +   0.01s / iter  1103.30s / run 18737.11s] BO iter 3 cycle 0 MDMin step 73/750 starting (unc_max=0.0652)
+[hb 08:57:50  +  15.11s / iter  1118.41s / run 18752.22s] BO iter 3 cycle 0 MDMin step 73 done in 7.52s  unc_max=0.0654 e_max=-461.6089 max_target=-3.6589
+[hb 08:57:50  +   0.01s / iter  1118.41s / run 18752.23s] BO iter 3 cycle 0 MDMin step 74/750 starting (unc_max=0.0654)
+[hb 08:58:05  +  15.08s / iter  1133.49s / run 18767.31s] BO iter 3 cycle 0 MDMin step 74 done in 7.49s  unc_max=0.0655 e_max=-461.6090 max_target=-3.6589
+[hb 08:58:05  +   0.01s / iter  1133.50s / run 18767.31s] BO iter 3 cycle 0 MDMin step 75/750 starting (unc_max=0.0655)
+[hb 08:58:20  +  15.14s / iter  1148.64s / run 18782.46s] BO iter 3 cycle 0 MDMin step 75 done in 7.55s  unc_max=0.0656 e_max=-461.6090 max_target=-3.6589
+[hb 08:58:20  +   0.01s / iter  1148.65s / run 18782.46s] BO iter 3 cycle 0 MDMin step 76/750 starting (unc_max=0.0656)
+[hb 08:58:35  +  15.09s / iter  1163.74s / run 18797.56s] BO iter 3 cycle 0 MDMin step 76 done in 7.52s  unc_max=0.0658 e_max=-461.6092 max_target=-3.6589
+[hb 08:58:35  +   0.01s / iter  1163.75s / run 18797.56s] BO iter 3 cycle 0 MDMin step 77/750 starting (unc_max=0.0658)
+[hb 08:58:51  +  15.10s / iter  1178.85s / run 18812.66s] BO iter 3 cycle 0 MDMin step 77 done in 7.52s  unc_max=0.0659 e_max=-461.6094 max_target=-3.6589
+[hb 08:58:51  +   0.01s / iter  1178.85s / run 18812.67s] BO iter 3 cycle 0 MDMin step 78/750 starting (unc_max=0.0659)
+[hb 08:59:06  +  15.11s / iter  1193.96s / run 18827.78s] BO iter 3 cycle 0 MDMin step 78 done in 7.53s  unc_max=0.0660 e_max=-461.6094 max_target=-3.6589
+[hb 08:59:06  +   0.01s / iter  1193.97s / run 18827.78s] BO iter 3 cycle 0 MDMin step 79/750 starting (unc_max=0.0660)
+[hb 08:59:21  +  15.17s / iter  1209.14s / run 18842.96s] BO iter 3 cycle 0 MDMin step 79 done in 7.57s  unc_max=0.0662 e_max=-461.6095 max_target=-3.6589
+[hb 08:59:21  +   0.01s / iter  1209.15s / run 18842.96s] BO iter 3 cycle 0 MDMin step 80/750 starting (unc_max=0.0662)
+[hb 08:59:36  +  15.02s / iter  1224.17s / run 18857.99s] BO iter 3 cycle 0 MDMin step 80 done in 7.53s  unc_max=0.0663 e_max=-461.6097 max_target=-3.6589
+[hb 08:59:36  +   0.01s / iter  1224.18s / run 18857.99s] BO iter 3 cycle 0 MDMin step 81/750 starting (unc_max=0.0663)
+[hb 08:59:51  +  15.10s / iter  1239.28s / run 18873.09s] BO iter 3 cycle 0 MDMin step 81 done in 7.65s  unc_max=0.0665 e_max=-461.6099 max_target=-3.6589
+[hb 08:59:51  +   0.01s / iter  1239.29s / run 18873.10s] BO iter 3 cycle 0 MDMin step 82/750 starting (unc_max=0.0665)
+[hb 09:00:06  +  15.12s / iter  1254.40s / run 18888.21s] BO iter 3 cycle 0 MDMin step 82 done in 7.64s  unc_max=0.0666 e_max=-461.6100 max_target=-3.6589
+[hb 09:00:06  +   0.01s / iter  1254.41s / run 18888.22s] BO iter 3 cycle 0 MDMin step 83/750 starting (unc_max=0.0666)
+[hb 09:00:21  +  15.13s / iter  1269.53s / run 18903.35s] BO iter 3 cycle 0 MDMin step 83 done in 7.66s  unc_max=0.0668 e_max=-461.6101 max_target=-3.6589
+[hb 09:00:21  +   0.01s / iter  1269.54s / run 18903.35s] BO iter 3 cycle 0 MDMin step 84/750 starting (unc_max=0.0668)
+[hb 09:00:36  +  15.11s / iter  1284.65s / run 18918.46s] BO iter 3 cycle 0 MDMin step 84 done in 7.64s  unc_max=0.0669 e_max=-461.6103 max_target=-3.6589
+[hb 09:00:36  +   0.01s / iter  1284.65s / run 18918.47s] BO iter 3 cycle 0 MDMin step 85/750 starting (unc_max=0.0669)
+[hb 09:00:51  +  15.11s / iter  1299.76s / run 18933.57s] BO iter 3 cycle 0 MDMin step 85 done in 7.62s  unc_max=0.0671 e_max=-461.6104 max_target=-3.6589
+[hb 09:00:51  +   0.01s / iter  1299.76s / run 18933.58s] BO iter 3 cycle 0 MDMin step 86/750 starting (unc_max=0.0671)
+[hb 09:01:07  +  15.08s / iter  1314.84s / run 18948.65s] BO iter 3 cycle 0 MDMin step 86 done in 7.62s  unc_max=0.0672 e_max=-461.6106 max_target=-3.6589
+[hb 09:01:07  +   0.01s / iter  1314.85s / run 18948.66s] BO iter 3 cycle 0 MDMin step 87/750 starting (unc_max=0.0672)
+[hb 09:01:22  +  15.10s / iter  1329.95s / run 18963.76s] BO iter 3 cycle 0 MDMin step 87 done in 7.64s  unc_max=0.0674 e_max=-461.6106 max_target=-3.6589
+[hb 09:01:22  +   0.01s / iter  1329.96s / run 18963.77s] BO iter 3 cycle 0 MDMin step 88/750 starting (unc_max=0.0674)
+[hb 09:01:37  +  15.09s / iter  1345.05s / run 18978.86s] BO iter 3 cycle 0 MDMin step 88 done in 7.62s  unc_max=0.0675 e_max=-461.6108 max_target=-3.6589
+[hb 09:01:37  +   0.01s / iter  1345.05s / run 18978.87s] BO iter 3 cycle 0 MDMin step 89/750 starting (unc_max=0.0675)
+[hb 09:01:52  +  15.09s / iter  1360.14s / run 18993.96s] BO iter 3 cycle 0 MDMin step 89 done in 7.63s  unc_max=0.0677 e_max=-461.6110 max_target=-3.6589
+[hb 09:01:52  +   0.01s / iter  1360.15s / run 18993.96s] BO iter 3 cycle 0 MDMin step 90/750 starting (unc_max=0.0677)
+[hb 09:02:07  +  15.19s / iter  1375.34s / run 19009.15s] BO iter 3 cycle 0 MDMin step 90 done in 7.59s  unc_max=0.0678 e_max=-461.6111 max_target=-3.6589
+[hb 09:02:07  +   0.01s / iter  1375.34s / run 19009.16s] BO iter 3 cycle 0 MDMin step 91/750 starting (unc_max=0.0678)
+[hb 09:02:22  +  15.30s / iter  1390.64s / run 19024.46s] BO iter 3 cycle 0 MDMin step 91 done in 7.69s  unc_max=0.0680 e_max=-461.6112 max_target=-3.6589
+[hb 09:02:22  +   0.01s / iter  1390.65s / run 19024.46s] BO iter 3 cycle 0 MDMin step 92/750 starting (unc_max=0.0680)
+[hb 09:02:38  +  15.14s / iter  1405.79s / run 19039.61s] BO iter 3 cycle 0 MDMin step 92 done in 7.67s  unc_max=0.0681 e_max=-461.6114 max_target=-3.6589
+[hb 09:02:38  +   0.01s / iter  1405.80s / run 19039.61s] BO iter 3 cycle 0 MDMin step 93/750 starting (unc_max=0.0681)
+[hb 09:02:53  +  15.10s / iter  1420.90s / run 19054.71s] BO iter 3 cycle 0 MDMin step 93 done in 7.63s  unc_max=0.0683 e_max=-461.6115 max_target=-3.6589
+[hb 09:02:53  +   0.01s / iter  1420.91s / run 19054.72s] BO iter 3 cycle 0 MDMin step 94/750 starting (unc_max=0.0683)
+[hb 09:03:08  +  15.10s / iter  1436.01s / run 19069.82s] BO iter 3 cycle 0 MDMin step 94 done in 7.63s  unc_max=0.0685 e_max=-461.6116 max_target=-3.6589
+[hb 09:03:08  +   0.01s / iter  1436.01s / run 19069.83s] BO iter 3 cycle 0 MDMin step 95/750 starting (unc_max=0.0685)
+[hb 09:03:23  +  15.11s / iter  1451.12s / run 19084.93s] BO iter 3 cycle 0 MDMin step 95 done in 7.64s  unc_max=0.0686 e_max=-461.6117 max_target=-3.6589
+[hb 09:03:23  +   0.01s / iter  1451.13s / run 19084.94s] BO iter 3 cycle 0 MDMin step 96/750 starting (unc_max=0.0686)
+[hb 09:03:38  +  14.77s / iter  1465.90s / run 19099.71s] BO iter 3 cycle 0 MDMin step 96 done in 7.45s  unc_max=0.0688 e_max=-461.6120 max_target=-3.6589
+[hb 09:03:38  +   0.01s / iter  1465.91s / run 19099.72s] BO iter 3 cycle 0 MDMin step 97/750 starting (unc_max=0.0688)
+[hb 09:03:52  +  14.74s / iter  1480.65s / run 19114.46s] BO iter 3 cycle 0 MDMin step 97 done in 7.39s  unc_max=0.0689 e_max=-461.6120 max_target=-3.6589
+[hb 09:03:52  +   0.01s / iter  1480.66s / run 19114.47s] BO iter 3 cycle 0 MDMin step 98/750 starting (unc_max=0.0689)
+[hb 09:04:07  +  15.03s / iter  1495.69s / run 19129.50s] BO iter 3 cycle 0 MDMin step 98 done in 7.53s  unc_max=0.0691 e_max=-461.6121 max_target=-3.6589
+[hb 09:04:07  +   0.01s / iter  1495.70s / run 19129.51s] BO iter 3 cycle 0 MDMin step 99/750 starting (unc_max=0.0691)
+[hb 09:04:23  +  15.12s / iter  1510.81s / run 19144.63s] BO iter 3 cycle 0 MDMin step 99 done in 7.65s  unc_max=0.0693 e_max=-461.6122 max_target=-3.6589
+[hb 09:04:23  +   0.01s / iter  1510.82s / run 19144.63s] BO iter 3 cycle 0 MDMin step 100/750 starting (unc_max=0.0693)
+[hb 09:04:38  +  15.09s / iter  1525.91s / run 19159.73s] BO iter 3 cycle 0 MDMin step 100 done in 7.63s  unc_max=0.0694 e_max=-461.6124 max_target=-3.6589
+[hb 09:04:38  +   0.01s / iter  1525.92s / run 19159.73s] BO iter 3 cycle 0 MDMin step 101/750 starting (unc_max=0.0694)
+[hb 09:04:53  +  15.09s / iter  1541.01s / run 19174.83s] BO iter 3 cycle 0 MDMin step 101 done in 7.63s  unc_max=0.0696 e_max=-461.6125 max_target=-3.6589
+[hb 09:04:53  +   0.01s / iter  1541.02s / run 19174.83s] BO iter 3 cycle 0 MDMin step 102/750 starting (unc_max=0.0696)
+[hb 09:05:08  +  15.12s / iter  1556.14s / run 19189.95s] BO iter 3 cycle 0 MDMin step 102 done in 7.64s  unc_max=0.0697 e_max=-461.6127 max_target=-3.6589
+[hb 09:05:08  +   0.01s / iter  1556.14s / run 19189.96s] BO iter 3 cycle 0 MDMin step 103/750 starting (unc_max=0.0697)
+[hb 09:05:23  +  15.11s / iter  1571.25s / run 19205.06s] BO iter 3 cycle 0 MDMin step 103 done in 7.64s  unc_max=0.0699 e_max=-461.6127 max_target=-3.6589
+[hb 09:05:23  +   0.01s / iter  1571.26s / run 19205.07s] BO iter 3 cycle 0 MDMin step 104/750 starting (unc_max=0.0699)
+[hb 09:05:38  +  15.08s / iter  1586.34s / run 19220.15s] BO iter 3 cycle 0 MDMin step 104 done in 7.63s  unc_max=0.0701 e_max=-461.6128 max_target=-3.6589
+[hb 09:05:38  +   0.01s / iter  1586.34s / run 19220.16s] BO iter 3 cycle 0 MDMin step 105/750 starting (unc_max=0.0701)
+[hb 09:05:53  +  15.16s / iter  1601.51s / run 19235.32s] BO iter 3 cycle 0 MDMin step 105 done in 7.61s  unc_max=0.0702 e_max=-461.6130 max_target=-3.6589
+[hb 09:05:53  +   0.01s / iter  1601.51s / run 19235.33s] BO iter 3 cycle 0 MDMin step 106/750 starting (unc_max=0.0702)
+[hb 09:06:08  +  15.12s / iter  1616.64s / run 19250.45s] BO iter 3 cycle 0 MDMin step 106 done in 7.51s  unc_max=0.0704 e_max=-461.6131 max_target=-3.6589
+[hb 09:06:08  +   0.01s / iter  1616.64s / run 19250.46s] BO iter 3 cycle 0 MDMin step 107/750 starting (unc_max=0.0704)
+[hb 09:06:23  +  15.14s / iter  1631.78s / run 19265.60s] BO iter 3 cycle 0 MDMin step 107 done in 7.60s  unc_max=0.0706 e_max=-461.6132 max_target=-3.6589
+[hb 09:06:23  +   0.01s / iter  1631.79s / run 19265.60s] BO iter 3 cycle 0 MDMin step 108/750 starting (unc_max=0.0706)
+[hb 09:06:39  +  15.11s / iter  1646.90s / run 19280.71s] BO iter 3 cycle 0 MDMin step 108 done in 7.60s  unc_max=0.0708 e_max=-461.6133 max_target=-3.6589
+[hb 09:06:39  +   0.01s / iter  1646.90s / run 19280.72s] BO iter 3: inner loop DONE (ml_cycles_used=0, mdmin_steps_total=108, reason=MDMin converged in 108 steps)
+[hb 09:06:46  +   7.55s / iter  1654.45s / run 19288.27s] BO iter 3: acquisition 'uncertainty_then_ucb' picking next image
+[hb 09:06:46  +   0.04s / iter  1654.49s / run 19288.31s] BO iter 3: acquisition picked image 5 (interior idx=4)
+[hb 09:06:46  +   0.00s / iter  1654.49s / run 19288.31s] BO iter 3: REAL CALCULATOR (VASP) starting on image 5
+[CHGCAR] reusing wavefunction from saved_wavefunctions/01
+[hb 11:17:58  +7871.61s / iter  9526.11s / run 27159.92s] BO iter 3: REAL CALCULATOR (VASP) DONE in 7871.60s (E_true=-461.6722, E_delta=-3.8170, fmax_true=0.2544, fmax_delta=0.3413)
+
+
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-07-04 11:17:58 |             0.000000|             0.000000|      0.000000|      0.000000|  0.009488|
+| ML-NEB |     1| 2026-07-04 11:17:58 |             0.000000|             0.000000|      0.000000|      0.000000|  3.837687|
+| ML-NEB |     2| 2026-07-04 11:17:58 |             0.740330|             0.526010|      0.117580|      0.071580|  0.328747|
+| ML-NEB |     3| 2026-07-04 11:17:58 |             0.587140|             0.372820|      0.070760|      0.040170|  0.254385|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+
+[BO iteration 3] timing breakdown
+      GP training (covariance fit)        2.358s
+      Inner NEB loop (MDMin total)     27m24.544s
+        └─ avg per MDMin step             7.571s
+      Acquisition function                0.040s
+      Real calculator (e.g. VASP)      131m11.598s
+      Bookkeeping (CSV+traj+print)        0.429s
+      TOTAL iteration                  158m46.576s
+      ML cycles used                   : 0  (0=initial path, 1=last predicted path)
+      MDMin steps performed            : 108
+      Inner-loop exit reason           : MDMin converged in 108 steps
+      Acquisition picked image         : 5 (out of 9; interior idx=4)
+      GP training-set size             : 5
+      GP optimised kernel              : [{'type': 'gaussian', 'width': 1.4939918518066406, 'dimension': 'single', 'scaling': 0.028903808444738388, 'bounds': ((0.1, 4.2554767868359935),), 'scaling_bounds': ((0.028903807592667398, 0.028903807592667398),)}, {'type': 'noise_multi', 'hyperparameters': [0.004999999422580004, 0.001999999862164259], 'bounds': ((0.001, 0.005), (0.0005, 0.002))}]
+      Predicted MEP (per-image diagnostics):
+          idx |   E (eV)    | fmax (GP) |  2s unc (eV)
+            0 |  -462.20048 |    0.0111 |     0.000000
+            1 |  -462.09634 |    0.1776 |     0.028012
+            2 |  -461.88614 |    0.1081 |     0.025090
+            3 |  -461.77996 |    0.1785 |     0.014607
+            4 |  -461.61334 |    0.0234 |     0.051827
+            5 |  -461.65953 |    0.1248 |     0.070758
+            6 |  -461.81406 |    0.1921 |     0.063154
+            7 |  -461.95193 |    0.1021 |     0.027756
+            8 |  -461.98616 |    0.0095 |     0.000000
+
+[hb 11:17:58  +   0.00s / iter     0.00s / run 27160.40s] BO iter 4: START (n_train=5)
+[hb 11:17:58  +   0.00s / iter     0.00s / run 27160.40s] BO iter 4: GP training started (n_train=5, d_free=141)
+
+
+Training a Gaussian process...
+Number of training points: 5
+Gaussian process trained.
+[hb 11:18:01  +   2.96s / iter     2.96s / run 27163.35s] BO iter 4: GP training DONE
+[hb 11:18:01  +   0.01s / iter     2.97s / run 27163.36s] BO iter 4: inner cycle 0/2 building NEB images (n_images=9)
+[hb 11:18:01  +   0.00s / iter     2.97s / run 27163.36s] BO iter 4: cycle 0 computing initial-path GP energies+forces (9 images)
+[hb 11:18:17  +  15.31s / iter    18.28s / run 27178.67s] BO iter 4: cycle 0 initial-path unc_max=0.0215 (threshold=0.2500)
+[hb 11:18:17  +   0.01s / iter    18.29s / run 27178.68s] BO iter 4 cycle 0 MDMin step 1/750 starting (unc_max=0.0215)
+[hb 11:18:32  +  15.12s / iter    33.41s / run 27193.80s] BO iter 4 cycle 0 MDMin step 1 done in 7.60s  unc_max=0.0214 e_max=-459.9305 max_target=-3.6589
+[hb 11:18:32  +   0.01s / iter    33.41s / run 27193.81s] BO iter 4 cycle 0 MDMin step 2/750 starting (unc_max=0.0214)
+[hb 11:18:47  +  15.08s / iter    48.49s / run 27208.88s] BO iter 4 cycle 0 MDMin step 2 done in 7.57s  unc_max=0.0214 e_max=-459.9982 max_target=-3.6589
+[hb 11:18:47  +   0.01s / iter    48.49s / run 27208.89s] BO iter 4 cycle 0 MDMin step 3/750 starting (unc_max=0.0214)
+[hb 11:19:02  +  15.10s / iter    63.59s / run 27223.99s] BO iter 4 cycle 0 MDMin step 3 done in 7.59s  unc_max=0.0212 e_max=-460.1038 max_target=-3.6589
+[hb 11:19:02  +   0.01s / iter    63.60s / run 27223.99s] BO iter 4 cycle 0 MDMin step 4/750 starting (unc_max=0.0212)
+[hb 11:19:17  +  15.14s / iter    78.74s / run 27239.14s] BO iter 4 cycle 0 MDMin step 4 done in 7.59s  unc_max=0.0211 e_max=-460.2377 max_target=-3.6589
+[hb 11:19:17  +   0.01s / iter    78.75s / run 27239.14s] BO iter 4 cycle 0 MDMin step 5/750 starting (unc_max=0.0211)
+[hb 11:19:32  +  15.08s / iter    93.82s / run 27254.22s] BO iter 4 cycle 0 MDMin step 5 done in 7.57s  unc_max=0.0209 e_max=-460.3885 max_target=-3.6589
+[hb 11:19:32  +   0.01s / iter    93.83s / run 27254.23s] BO iter 4 cycle 0 MDMin step 6/750 starting (unc_max=0.0209)
+[hb 11:19:47  +  15.04s / iter   108.87s / run 27269.27s] BO iter 4 cycle 0 MDMin step 6 done in 7.54s  unc_max=0.0207 e_max=-460.5449 max_target=-3.6589
+[hb 11:19:47  +   0.01s / iter   108.88s / run 27269.27s] BO iter 4 cycle 0 MDMin step 7/750 starting (unc_max=0.0207)
+[hb 11:20:02  +  15.09s / iter   123.96s / run 27284.36s] BO iter 4 cycle 0 MDMin step 7 done in 7.57s  unc_max=0.0205 e_max=-460.6965 max_target=-3.6589
+[hb 11:20:02  +   0.01s / iter   123.97s / run 27284.36s] BO iter 4 cycle 0 MDMin step 8/750 starting (unc_max=0.0205)
+[hb 11:20:17  +  15.12s / iter   139.08s / run 27299.48s] BO iter 4 cycle 0 MDMin step 8 done in 7.57s  unc_max=0.0203 e_max=-460.8358 max_target=-3.6589
+[hb 11:20:17  +   0.01s / iter   139.09s / run 27299.49s] BO iter 4 cycle 0 MDMin step 9/750 starting (unc_max=0.0203)
+[hb 11:20:32  +  15.10s / iter   154.19s / run 27314.58s] BO iter 4 cycle 0 MDMin step 9 done in 7.58s  unc_max=0.0202 e_max=-460.9578 max_target=-3.6589
+[hb 11:20:32  +   0.01s / iter   154.19s / run 27314.59s] BO iter 4 cycle 0 MDMin step 10/750 starting (unc_max=0.0202)
+[hb 11:20:48  +  15.14s / iter   169.33s / run 27329.72s] BO iter 4 cycle 0 MDMin step 10 done in 7.58s  unc_max=0.0201 e_max=-461.0602 max_target=-3.6589
+[hb 11:20:48  +   0.01s / iter   169.33s / run 27329.73s] BO iter 4 cycle 0 MDMin step 11/750 starting (unc_max=0.0201)
+[hb 11:21:03  +  15.12s / iter   184.45s / run 27344.84s] BO iter 4 cycle 0 MDMin step 11 done in 7.55s  unc_max=0.0200 e_max=-461.1439 max_target=-3.6589
+[hb 11:21:03  +   0.01s / iter   184.46s / run 27344.85s] BO iter 4 cycle 0 MDMin step 12/750 starting (unc_max=0.0200)
+[hb 11:21:18  +  15.11s / iter   199.56s / run 27359.96s] BO iter 4 cycle 0 MDMin step 12 done in 7.58s  unc_max=0.0200 e_max=-461.2116 max_target=-3.6589
+[hb 11:21:18  +   0.01s / iter   199.57s / run 27359.96s] BO iter 4 cycle 0 MDMin step 13/750 starting (unc_max=0.0200)
+[hb 11:21:33  +  15.10s / iter   214.66s / run 27375.06s] BO iter 4 cycle 0 MDMin step 13 done in 7.60s  unc_max=0.0199 e_max=-461.2667 max_target=-3.6589
+[hb 11:21:33  +   0.01s / iter   214.67s / run 27375.07s] BO iter 4 cycle 0 MDMin step 14/750 starting (unc_max=0.0199)
+[hb 11:21:48  +  15.10s / iter   229.77s / run 27390.17s] BO iter 4 cycle 0 MDMin step 14 done in 7.60s  unc_max=0.0197 e_max=-461.3127 max_target=-3.6589
+[hb 11:21:48  +   0.01s / iter   229.78s / run 27390.17s] BO iter 4 cycle 0 MDMin step 15/750 starting (unc_max=0.0197)
+[hb 11:22:03  +  15.10s / iter   244.88s / run 27405.27s] BO iter 4 cycle 0 MDMin step 15 done in 7.60s  unc_max=0.0195 e_max=-461.3519 max_target=-3.6589
+[hb 11:22:03  +   0.01s / iter   244.89s / run 27405.28s] BO iter 4 cycle 0 MDMin step 16/750 starting (unc_max=0.0195)
+[hb 11:22:18  +  15.15s / iter   260.03s / run 27420.43s] BO iter 4 cycle 0 MDMin step 16 done in 7.62s  unc_max=0.0193 e_max=-461.3862 max_target=-3.6589
+[hb 11:22:18  +   0.01s / iter   260.04s / run 27420.43s] BO iter 4 cycle 0 MDMin step 17/750 starting (unc_max=0.0193)
+[hb 11:22:33  +  15.10s / iter   275.14s / run 27435.53s] BO iter 4 cycle 0 MDMin step 17 done in 7.61s  unc_max=0.0190 e_max=-461.4159 max_target=-3.6589
+[hb 11:22:33  +   0.01s / iter   275.14s / run 27435.54s] BO iter 4 cycle 0 MDMin step 18/750 starting (unc_max=0.0190)
+[hb 11:22:49  +  15.07s / iter   290.21s / run 27450.61s] BO iter 4 cycle 0 MDMin step 18 done in 7.60s  unc_max=0.0187 e_max=-461.4422 max_target=-3.6589
+[hb 11:22:49  +   0.01s / iter   290.22s / run 27450.62s] BO iter 4 cycle 0 MDMin step 19/750 starting (unc_max=0.0187)
+[hb 11:23:04  +  15.15s / iter   305.37s / run 27465.76s] BO iter 4 cycle 0 MDMin step 19 done in 7.63s  unc_max=0.0184 e_max=-461.4658 max_target=-3.6589
+[hb 11:23:04  +   0.01s / iter   305.37s / run 27465.77s] BO iter 4 cycle 0 MDMin step 20/750 starting (unc_max=0.0184)
+[hb 11:23:19  +  15.14s / iter   320.51s / run 27480.91s] BO iter 4 cycle 0 MDMin step 20 done in 7.62s  unc_max=0.0180 e_max=-461.4869 max_target=-3.6589
+[hb 11:23:19  +   0.01s / iter   320.52s / run 27480.91s] BO iter 4 cycle 0 MDMin step 21/750 starting (unc_max=0.0180)
+[hb 11:23:34  +  15.11s / iter   335.63s / run 27496.03s] BO iter 4 cycle 0 MDMin step 21 done in 7.60s  unc_max=0.0183 e_max=-461.5062 max_target=-3.6589
+[hb 11:23:34  +   0.01s / iter   335.64s / run 27496.03s] BO iter 4 cycle 0 MDMin step 22/750 starting (unc_max=0.0183)
+[hb 11:23:49  +  15.16s / iter   350.79s / run 27511.19s] BO iter 4 cycle 0 MDMin step 22 done in 7.60s  unc_max=0.0188 e_max=-461.5238 max_target=-3.6589
+[hb 11:23:49  +   0.01s / iter   350.80s / run 27511.19s] BO iter 4 cycle 0 MDMin step 23/750 starting (unc_max=0.0188)
+[hb 11:24:04  +  15.13s / iter   365.93s / run 27526.32s] BO iter 4 cycle 0 MDMin step 23 done in 7.59s  unc_max=0.0193 e_max=-461.5404 max_target=-3.6589
+[hb 11:24:04  +   0.01s / iter   365.94s / run 27526.33s] BO iter 4 cycle 0 MDMin step 24/750 starting (unc_max=0.0193)
+[hb 11:24:19  +  15.13s / iter   381.07s / run 27541.46s] BO iter 4 cycle 0 MDMin step 24 done in 7.62s  unc_max=0.0197 e_max=-461.5553 max_target=-3.6589
+[hb 11:24:19  +   0.01s / iter   381.07s / run 27541.47s] BO iter 4 cycle 0 MDMin step 25/750 starting (unc_max=0.0197)
+[hb 11:24:35  +  15.24s / iter   396.32s / run 27556.71s] BO iter 4 cycle 0 MDMin step 25 done in 7.66s  unc_max=0.0201 e_max=-461.5693 max_target=-3.6589
+[hb 11:24:35  +   0.01s / iter   396.32s / run 27556.72s] BO iter 4 cycle 0 MDMin step 26/750 starting (unc_max=0.0201)
+[hb 11:24:50  +  15.23s / iter   411.55s / run 27571.95s] BO iter 4 cycle 0 MDMin step 26 done in 7.65s  unc_max=0.0204 e_max=-461.5818 max_target=-3.6589
+[hb 11:24:50  +   0.01s / iter   411.56s / run 27571.95s] BO iter 4 cycle 0 MDMin step 27/750 starting (unc_max=0.0204)
+[hb 11:25:05  +  15.22s / iter   426.78s / run 27587.17s] BO iter 4 cycle 0 MDMin step 27 done in 7.64s  unc_max=0.0207 e_max=-461.5929 max_target=-3.6589
+[hb 11:25:05  +   0.01s / iter   426.79s / run 27587.18s] BO iter 4 cycle 0 MDMin step 28/750 starting (unc_max=0.0207)
+[hb 11:25:20  +  15.13s / iter   441.92s / run 27602.31s] BO iter 4 cycle 0 MDMin step 28 done in 7.58s  unc_max=0.0209 e_max=-461.6029 max_target=-3.6589
+[hb 11:25:20  +   0.01s / iter   441.92s / run 27602.32s] BO iter 4 cycle 0 MDMin step 29/750 starting (unc_max=0.0209)
+[hb 11:25:35  +  15.22s / iter   457.15s / run 27617.54s] BO iter 4 cycle 0 MDMin step 29 done in 7.64s  unc_max=0.0210 e_max=-461.6114 max_target=-3.6589
+[hb 11:25:35  +   0.01s / iter   457.15s / run 27617.55s] BO iter 4 cycle 0 MDMin step 30/750 starting (unc_max=0.0210)
+[hb 11:25:51  +  15.09s / iter   472.24s / run 27632.64s] BO iter 4 cycle 0 MDMin step 30 done in 7.57s  unc_max=0.0211 e_max=-461.6185 max_target=-3.6589
+[hb 11:25:51  +   0.01s / iter   472.25s / run 27632.64s] BO iter 4 cycle 0 MDMin step 31/750 starting (unc_max=0.0211)
+[hb 11:26:06  +  15.12s / iter   487.37s / run 27647.76s] BO iter 4 cycle 0 MDMin step 31 done in 7.62s  unc_max=0.0212 e_max=-461.6245 max_target=-3.6589
+[hb 11:26:06  +   0.01s / iter   487.37s / run 27647.77s] BO iter 4 cycle 0 MDMin step 32/750 starting (unc_max=0.0212)
+[hb 11:26:21  +  15.33s / iter   502.70s / run 27663.09s] BO iter 4 cycle 0 MDMin step 32 done in 7.68s  unc_max=0.0212 e_max=-461.6292 max_target=-3.6589
+[hb 11:26:21  +   0.01s / iter   502.71s / run 27663.10s] BO iter 4 cycle 0 MDMin step 33/750 starting (unc_max=0.0212)
+[hb 11:26:36  +  15.35s / iter   518.05s / run 27678.45s] BO iter 4 cycle 0 MDMin step 33 done in 7.71s  unc_max=0.0212 e_max=-461.6331 max_target=-3.6589
+[hb 11:26:36  +   0.01s / iter   518.06s / run 27678.45s] BO iter 4 cycle 0 MDMin step 34/750 starting (unc_max=0.0212)
+[hb 11:26:51  +  15.06s / iter   533.12s / run 27693.52s] BO iter 4 cycle 0 MDMin step 34 done in 7.58s  unc_max=0.0212 e_max=-461.6348 max_target=-3.6589
+[hb 11:26:51  +   0.01s / iter   533.13s / run 27693.52s] BO iter 4 cycle 0 MDMin step 35/750 starting (unc_max=0.0212)
+[hb 11:27:07  +  15.16s / iter   548.29s / run 27708.68s] BO iter 4 cycle 0 MDMin step 35 done in 7.52s  unc_max=0.0212 e_max=-461.6347 max_target=-3.6589
+[hb 11:27:07  +   0.01s / iter   548.29s / run 27708.69s] BO iter 4 cycle 0 MDMin step 36/750 starting (unc_max=0.0212)
+[hb 11:27:22  +  15.36s / iter   563.66s / run 27724.05s] BO iter 4 cycle 0 MDMin step 36 done in 7.71s  unc_max=0.0212 e_max=-461.6347 max_target=-3.6589
+[hb 11:27:22  +   0.01s / iter   563.66s / run 27724.06s] BO iter 4 cycle 0 MDMin step 37/750 starting (unc_max=0.0212)
+[hb 11:27:37  +  15.34s / iter   579.00s / run 27739.40s] BO iter 4 cycle 0 MDMin step 37 done in 7.70s  unc_max=0.0212 e_max=-461.6349 max_target=-3.6589
+[hb 11:27:37  +   0.01s / iter   579.01s / run 27739.40s] BO iter 4 cycle 0 MDMin step 38/750 starting (unc_max=0.0212)
+[hb 11:27:53  +  15.32s / iter   594.33s / run 27754.72s] BO iter 4 cycle 0 MDMin step 38 done in 7.68s  unc_max=0.0212 e_max=-461.6351 max_target=-3.6589
+[hb 11:27:53  +   0.01s / iter   594.33s / run 27754.73s] BO iter 4 cycle 0 MDMin step 39/750 starting (unc_max=0.0212)
+[hb 11:28:08  +  15.34s / iter   609.68s / run 27770.07s] BO iter 4 cycle 0 MDMin step 39 done in 7.72s  unc_max=0.0212 e_max=-461.6353 max_target=-3.6589
+[hb 11:28:08  +   0.01s / iter   609.68s / run 27770.08s] BO iter 4 cycle 0 MDMin step 40/750 starting (unc_max=0.0212)
+[hb 11:28:23  +  15.35s / iter   625.03s / run 27785.42s] BO iter 4 cycle 0 MDMin step 40 done in 7.72s  unc_max=0.0212 e_max=-461.6356 max_target=-3.6589
+[hb 11:28:23  +   0.01s / iter   625.04s / run 27785.43s] BO iter 4 cycle 0 MDMin step 41/750 starting (unc_max=0.0212)
+[hb 11:28:39  +  15.34s / iter   640.38s / run 27800.77s] BO iter 4 cycle 0 MDMin step 41 done in 7.70s  unc_max=0.0212 e_max=-461.6359 max_target=-3.6589
+[hb 11:28:39  +   0.01s / iter   640.38s / run 27800.78s] BO iter 4 cycle 0 MDMin step 42/750 starting (unc_max=0.0212)
+[hb 11:28:54  +  15.35s / iter   655.73s / run 27816.13s] BO iter 4 cycle 0 MDMin step 42 done in 7.70s  unc_max=0.0212 e_max=-461.6362 max_target=-3.6589
+[hb 11:28:54  +   0.01s / iter   655.74s / run 27816.13s] BO iter 4 cycle 0 MDMin step 43/750 starting (unc_max=0.0212)
+[hb 11:29:09  +  15.31s / iter   671.04s / run 27831.44s] BO iter 4 cycle 0 MDMin step 43 done in 7.68s  unc_max=0.0212 e_max=-461.6368 max_target=-3.6589
+[hb 11:29:09  +   0.01s / iter   671.05s / run 27831.45s] BO iter 4 cycle 0 MDMin step 44/750 starting (unc_max=0.0212)
+[hb 11:29:25  +  15.33s / iter   686.38s / run 27846.78s] BO iter 4 cycle 0 MDMin step 44 done in 7.71s  unc_max=0.0212 e_max=-461.6370 max_target=-3.6589
+[hb 11:29:25  +   0.01s / iter   686.39s / run 27846.78s] BO iter 4 cycle 0 MDMin step 45/750 starting (unc_max=0.0212)
+[hb 11:29:40  +  15.28s / iter   701.67s / run 27862.06s] BO iter 4 cycle 0 MDMin step 45 done in 7.67s  unc_max=0.0212 e_max=-461.6372 max_target=-3.6589
+[hb 11:29:40  +   0.01s / iter   701.67s / run 27862.07s] BO iter 4 cycle 0 MDMin step 46/750 starting (unc_max=0.0212)
+[hb 11:29:55  +  15.30s / iter   716.97s / run 27877.37s] BO iter 4 cycle 0 MDMin step 46 done in 7.68s  unc_max=0.0212 e_max=-461.6375 max_target=-3.6589
+[hb 11:29:55  +   0.01s / iter   716.98s / run 27877.37s] BO iter 4 cycle 0 MDMin step 47/750 starting (unc_max=0.0212)
+[hb 11:30:11  +  15.28s / iter   732.25s / run 27892.65s] BO iter 4 cycle 0 MDMin step 47 done in 7.65s  unc_max=0.0212 e_max=-461.6377 max_target=-3.6589
+[hb 11:30:11  +   0.01s / iter   732.26s / run 27892.66s] BO iter 4 cycle 0 MDMin step 48/750 starting (unc_max=0.0212)
+[hb 11:30:26  +  15.31s / iter   747.57s / run 27907.97s] BO iter 4 cycle 0 MDMin step 48 done in 7.70s  unc_max=0.0212 e_max=-461.6379 max_target=-3.6589
+[hb 11:30:26  +   0.01s / iter   747.58s / run 27907.97s] BO iter 4 cycle 0 MDMin step 49/750 starting (unc_max=0.0212)
+[hb 11:30:41  +  15.28s / iter   762.85s / run 27923.25s] BO iter 4 cycle 0 MDMin step 49 done in 7.68s  unc_max=0.0212 e_max=-461.6379 max_target=-3.6589
+[hb 11:30:41  +   0.01s / iter   762.86s / run 27923.25s] BO iter 4 cycle 0 MDMin step 50/750 starting (unc_max=0.0212)
+[hb 11:30:56  +  15.31s / iter   778.17s / run 27938.56s] BO iter 4 cycle 0 MDMin step 50 done in 7.67s  unc_max=0.0212 e_max=-461.6381 max_target=-3.6589
+[hb 11:30:56  +   0.01s / iter   778.17s / run 27938.57s] BO iter 4 cycle 0 MDMin step 51/750 starting (unc_max=0.0212)
+[hb 11:31:12  +  15.06s / iter   793.23s / run 27953.63s] BO iter 4 cycle 0 MDMin step 51 done in 7.61s  unc_max=0.0212 e_max=-461.6382 max_target=-3.6589
+[hb 11:31:12  +   0.01s / iter   793.24s / run 27953.63s] BO iter 4 cycle 0 MDMin step 52/750 starting (unc_max=0.0212)
+[hb 11:31:27  +  15.11s / iter   808.35s / run 27968.74s] BO iter 4 cycle 0 MDMin step 52 done in 7.49s  unc_max=0.0212 e_max=-461.6384 max_target=-3.6589
+[hb 11:31:27  +   0.01s / iter   808.35s / run 27968.75s] BO iter 4 cycle 0 MDMin step 53/750 starting (unc_max=0.0212)
+[hb 11:31:42  +  15.34s / iter   823.70s / run 27984.09s] BO iter 4 cycle 0 MDMin step 53 done in 7.70s  unc_max=0.0212 e_max=-461.6385 max_target=-3.6589
+[hb 11:31:42  +   0.01s / iter   823.70s / run 27984.10s] BO iter 4 cycle 0 MDMin step 54/750 starting (unc_max=0.0212)
+[hb 11:31:57  +  15.34s / iter   839.05s / run 27999.44s] BO iter 4 cycle 0 MDMin step 54 done in 7.70s  unc_max=0.0212 e_max=-461.6386 max_target=-3.6589
+[hb 11:31:57  +   0.01s / iter   839.05s / run 27999.45s] BO iter 4 cycle 0 MDMin step 55/750 starting (unc_max=0.0212)
+[hb 11:32:13  +  15.34s / iter   854.39s / run 28014.79s] BO iter 4 cycle 0 MDMin step 55 done in 7.71s  unc_max=0.0212 e_max=-461.6388 max_target=-3.6589
+[hb 11:32:13  +   0.01s / iter   854.40s / run 28014.79s] BO iter 4 cycle 0 MDMin step 56/750 starting (unc_max=0.0212)
+[hb 11:32:28  +  15.25s / iter   869.64s / run 28030.04s] BO iter 4 cycle 0 MDMin step 56 done in 7.61s  unc_max=0.0212 e_max=-461.6388 max_target=-3.6589
+[hb 11:32:28  +   0.01s / iter   869.65s / run 28030.04s] BO iter 4 cycle 0 MDMin step 57/750 starting (unc_max=0.0212)
+[hb 11:32:43  +  15.21s / iter   884.86s / run 28045.25s] BO iter 4 cycle 0 MDMin step 57 done in 7.63s  unc_max=0.0212 e_max=-461.6390 max_target=-3.6589
+[hb 11:32:43  +   0.01s / iter   884.86s / run 28045.26s] BO iter 4 cycle 0 MDMin step 58/750 starting (unc_max=0.0212)
+[hb 11:32:58  +  15.22s / iter   900.08s / run 28060.48s] BO iter 4 cycle 0 MDMin step 58 done in 7.62s  unc_max=0.0211 e_max=-461.6391 max_target=-3.6589
+[hb 11:32:58  +   0.01s / iter   900.09s / run 28060.48s] BO iter 4 cycle 0 MDMin step 59/750 starting (unc_max=0.0211)
+[hb 11:33:14  +  15.18s / iter   915.27s / run 28075.66s] BO iter 4 cycle 0 MDMin step 59 done in 7.64s  unc_max=0.0211 e_max=-461.6394 max_target=-3.6589
+[hb 11:33:14  +   0.01s / iter   915.27s / run 28075.67s] BO iter 4 cycle 0 MDMin step 60/750 starting (unc_max=0.0211)
+[hb 11:33:29  +  15.22s / iter   930.49s / run 28090.88s] BO iter 4 cycle 0 MDMin step 60 done in 7.64s  unc_max=0.0211 e_max=-461.6395 max_target=-3.6589
+[hb 11:33:29  +   0.01s / iter   930.49s / run 28090.89s] BO iter 4 cycle 0 MDMin step 61/750 starting (unc_max=0.0211)
+[hb 11:33:44  +  15.13s / iter   945.62s / run 28106.02s] BO iter 4 cycle 0 MDMin step 61 done in 7.64s  unc_max=0.0211 e_max=-461.6398 max_target=-3.6589
+[hb 11:33:44  +   0.01s / iter   945.63s / run 28106.02s] BO iter 4 cycle 0 MDMin step 62/750 starting (unc_max=0.0211)
+[hb 11:33:59  +  15.01s / iter   960.63s / run 28121.03s] BO iter 4 cycle 0 MDMin step 62 done in 7.54s  unc_max=0.0211 e_max=-461.6398 max_target=-3.6589
+[hb 11:33:59  +   0.01s / iter   960.64s / run 28121.04s] BO iter 4 cycle 0 MDMin step 63/750 starting (unc_max=0.0211)
+[hb 11:34:14  +  15.19s / iter   975.83s / run 28136.23s] BO iter 4 cycle 0 MDMin step 63 done in 7.57s  unc_max=0.0211 e_max=-461.6399 max_target=-3.6589
+[hb 11:34:14  +   0.01s / iter   975.84s / run 28136.23s] BO iter 4 cycle 0 MDMin step 64/750 starting (unc_max=0.0211)
+[hb 11:34:29  +  15.24s / iter   991.08s / run 28151.47s] BO iter 4 cycle 0 MDMin step 64 done in 7.64s  unc_max=0.0211 e_max=-461.6400 max_target=-3.6589
+[hb 11:34:29  +   0.01s / iter   991.08s / run 28151.48s] BO iter 4 cycle 0 MDMin step 65/750 starting (unc_max=0.0211)
+[hb 11:34:44  +  14.62s / iter  1005.70s / run 28166.10s] BO iter 4 cycle 0 MDMin step 65 done in 7.33s  unc_max=0.0211 e_max=-461.6402 max_target=-3.6589
+[hb 11:34:44  +   0.01s / iter  1005.71s / run 28166.10s] BO iter 4 cycle 0 MDMin step 66/750 starting (unc_max=0.0211)
+[hb 11:34:59  +  14.61s / iter  1020.32s / run 28180.71s] BO iter 4 cycle 0 MDMin step 66 done in 7.34s  unc_max=0.0211 e_max=-461.6404 max_target=-3.6589
+[hb 11:34:59  +   0.01s / iter  1020.32s / run 28180.72s] BO iter 4 cycle 0 MDMin step 67/750 starting (unc_max=0.0211)
+[hb 11:35:14  +  15.17s / iter  1035.50s / run 28195.89s] BO iter 4 cycle 0 MDMin step 67 done in 7.56s  unc_max=0.0211 e_max=-461.6405 max_target=-3.6589
+[hb 11:35:14  +   0.01s / iter  1035.50s / run 28195.90s] BO iter 4 cycle 0 MDMin step 68/750 starting (unc_max=0.0211)
+[hb 11:35:29  +  15.21s / iter  1050.71s / run 28211.10s] BO iter 4 cycle 0 MDMin step 68 done in 7.63s  unc_max=0.0211 e_max=-461.6407 max_target=-3.6589
+[hb 11:35:29  +   0.01s / iter  1050.71s / run 28211.11s] BO iter 4 cycle 0 MDMin step 69/750 starting (unc_max=0.0211)
+[hb 11:35:44  +  15.21s / iter  1065.92s / run 28226.32s] BO iter 4 cycle 0 MDMin step 69 done in 7.64s  unc_max=0.0211 e_max=-461.6408 max_target=-3.6589
+[hb 11:35:44  +   0.01s / iter  1065.93s / run 28226.32s] BO iter 4 cycle 0 MDMin step 70/750 starting (unc_max=0.0211)
+[hb 11:35:59  +  15.22s / iter  1081.15s / run 28241.54s] BO iter 4 cycle 0 MDMin step 70 done in 7.64s  unc_max=0.0211 e_max=-461.6409 max_target=-3.6589
+[hb 11:35:59  +   0.01s / iter  1081.15s / run 28241.55s] BO iter 4 cycle 0 MDMin step 71/750 starting (unc_max=0.0211)
+[hb 11:36:15  +  15.27s / iter  1096.43s / run 28256.82s] BO iter 4 cycle 0 MDMin step 71 done in 7.65s  unc_max=0.0211 e_max=-461.6412 max_target=-3.6589
+[hb 11:36:15  +   0.01s / iter  1096.43s / run 28256.83s] BO iter 4 cycle 0 MDMin step 72/750 starting (unc_max=0.0211)
+[hb 11:36:30  +  15.19s / iter  1111.63s / run 28272.02s] BO iter 4 cycle 0 MDMin step 72 done in 7.63s  unc_max=0.0211 e_max=-461.6414 max_target=-3.6589
+[hb 11:36:30  +   0.01s / iter  1111.63s / run 28272.03s] BO iter 4 cycle 0 MDMin step 73/750 starting (unc_max=0.0211)
+[hb 11:36:45  +  15.23s / iter  1126.86s / run 28287.26s] BO iter 4 cycle 0 MDMin step 73 done in 7.66s  unc_max=0.0211 e_max=-461.6415 max_target=-3.6589
+[hb 11:36:45  +   0.01s / iter  1126.87s / run 28287.26s] BO iter 4 cycle 0 MDMin step 74/750 starting (unc_max=0.0211)
+[hb 11:37:00  +  15.23s / iter  1142.09s / run 28302.49s] BO iter 4 cycle 0 MDMin step 74 done in 7.66s  unc_max=0.0211 e_max=-461.6417 max_target=-3.6589
+[hb 11:37:00  +   0.01s / iter  1142.10s / run 28302.49s] BO iter 4 cycle 0 MDMin step 75/750 starting (unc_max=0.0211)
+[hb 11:37:16  +  15.32s / iter  1157.42s / run 28317.82s] BO iter 4 cycle 0 MDMin step 75 done in 7.64s  unc_max=0.0211 e_max=-461.6419 max_target=-3.6589
+[hb 11:37:16  +   0.01s / iter  1157.43s / run 28317.82s] BO iter 4 cycle 0 MDMin step 76/750 starting (unc_max=0.0211)
+[hb 11:37:31  +  15.31s / iter  1172.74s / run 28333.14s] BO iter 4 cycle 0 MDMin step 76 done in 7.72s  unc_max=0.0211 e_max=-461.6420 max_target=-3.6589
+[hb 11:37:31  +   0.01s / iter  1172.75s / run 28333.15s] BO iter 4 cycle 0 MDMin step 77/750 starting (unc_max=0.0211)
+[hb 11:37:46  +  15.22s / iter  1187.97s / run 28348.36s] BO iter 4 cycle 0 MDMin step 77 done in 7.65s  unc_max=0.0211 e_max=-461.6422 max_target=-3.6589
+[hb 11:37:46  +   0.01s / iter  1187.97s / run 28348.37s] BO iter 4 cycle 0 MDMin step 78/750 starting (unc_max=0.0211)
+[hb 11:38:02  +  15.29s / iter  1203.26s / run 28363.66s] BO iter 4 cycle 0 MDMin step 78 done in 7.67s  unc_max=0.0211 e_max=-461.6424 max_target=-3.6589
+[hb 11:38:02  +   0.01s / iter  1203.27s / run 28363.66s] BO iter 4 cycle 0 MDMin step 79/750 starting (unc_max=0.0211)
+[hb 11:38:17  +  15.34s / iter  1218.61s / run 28379.00s] BO iter 4 cycle 0 MDMin step 79 done in 7.68s  unc_max=0.0211 e_max=-461.6426 max_target=-3.6589
+[hb 11:38:17  +   0.01s / iter  1218.61s / run 28379.01s] BO iter 4 cycle 0 MDMin step 80/750 starting (unc_max=0.0211)
+[hb 11:38:32  +  15.20s / iter  1233.81s / run 28394.21s] BO iter 4 cycle 0 MDMin step 80 done in 7.63s  unc_max=0.0211 e_max=-461.6426 max_target=-3.6589
+[hb 11:38:32  +   0.01s / iter  1233.82s / run 28394.21s] BO iter 4 cycle 0 MDMin step 81/750 starting (unc_max=0.0211)
+[hb 11:38:47  +  15.20s / iter  1249.02s / run 28409.41s] BO iter 4 cycle 0 MDMin step 81 done in 7.63s  unc_max=0.0211 e_max=-461.6428 max_target=-3.6589
+[hb 11:38:47  +   0.01s / iter  1249.02s / run 28409.42s] BO iter 4 cycle 0 MDMin step 82/750 starting (unc_max=0.0211)
+[hb 11:39:02  +  15.10s / iter  1264.12s / run 28424.52s] BO iter 4 cycle 0 MDMin step 82 done in 7.51s  unc_max=0.0212 e_max=-461.6429 max_target=-3.6589
+[hb 11:39:02  +   0.01s / iter  1264.13s / run 28424.53s] BO iter 4 cycle 0 MDMin step 83/750 starting (unc_max=0.0212)
+[hb 11:39:18  +  15.15s / iter  1279.28s / run 28439.67s] BO iter 4 cycle 0 MDMin step 83 done in 7.52s  unc_max=0.0212 e_max=-461.6432 max_target=-3.6589
+[hb 11:39:18  +   0.01s / iter  1279.28s / run 28439.68s] BO iter 4 cycle 0 MDMin step 84/750 starting (unc_max=0.0212)
+[hb 11:39:33  +  15.16s / iter  1294.44s / run 28454.84s] BO iter 4 cycle 0 MDMin step 84 done in 7.65s  unc_max=0.0213 e_max=-461.6433 max_target=-3.6589
+[hb 11:39:33  +   0.01s / iter  1294.45s / run 28454.85s] BO iter 4 cycle 0 MDMin step 85/750 starting (unc_max=0.0213)
+[hb 11:39:48  +  15.31s / iter  1309.76s / run 28470.16s] BO iter 4 cycle 0 MDMin step 85 done in 7.69s  unc_max=0.0214 e_max=-461.6435 max_target=-3.6589
+[hb 11:39:48  +   0.01s / iter  1309.77s / run 28470.16s] BO iter 4 cycle 0 MDMin step 86/750 starting (unc_max=0.0214)
+[hb 11:40:03  +  15.23s / iter  1325.00s / run 28485.39s] BO iter 4 cycle 0 MDMin step 86 done in 7.64s  unc_max=0.0215 e_max=-461.6437 max_target=-3.6589
+[hb 11:40:03  +   0.01s / iter  1325.00s / run 28485.40s] BO iter 4 cycle 0 MDMin step 87/750 starting (unc_max=0.0215)
+[hb 11:40:18  +  14.62s / iter  1339.63s / run 28500.02s] BO iter 4 cycle 0 MDMin step 87 done in 7.34s  unc_max=0.0216 e_max=-461.6438 max_target=-3.6589
+[hb 11:40:18  +   0.01s / iter  1339.63s / run 28500.03s] BO iter 4 cycle 0 MDMin step 88/750 starting (unc_max=0.0216)
+[hb 11:40:33  +  14.62s / iter  1354.25s / run 28514.65s] BO iter 4 cycle 0 MDMin step 88 done in 7.35s  unc_max=0.0217 e_max=-461.6440 max_target=-3.6589
+[hb 11:40:33  +   0.01s / iter  1354.26s / run 28514.66s] BO iter 4 cycle 0 MDMin step 89/750 starting (unc_max=0.0217)
+[hb 11:40:47  +  14.62s / iter  1368.88s / run 28529.28s] BO iter 4 cycle 0 MDMin step 89 done in 7.34s  unc_max=0.0218 e_max=-461.6441 max_target=-3.6589
+[hb 11:40:47  +   0.01s / iter  1368.89s / run 28529.28s] BO iter 4 cycle 0 MDMin step 90/750 starting (unc_max=0.0218)
+[hb 11:41:02  +  14.64s / iter  1383.52s / run 28543.92s] BO iter 4 cycle 0 MDMin step 90 done in 7.36s  unc_max=0.0220 e_max=-461.6442 max_target=-3.6589
+[hb 11:41:02  +   0.01s / iter  1383.53s / run 28543.92s] BO iter 4 cycle 0 MDMin step 91/750 starting (unc_max=0.0220)
+[hb 11:41:16  +  14.58s / iter  1398.11s / run 28558.50s] BO iter 4 cycle 0 MDMin step 91 done in 7.31s  unc_max=0.0221 e_max=-461.6446 max_target=-3.6589
+[hb 11:41:16  +   0.01s / iter  1398.11s / run 28558.51s] BO iter 4 cycle 0 MDMin step 92/750 starting (unc_max=0.0221)
+[hb 11:41:31  +  14.71s / iter  1412.82s / run 28573.22s] BO iter 4 cycle 0 MDMin step 92 done in 7.39s  unc_max=0.0222 e_max=-461.6446 max_target=-3.6589
+[hb 11:41:31  +   0.01s / iter  1412.83s / run 28573.22s] BO iter 4 cycle 0 MDMin step 93/750 starting (unc_max=0.0222)
+[hb 11:41:46  +  14.73s / iter  1427.56s / run 28587.96s] BO iter 4 cycle 0 MDMin step 93 done in 7.40s  unc_max=0.0223 e_max=-461.6449 max_target=-3.6589
+[hb 11:41:46  +   0.01s / iter  1427.57s / run 28587.96s] BO iter 4 cycle 0 MDMin step 94/750 starting (unc_max=0.0223)
+[hb 11:42:01  +  14.71s / iter  1442.28s / run 28602.68s] BO iter 4 cycle 0 MDMin step 94 done in 7.43s  unc_max=0.0224 e_max=-461.6450 max_target=-3.6589
+[hb 11:42:01  +   0.01s / iter  1442.29s / run 28602.68s] BO iter 4 cycle 0 MDMin step 95/750 starting (unc_max=0.0224)
+[hb 11:42:15  +  14.65s / iter  1456.94s / run 28617.33s] BO iter 4 cycle 0 MDMin step 95 done in 7.26s  unc_max=0.0225 e_max=-461.6451 max_target=-3.6589
+[hb 11:42:15  +   0.01s / iter  1456.94s / run 28617.34s] BO iter 4 cycle 0 MDMin step 96/750 starting (unc_max=0.0225)
+[hb 11:42:30  +  14.79s / iter  1471.73s / run 28632.12s] BO iter 4 cycle 0 MDMin step 96 done in 7.44s  unc_max=0.0227 e_max=-461.6452 max_target=-3.6589
+[hb 11:42:30  +   0.01s / iter  1471.73s / run 28632.13s] BO iter 4 cycle 0 MDMin step 97/750 starting (unc_max=0.0227)
+[hb 11:42:45  +  14.76s / iter  1486.49s / run 28646.89s] BO iter 4 cycle 0 MDMin step 97 done in 7.41s  unc_max=0.0228 e_max=-461.6454 max_target=-3.6589
+[hb 11:42:45  +   0.01s / iter  1486.50s / run 28646.89s] BO iter 4 cycle 0 MDMin step 98/750 starting (unc_max=0.0228)
+[hb 11:42:59  +  14.70s / iter  1501.20s / run 28661.60s] BO iter 4 cycle 0 MDMin step 98 done in 7.39s  unc_max=0.0229 e_max=-461.6455 max_target=-3.6589
+[hb 11:42:59  +   0.01s / iter  1501.21s / run 28661.60s] BO iter 4 cycle 0 MDMin step 99/750 starting (unc_max=0.0229)
+[hb 11:43:14  +  14.72s / iter  1515.93s / run 28676.33s] BO iter 4 cycle 0 MDMin step 99 done in 7.38s  unc_max=0.0231 e_max=-461.6458 max_target=-3.6589
+[hb 11:43:14  +   0.01s / iter  1515.94s / run 28676.33s] BO iter 4 cycle 0 MDMin step 100/750 starting (unc_max=0.0231)
+[hb 11:43:29  +  14.71s / iter  1530.65s / run 28691.04s] BO iter 4 cycle 0 MDMin step 100 done in 7.39s  unc_max=0.0232 e_max=-461.6459 max_target=-3.6589
+[hb 11:43:29  +   0.01s / iter  1530.65s / run 28691.05s] BO iter 4 cycle 0 MDMin step 101/750 starting (unc_max=0.0232)
+[hb 11:43:44  +  14.70s / iter  1545.35s / run 28705.75s] BO iter 4 cycle 0 MDMin step 101 done in 7.38s  unc_max=0.0233 e_max=-461.6462 max_target=-3.6589
+[hb 11:43:44  +   0.01s / iter  1545.36s / run 28705.76s] BO iter 4 cycle 0 MDMin step 102/750 starting (unc_max=0.0233)
+[hb 11:43:58  +  14.69s / iter  1560.05s / run 28720.45s] BO iter 4 cycle 0 MDMin step 102 done in 7.38s  unc_max=0.0235 e_max=-461.6461 max_target=-3.6589
+[hb 11:43:58  +   0.01s / iter  1560.06s / run 28720.45s] BO iter 4 cycle 0 MDMin step 103/750 starting (unc_max=0.0235)
+[hb 11:44:13  +  14.72s / iter  1574.78s / run 28735.18s] BO iter 4 cycle 0 MDMin step 103 done in 7.37s  unc_max=0.0236 e_max=-461.6463 max_target=-3.6589
+[hb 11:44:13  +   0.01s / iter  1574.79s / run 28735.18s] BO iter 4 cycle 0 MDMin step 104/750 starting (unc_max=0.0236)
+[hb 11:44:28  +  14.70s / iter  1589.49s / run 28749.88s] BO iter 4 cycle 0 MDMin step 104 done in 7.38s  unc_max=0.0238 e_max=-461.6465 max_target=-3.6589
+[hb 11:44:28  +   0.01s / iter  1589.49s / run 28749.89s] BO iter 4 cycle 0 MDMin step 105/750 starting (unc_max=0.0238)
+[hb 11:44:42  +  14.69s / iter  1604.18s / run 28764.58s] BO iter 4 cycle 0 MDMin step 105 done in 7.37s  unc_max=0.0239 e_max=-461.6467 max_target=-3.6589
+[hb 11:44:42  +   0.01s / iter  1604.19s / run 28764.58s] BO iter 4 cycle 0 MDMin step 106/750 starting (unc_max=0.0239)
+[hb 11:44:57  +  14.90s / iter  1619.09s / run 28779.48s] BO iter 4 cycle 0 MDMin step 106 done in 7.40s  unc_max=0.0241 e_max=-461.6467 max_target=-3.6589
+[hb 11:44:57  +   0.01s / iter  1619.09s / run 28779.49s] BO iter 4 cycle 0 MDMin step 107/750 starting (unc_max=0.0241)
+[hb 11:45:12  +  15.09s / iter  1634.19s / run 28794.58s] BO iter 4 cycle 0 MDMin step 107 done in 7.56s  unc_max=0.0243 e_max=-461.6469 max_target=-3.6589
+[hb 11:45:12  +   0.01s / iter  1634.19s / run 28794.59s] BO iter 4 cycle 0 MDMin step 108/750 starting (unc_max=0.0243)
+[hb 11:45:28  +  15.08s / iter  1649.27s / run 28809.67s] BO iter 4 cycle 0 MDMin step 108 done in 7.55s  unc_max=0.0244 e_max=-461.6471 max_target=-3.6589
+[hb 11:45:28  +   0.01s / iter  1649.28s / run 28809.68s] BO iter 4 cycle 0 MDMin step 109/750 starting (unc_max=0.0244)
+[hb 11:45:43  +  15.14s / iter  1664.42s / run 28824.81s] BO iter 4 cycle 0 MDMin step 109 done in 7.60s  unc_max=0.0246 e_max=-461.6471 max_target=-3.6589
+[hb 11:45:43  +   0.01s / iter  1664.42s / run 28824.82s] BO iter 4 cycle 0 MDMin step 110/750 starting (unc_max=0.0246)
+[hb 11:45:58  +  15.08s / iter  1679.50s / run 28839.90s] BO iter 4 cycle 0 MDMin step 110 done in 7.59s  unc_max=0.0247 e_max=-461.6473 max_target=-3.6589
+[hb 11:45:58  +   0.01s / iter  1679.51s / run 28839.91s] BO iter 4 cycle 0 MDMin step 111/750 starting (unc_max=0.0247)
+[hb 11:46:13  +  15.09s / iter  1694.60s / run 28855.00s] BO iter 4 cycle 0 MDMin step 111 done in 7.56s  unc_max=0.0249 e_max=-461.6474 max_target=-3.6589
+[hb 11:46:13  +   0.01s / iter  1694.61s / run 28855.00s] BO iter 4: inner loop DONE (ml_cycles_used=0, mdmin_steps_total=111, reason=MDMin converged in 111 steps)
+[hb 11:46:20  +   7.50s / iter  1702.10s / run 28862.50s] BO iter 4: acquisition 'uncertainty_then_ucb' picking next image
+[hb 11:46:20  +   0.00s / iter  1702.11s / run 28862.50s] BO iter 4: acquisition picked image 4 (interior idx=3)
+[hb 11:46:20  +   0.00s / iter  1702.11s / run 28862.50s] BO iter 4: REAL CALCULATOR (VASP) starting on image 4
+[CHGCAR] reusing wavefunction from saved_wavefunctions/01
+[hb 13:32:15  +6354.95s / iter  8057.06s / run 35217.46s] BO iter 4: REAL CALCULATOR (VASP) DONE in 6354.94s (E_true=-461.6447, E_delta=-3.8285, fmax_true=0.0495, fmax_delta=0.3368)
+
+
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-07-04 13:32:15 |             0.000000|             0.000000|      0.000000|      0.000000|  0.009488|
+| ML-NEB |     1| 2026-07-04 13:32:15 |             0.000000|             0.000000|      0.000000|      0.000000|  3.837687|
+| ML-NEB |     2| 2026-07-04 13:32:15 |             0.740330|             0.526010|      0.117580|      0.071580|  0.328747|
+| ML-NEB |     3| 2026-07-04 13:32:15 |             0.587140|             0.372820|      0.070760|      0.040170|  0.254385|
+| ML-NEB |     4| 2026-07-04 13:32:15 |             0.553030|             0.338710|      0.024910|      0.016630|  0.049497|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+
+[BO iteration 4] timing breakdown
+      GP training (covariance fit)        2.956s
+      Inner NEB loop (MDMin total)     28m11.652s
+        └─ avg per MDMin step             7.575s
+      Acquisition function                0.004s
+      Real calculator (e.g. VASP)      105m54.943s
+      Bookkeeping (CSV+traj+print)        0.281s
+      TOTAL iteration                  134m17.372s
+      ML cycles used                   : 0  (0=initial path, 1=last predicted path)
+      MDMin steps performed            : 111
+      Inner-loop exit reason           : MDMin converged in 111 steps
+      Acquisition picked image         : 4 (out of 9; interior idx=3)
+      GP training-set size             : 6
+      GP optimised kernel              : [{'type': 'gaussian', 'width': 1.4708611965179443, 'dimension': 'single', 'scaling': 0.02333182282745838, 'bounds': ((0.1, 4.2554767868359935),), 'scaling_bounds': ((0.023331823053174054, 0.023331823053174054),)}, {'type': 'noise_multi', 'hyperparameters': [0.004999999422580004, 0.001999999862164259], 'bounds': ((0.001, 0.005), (0.0005, 0.002))}]
+      Predicted MEP (per-image diagnostics):
+          idx |   E (eV)    | fmax (GP) |  2s unc (eV)
+            0 |  -462.20048 |    0.0111 |     0.000000
+            1 |  -462.10119 |    0.1754 |     0.024909
+            2 |  -461.88620 |    0.1210 |     0.021071
+            3 |  -461.79295 |    0.1429 |     0.014235
+            4 |  -461.64745 |    0.0250 |     0.013899
+            5 |  -461.68349 |    0.1051 |     0.013945
+            6 |  -461.81608 |    0.1781 |     0.013989
+            7 |  -461.94869 |    0.1093 |     0.014396
+            8 |  -461.98616 |    0.0095 |     0.000000
+
+Congratulations! Stationary point is found! Check the file 'training_set.traj' using ASE.
+
+
+Training a Gaussian process...
+Number of training points: 6
+Gaussian process trained.
+Congratulations! Your ML NEB is converged. Use 'path_history.csv' and 'path_history.traj' to inspect the predicted paths.
+The optimized predicted path can be found in: ML-NEB.traj
+Number of steps performed in total: 4

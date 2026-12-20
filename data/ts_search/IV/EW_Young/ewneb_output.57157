@@ -1,0 +1,107 @@
+a4217bf8d11bd76d78b7bb1cd94d479859b9570d7900be87cf265d958984a00e  mlneb.py
+KINETSIGHT_SOURCE=mlneb.py
+MLNEB_SIGNATURE=(self, start, end, prev_calculations=None, n_images: 'Union[int, float]' = 0.25, k: 'Optional[float]' = None, interpolation='linear', mic: 'bool' = False, neb_method: 'str' = 'improvedtangent', ase_calc=None, restart: 'bool' = True, force_consistent: 'Optional[bool]' = None, use_chgcar: 'bool' = True, wf_dir: 'str' = './saved_wavefunctions', wf_threshold: 'float' = 0.8, training_set=None, mlp_calculator=None, mlp_initial: 'bool' = False, delta: 'bool' = False, fix_width: 'bool' = False, gp_mode: 'str' = 'botorch', gp_lengthscale_bounds: 'Optional[tuple]' = None, gp_max_cg_iterations: 'Optional[int]' = 1000, gp_force_mode: 'str' = 'auto', gp_optimizer: 'str' = 'adam', gp_optimizer_max_iter: 'Optional[int]' = 15000, active_set: 'Union[bool, int]' = False, dynamic_initial_guess: 'bool' = False, spring_mode: 'str' = 'uniform', k_max: 'Optional[float]' = None)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Default dtype float32 does not match model dtype float64, converting models to float32.
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-08-06 13:13:20 |             0.000000|             0.000000|      0.000000|      0.000000|  0.016933|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+EWNEB_BENCHMARK_CONFIG={"acquisition": "uncertainty_then_ucb", "case": "RhCu-CH+CH-C2H2", "fmax_eva": 0.05, "historical_control": "data/ts_search/IV/uniform", "kpoints": [1, 1, 1], "n_images": 9, "python": "3.9.21", "restart": false, "slurm_job_id": "57157", "spring_k_max_ev_a2": 10.0, "spring_k_min_ev_a2": 1.621303489508519, "spring_mode": "energy_weighted"}
+================================================================================
+ML-NEB run() configuration
+================================================================================
+  Acquisition function     : uncertainty_then_ucb
+      └─ rule              : argmax(uncertainty) until max(uncertainty) < unc_convergence; then argmax(E + uncertainty).
+  Acquisition repeat guard : False
+  Convergence (real fmax)  : 0.05 eV/A
+  Convergence (path 2s)    : 0.05 eV
+  Max BO iterations        : unlimited
+  Inner ML steps (ml_steps): 750
+  Inner ML cycle limit     : 2
+  Adaptive ML budget       : False
+  Uncertainty-gated ML     : False
+  MDMin dt                 : 0.025
+  Sequential mode          : False
+  full_output (per-MDMin)  : False
+  Number of images         : 9
+  Spring mode              : energy_weighted
+  Spring constant range    : 1.621303489508519 -> 10.0
+  Initial path distance    : 3.043416 A
+  Endpoint energies        : E_initial=214.842655  E_final=213.508235
+  Constraint mask          : 108 free DOF indices
+  GP eval_gradients flag   : True
+  GP grad-aug covariance   : YES (RBFKernelGrad / MultitaskGaussianLikelihood)
+  GP force evaluation      : analytic
+  GP hyperparameter opt    : scipy_lbfgsb
+  GP optimizer max iter    : None
+  Early stoppers           :
+      └─ max_uncertainty (max_step=0.25, rollback=ON)
+      └─ energy_above_max (margin=0.2, rollback=ON)
+================================================================================
+[CHGCAR] reusing wavefunction from saved_wavefunctions/01
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-08-06 13:20:56 |             0.000000|             0.000000|      0.000000|      0.000000|  0.016933|
+| ML-NEB |     1| 2026-08-06 13:20:56 |             0.000000|             0.000000|      0.000000|      0.000000|  3.388899|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+[hb 13:20:56  +   0.00s / iter     0.00s / run   456.04s] BO iter 2: START (n_train=3) [mace_evals=3]
+[hb 13:20:56  +   0.00s / iter     0.00s / run   456.04s] BO iter 2: GP training started (n_train=3, d_free=108) [mace_evals=3]
+
+
+Training a Gaussian process...
+Number of training points: 3
+Gaussian process trained.
+[hb 13:20:57  +   0.69s / iter     0.69s / run   456.73s] BO iter 2: GP training DONE [mace_evals=3]
+[hb 13:20:57  +   0.01s / iter     0.70s / run   456.74s] BO iter 2: inner cycle 0/2 building NEB images (n_images=9) [mace_evals=3]
+[hb 13:20:57  +   0.00s / iter     0.70s / run   456.74s] BO iter 2: cycle 0 computing initial-path GP energies+forces (9 images) [mace_evals=3]
+[hb 13:21:15  +  18.48s / iter    19.18s / run   475.22s] BO iter 2: cycle 0 initial-path unc_max=10.3501 (threshold=0.2500) [mace_evals=17]
+[hb 13:21:15  +   0.00s / iter    19.18s / run   475.22s] BO iter 2: inner loop DONE (ml_cycles_used=0, mdmin_steps_total=0, reason=early-stop on initial path: Maximum uncertainty reach in initial path. Early stop.) [mace_evals=17]
+[hb 13:21:25  +   9.20s / iter    28.38s / run   484.42s] BO iter 2: acquisition 'uncertainty_then_ucb' picking next image [mace_evals=24]
+[hb 13:21:25  +   0.00s / iter    28.38s / run   484.42s] BO iter 2: acquisition picked image 6 (interior idx=5) [mace_evals=24]
+[hb 13:21:25  +   0.00s / iter    28.38s / run   484.42s] BO iter 2: REAL CALCULATOR (VASP) starting on image 6 [mace_evals=24]
+[CHGCAR] reusing wavefunction from saved_wavefunctions/01
+[hb 13:28:55  + 450.76s / iter   479.14s / run   935.18s] BO iter 2: REAL CALCULATOR (VASP) DONE in 450.76s (E_true=-267.4725, E_delta=5.4889, fmax_true=6.3076, fmax_delta=1.3651) [mace_evals=25]
+
+
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| Method | Step |        Time         | Pred. barrier (-->) | Pred. barrier (<--) | Max. uncert. | Avg. uncert. |   fmax   |
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+| ML-NEB |     0| 2026-08-06 13:28:55 |             0.000000|             0.000000|      0.000000|      0.000000|  0.016933|
+| ML-NEB |     1| 2026-08-06 13:28:55 |             0.000000|             0.000000|      0.000000|      0.000000|  3.388899|
+| ML-NEB |     2| 2026-08-06 13:28:55 |             5.084750|             6.688670|     10.350130|      4.147760|  6.307583|
++--------+------+---------------------+---------------------+---------------------+--------------+--------------+----------+
+
+[BO iteration 2] timing breakdown
+      GP training (covariance fit)        0.690s
+      Inner NEB loop (MDMin total)       18.488s
+      Acquisition function                0.000s
+      Real calculator (e.g. VASP)      7m30.759s
+      Bookkeeping (CSV+traj+print)        0.092s
+      TOTAL iteration                  7m59.234s
+      ML cycles used                   : 0  (0=initial path, 1=last predicted path)
+      MDMin steps performed            : 0
+      Inner-loop exit reason           : early-stop on initial path: Maximum uncertainty reach in initial path. Early stop.
+      Acquisition picked image         : 6 (out of 9; interior idx=5)
+      GP training-set size             : 4
+      GP optimised kernel              : [{'type': 'gaussian', 'width': 1.1242109537124634, 'dimension': 'single', 'scaling': 9599.623046875, 'bounds': ((0.1, 3.043416228827391),), 'scaling_bounds': ((9599.623211277347, 9599.623211277347),)}, {'type': 'noise_multi', 'hyperparameters': [0.004999999422580004, 0.000535372702870518], 'bounds': ((0.001, 0.005), (0.0005, 0.002))}]
+      Predicted MEP (per-image diagnostics):
+          idx |   E (eV)    | fmax (GP) |  2s unc (eV)
+            0 |   -59.92932 |    0.0165 |     0.000000
+            1 |  -115.30046 |  133.2666 |     1.476593
+            2 |  -218.52606 |  122.5670 |     1.297016
+            3 |  -266.54322 |    3.3889 |     0.014142
+            4 |  -220.38866 |  113.8053 |     2.561013
+            5 |  -129.32325 |  119.6495 |     8.381436
+            6 |   -66.31456 |   52.7911 |    10.350135
+            7 |   -54.84457 |   12.1460 |     4.953964
+            8 |   -61.53324 |    0.0169 |     0.000000
+
+[hb 13:28:55  +   0.00s / iter     0.00s / run   935.28s] BO iter 3: START (n_train=4) [mace_evals=25]
+[hb 13:28:55  +   0.00s / iter     0.00s / run   935.28s] BO iter 3: GP training started (n_train=4, d_free=108) [mace_evals=25]
+
+
+Training a Gaussian process...
+Number of training points: 4

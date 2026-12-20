@@ -1,0 +1,9 @@
+No.,System,Composition,Functional,Mesh,MLP–GP: cutoff / smearing,VASP-CG: cutoff / smearing
+1,Graphene monovacancy,C71,"PBE, spin-polarized",4×4×1,450 / 0.20,same
+2,Epoxide on graphene,C50O,"PBE, spin-polarized",4×4×1,450 / 0.20,same
+3,SrTiO3 with O vacancy,Sr8Ti8O23,PBE,3×3×3,450 / 0.20,"520 / 0.10, aspherical PAW terms"
+4,"CsPbBr3, tilted",Cs8Pb8Br24,PBE,2×2×2,450 / 0.20,"520 / 0.10, aspherical PAW terms"
+5,CO2/Cu(100),CO2Cu64,PBE,3×3×1,450 / 0.20,same
+6,Benzene/Ag(111),C6H6Ag64,optB86b-vdW,2×2×1,450 / 0.20,same
+7,Thiophene/MoS2,C4H4S/Mo16S32,optB86b-vdW,2×2×1,450 / 0.20,same
+8,CH3 + CH/Cu(111),C2H4Cu64,optB86b-vdW,3×3×1,450 / 0.20,same

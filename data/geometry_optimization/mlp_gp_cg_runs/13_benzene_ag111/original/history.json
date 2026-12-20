@@ -1,0 +1,465 @@
+[
+  {
+    "dft_step": 0,
+    "true_energy": -39.58382949,
+    "true_fmax": 0.24442823915619896,
+    "reason": "initial",
+    "mode": "path_repair",
+    "surrogate_optimizer": "cg",
+    "acceptance_policy": "energy_armijo",
+    "energy_kind": "TOTEN",
+    "dft_calls": 1,
+    "geometry_queries": 1,
+    "vasp_runs": 1,
+    "charge_single_points": 0,
+    "ionic_force_evaluations": 1
+  },
+  {
+    "accepted": true,
+    "actual_energy_drop": 0.06335029000000247,
+    "directional_energy_drop": 0.1254668121366817,
+    "max_atom_move": 0.09535870647192972,
+    "current_fmax": 0.11124756675990716,
+    "current_energy": -39.64717978,
+    "dft_step": 1,
+    "true_energy": -39.64717978,
+    "true_fmax": 0.11124756675990716,
+    "reason": "force_uncertainty 0.080573 > 0.080000",
+    "start": "energy_accepted_current",
+    "improved_current": true,
+    "improved_best": true,
+    "best_fmax": 0.11124756675990716,
+    "checkpoint_fmax": null,
+    "candidate_rmsd_from_start": 0.04606509915694551,
+    "trust_radius": 0.25,
+    "trust_clipped": false,
+    "next_maxstep": 0.04,
+    "repair_reason": "",
+    "repair_selection": null,
+    "consecutive_rejects": 0,
+    "fallback_due": false,
+    "dft_calls": 2,
+    "geometry_queries": 2,
+    "vasp_runs": 2,
+    "charge_single_points": 0,
+    "ionic_force_evaluations": 2,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -39.58382949,
+        "fmax": 0.2444282987814793,
+        "uncertainty": 0.014142819585354993,
+        "force_uncertainty": 0.0004999990409123537
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -39.60172075637735,
+        "fmax": 0.3494497528991516,
+        "uncertainty": 0.014157074465464796,
+        "force_uncertainty": 0.01258036844925676
+      },
+      {
+        "surrogate_step": 2,
+        "energy": -39.60985351943083,
+        "fmax": 0.17626390450129142,
+        "uncertainty": 0.014208470555196289,
+        "force_uncertainty": 0.017503842720220677
+      },
+      {
+        "surrogate_step": 3,
+        "energy": -39.616042721567766,
+        "fmax": 0.29400835139446957,
+        "uncertainty": 0.014271803082653777,
+        "force_uncertainty": 0.021280017170501306
+      },
+      {
+        "surrogate_step": 4,
+        "energy": -39.626272140457445,
+        "fmax": 0.16203577665666666,
+        "uncertainty": 0.014966503138100806,
+        "force_uncertainty": 0.0339985246683722
+      },
+      {
+        "surrogate_step": 5,
+        "energy": -39.633289829015496,
+        "fmax": 0.4211636421385262,
+        "uncertainty": 0.01727766826879268,
+        "force_uncertainty": 0.04782135981399234
+      },
+      {
+        "surrogate_step": 6,
+        "energy": -39.64078483071498,
+        "fmax": 0.14475533677781563,
+        "uncertainty": 0.020762147108065707,
+        "force_uncertainty": 0.05872273580241977
+      },
+      {
+        "surrogate_step": 7,
+        "energy": -39.64147362521399,
+        "fmax": 0.07604060043949389,
+        "uncertainty": 0.020794289608919544,
+        "force_uncertainty": 0.058725240400174475
+      },
+      {
+        "surrogate_step": 8,
+        "energy": -39.643416479628144,
+        "fmax": 0.10143287158047527,
+        "uncertainty": 0.021170187770394602,
+        "force_uncertainty": 0.05905629328319866
+      },
+      {
+        "surrogate_step": 9,
+        "energy": -39.64422006992453,
+        "fmax": 0.07831587212300059,
+        "uncertainty": 0.02148466656736374,
+        "force_uncertainty": 0.05947455928725086
+      },
+      {
+        "surrogate_step": 10,
+        "energy": -39.64508001208438,
+        "fmax": 0.11408867959613973,
+        "uncertainty": 0.022057345533018666,
+        "force_uncertainty": 0.06039275291781465
+      },
+      {
+        "surrogate_step": 11,
+        "energy": -39.64630122652329,
+        "fmax": 0.05075408057154055,
+        "uncertainty": 0.023335106817371325,
+        "force_uncertainty": 0.06252865296003499
+      },
+      {
+        "surrogate_step": 12,
+        "energy": -39.646705864683184,
+        "fmax": 0.10439650317499183,
+        "uncertainty": 0.024052644330269966,
+        "force_uncertainty": 0.06379456112272053
+      },
+      {
+        "surrogate_step": 13,
+        "energy": -39.64938592442061,
+        "fmax": 0.06369648382406919,
+        "uncertainty": 0.02915313287022807,
+        "force_uncertainty": 0.07185469675823129
+      },
+      {
+        "surrogate_step": 14,
+        "energy": -39.649611952035116,
+        "fmax": 0.08758997786127425,
+        "uncertainty": 0.029373053166453316,
+        "force_uncertainty": 0.07217430705640565
+      },
+      {
+        "surrogate_step": 15,
+        "energy": -39.65022479446432,
+        "fmax": 0.10630394887958244,
+        "uncertainty": 0.029976826389255463,
+        "force_uncertainty": 0.07303984635832471
+      },
+      {
+        "surrogate_step": 16,
+        "energy": -39.65103397097994,
+        "fmax": 0.08896198458150083,
+        "uncertainty": 0.031020281080418845,
+        "force_uncertainty": 0.07448786088928765
+      },
+      {
+        "surrogate_step": 17,
+        "energy": -39.6516936150401,
+        "fmax": 0.0718923755433993,
+        "uncertainty": 0.0320550148664882,
+        "force_uncertainty": 0.07586665411616071
+      },
+      {
+        "surrogate_step": 18,
+        "energy": -39.6520597340558,
+        "fmax": 0.08027654347616198,
+        "uncertainty": 0.032776783779886055,
+        "force_uncertainty": 0.07678849584909088
+      },
+      {
+        "surrogate_step": 19,
+        "energy": -39.65261894109213,
+        "fmax": 0.09784991941643012,
+        "uncertainty": 0.03416337779642194,
+        "force_uncertainty": 0.0784850404230675
+      },
+      {
+        "surrogate_step": 20,
+        "energy": -39.65319249169855,
+        "fmax": 0.10216374136623263,
+        "uncertainty": 0.03595157447313953,
+        "force_uncertainty": 0.08057267019690675
+      }
+    ]
+  },
+  {
+    "accepted": true,
+    "actual_energy_drop": 0.004722080000000517,
+    "directional_energy_drop": 0.006723435225499781,
+    "max_atom_move": 0.018271765103568278,
+    "current_fmax": 0.041728663410178855,
+    "current_energy": -39.65190186,
+    "dft_step": 2,
+    "true_energy": -39.65190186,
+    "true_fmax": 0.041728663410178855,
+    "reason": "cg_precision_loss: Warning: Desired error not necessarily achieved due to precision loss",
+    "start": "energy_accepted_current",
+    "improved_current": true,
+    "improved_best": true,
+    "best_fmax": 0.041728663410178855,
+    "checkpoint_fmax": 0.041728663410178855,
+    "candidate_rmsd_from_start": 0.008137579542255005,
+    "trust_radius": 0.08,
+    "trust_clipped": false,
+    "next_maxstep": 0.04,
+    "repair_reason": "",
+    "repair_selection": null,
+    "consecutive_rejects": 0,
+    "fallback_due": false,
+    "dft_calls": 3,
+    "geometry_queries": 3,
+    "vasp_runs": 3,
+    "charge_single_points": 0,
+    "ionic_force_evaluations": 3,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -39.64841752149496,
+        "fmax": 0.1112475830096939,
+        "uncertainty": 0.013898178240228563,
+        "force_uncertainty": 0.0004999984996911759
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -39.64919502678606,
+        "fmax": 0.08372779521618687,
+        "uncertainty": 0.013896576152196078,
+        "force_uncertainty": 0.006290047540646959
+      },
+      {
+        "surrogate_step": 2,
+        "energy": -39.650160905492925,
+        "fmax": 0.09727085250936711,
+        "uncertainty": 0.013892182150203651,
+        "force_uncertainty": 0.014754230235234879
+      },
+      {
+        "surrogate_step": 3,
+        "energy": -39.65081513986132,
+        "fmax": 0.11792858413556857,
+        "uncertainty": 0.013895965361181033,
+        "force_uncertainty": 0.021678387326302968
+      },
+      {
+        "surrogate_step": 4,
+        "energy": -39.65114981983197,
+        "fmax": 0.06690550884158135,
+        "uncertainty": 0.013913315143831885,
+        "force_uncertainty": 0.027319120651655225
+      },
+      {
+        "surrogate_step": 5,
+        "energy": -39.651339888146936,
+        "fmax": 0.049682915992052684,
+        "uncertainty": 0.0139241928427005,
+        "force_uncertainty": 0.029331918114247613
+      },
+      {
+        "surrogate_step": 6,
+        "energy": -39.65142210334707,
+        "fmax": 0.022658666356984707,
+        "uncertainty": 0.013923906507140555,
+        "force_uncertainty": 0.029382327480208692
+      },
+      {
+        "surrogate_step": 7,
+        "energy": -39.6514472874654,
+        "fmax": 0.027151635227399436,
+        "uncertainty": 0.013924169244986514,
+        "force_uncertainty": 0.029633123831190045
+      },
+      {
+        "surrogate_step": 8,
+        "energy": -39.65158517900031,
+        "fmax": 0.04913583832908443,
+        "uncertainty": 0.013926109918869233,
+        "force_uncertainty": 0.030663174971126365
+      },
+      {
+        "surrogate_step": 9,
+        "energy": -39.65169079890509,
+        "fmax": 0.03647695015596226,
+        "uncertainty": 0.013932092048550195,
+        "force_uncertainty": 0.032769188525334295
+      },
+      {
+        "surrogate_step": 10,
+        "energy": -39.651848891837574,
+        "fmax": 0.07158605413284944,
+        "uncertainty": 0.013963193087325191,
+        "force_uncertainty": 0.03795786934489759
+      },
+      {
+        "surrogate_step": 11,
+        "energy": -39.65193418929897,
+        "fmax": 0.040504365750432605,
+        "uncertainty": 0.014021081418385274,
+        "force_uncertainty": 0.04298443223385619
+      },
+      {
+        "surrogate_step": 12,
+        "energy": -39.65201899129923,
+        "fmax": 0.019648461458010337,
+        "uncertainty": 0.014021554735139505,
+        "force_uncertainty": 0.043049467929851586
+      },
+      {
+        "surrogate_step": 13,
+        "energy": -39.65211740601535,
+        "fmax": 0.05106284636746254,
+        "uncertainty": 0.014030082433567041,
+        "force_uncertainty": 0.043677259757820275
+      },
+      {
+        "surrogate_step": 14,
+        "energy": -39.65211938586623,
+        "fmax": 0.03627405321776988,
+        "uncertainty": 0.014044744320537858,
+        "force_uncertainty": 0.04448136077242583
+      }
+    ]
+  },
+  {
+    "accepted": true,
+    "actual_energy_drop": 0.001371849999998176,
+    "directional_energy_drop": 0.001825496730000196,
+    "max_atom_move": 0.012030365746726503,
+    "current_fmax": 0.0132756744084811,
+    "current_energy": -39.65327371,
+    "dft_step": 3,
+    "true_energy": -39.65327371,
+    "true_fmax": 0.0132756744084811,
+    "reason": "cg_precision_loss: Warning: Desired error not necessarily achieved due to precision loss",
+    "start": "energy_accepted_current",
+    "improved_current": true,
+    "improved_best": true,
+    "best_fmax": 0.0132756744084811,
+    "checkpoint_fmax": 0.0132756744084811,
+    "candidate_rmsd_from_start": 0.005400620852068021,
+    "trust_radius": 0.015,
+    "trust_clipped": false,
+    "next_maxstep": 0.04,
+    "repair_reason": "",
+    "repair_selection": null,
+    "consecutive_rejects": 0,
+    "fallback_due": false,
+    "dft_calls": 4,
+    "geometry_queries": 4,
+    "vasp_runs": 4,
+    "charge_single_points": 0,
+    "ionic_force_evaluations": 4,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -39.651392491709515,
+        "fmax": 0.0417283680615445,
+        "uncertainty": 0.012223267816016034,
+        "force_uncertainty": 0.0004999893485389371
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -39.651529914386174,
+        "fmax": 0.05814434513711956,
+        "uncertainty": 0.012222745789811635,
+        "force_uncertainty": 0.004722199174165008
+      },
+      {
+        "surrogate_step": 2,
+        "energy": -39.65166167916132,
+        "fmax": 0.0398672830172035,
+        "uncertainty": 0.012222014299865235,
+        "force_uncertainty": 0.006879652374252772
+      },
+      {
+        "surrogate_step": 3,
+        "energy": -39.6516736836268,
+        "fmax": 0.017222094900195318,
+        "uncertainty": 0.012222188688086498,
+        "force_uncertainty": 0.006014800941959342
+      },
+      {
+        "surrogate_step": 4,
+        "energy": -39.651757039731365,
+        "fmax": 0.025350298291185243,
+        "uncertainty": 0.012222185695419413,
+        "force_uncertainty": 0.005543453129346856
+      },
+      {
+        "surrogate_step": 5,
+        "energy": -39.651915193981154,
+        "fmax": 0.04313348818719404,
+        "uncertainty": 0.0122216686914879,
+        "force_uncertainty": 0.0063555030355553314
+      },
+      {
+        "surrogate_step": 6,
+        "energy": -39.65204709883406,
+        "fmax": 0.06700405551734703,
+        "uncertainty": 0.012219704807494701,
+        "force_uncertainty": 0.012729882604920896
+      },
+      {
+        "surrogate_step": 7,
+        "energy": -39.652175748080765,
+        "fmax": 0.051474451245036405,
+        "uncertainty": 0.012220871747855246,
+        "force_uncertainty": 0.015138232534192457
+      },
+      {
+        "surrogate_step": 8,
+        "energy": -39.65231613669445,
+        "fmax": 0.036678447353261,
+        "uncertainty": 0.012226250440753388,
+        "force_uncertainty": 0.018700225031596164
+      },
+      {
+        "surrogate_step": 9,
+        "energy": -39.652358144321,
+        "fmax": 0.015843885641490266,
+        "uncertainty": 0.0122288056254438,
+        "force_uncertainty": 0.019923040057722864
+      },
+      {
+        "surrogate_step": 10,
+        "energy": -39.65241663798716,
+        "fmax": 0.04074231802770557,
+        "uncertainty": 0.012230603323505087,
+        "force_uncertainty": 0.02106948936693815
+      },
+      {
+        "surrogate_step": 11,
+        "energy": -39.65249134172777,
+        "fmax": 0.023118306770274277,
+        "uncertainty": 0.012232702335020985,
+        "force_uncertainty": 0.02267756806985523
+      },
+      {
+        "surrogate_step": 12,
+        "energy": -39.65252110260565,
+        "fmax": 0.01159235536818476,
+        "uncertainty": 0.012233111320601328,
+        "force_uncertainty": 0.022857940447270658
+      },
+      {
+        "surrogate_step": 13,
+        "energy": -39.65254854717048,
+        "fmax": 0.015774134301754936,
+        "uncertainty": 0.012234421954630847,
+        "force_uncertainty": 0.023510761543536703
+      }
+    ],
+    "converged": true,
+    "final_best_fmax": 0.0132756744084811
+  }
+]

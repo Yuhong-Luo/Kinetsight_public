@@ -1,0 +1,21 @@
+Reaction,Method,7,9,15,23
+I,Direct CI-NEB,345,420,767,1470
+I,ML-NEB,69,64,76,87
+I,"KinetSight, uniform",14,17,13,16
+I,"KinetSight, EW 3×",16,15,20,22
+I,"KinetSight, EW 10×",18,16,16,17
+II,Direct CI-NEB,235,301,520,1218
+II,ML-NEB,53,65,55,52
+II,"KinetSight, uniform",7,7,7,7
+II,"KinetSight, EW 3×",7,7,7,7
+II,"KinetSight, EW 10×",7,7,7,7
+III,Direct CI-NEB,1105,1827,3107,7371
+III,ML-NEB,84,73,98,96
+III,"KinetSight, uniform",30,20,17,29
+III,"KinetSight, EW 3×",21,20,26,26
+III,"KinetSight, EW 10×",19,17,31,21
+IV,Direct CI-NEB,265,2002,11011,9891
+IV,ML-NEB,86,80,97,103
+IV,"KinetSight, uniform",24,23,n.c.,n.c.
+IV,"KinetSight, EW 3×",27,26,35,27
+IV,"KinetSight, EW 10×",81,21,27,36

@@ -1,0 +1,5 @@
+system,array_task,status,detail,node,order,gpu_model,gpu_uuid,off_wall_s,on_wall_s,off_dft_calls,on_dft_calls,off_scf_steps,on_scf_steps,off_cache_hits,on_cache_hits,off_final_dft_fmax_eV_A,on_final_dft_fmax_eV_A,wall_saved_s,wall_saved_pct
+CH_diffusion,9491753_0,complete,,htc-g080,"off,on",NVIDIA L40S,GPU-ee604df8-91f1-5d64-404f-705e74c3808b,8666.37,6446.23,13,13,1662,1161,0,12,0.04844965845188694,0.046459764749479736,2220.14,25.62
+Cu_migration,9491753_1,complete,,htc-g014,"on,off",Quadro RTX 8000,GPU-8efc5b1d-a7c0-8690-1d53-a848f3b5264c,9308.68,5645.44,5,5,497,311,0,4,0.030849741113424277,0.030509649593748203,3663.24,39.35
+Ni_coupling,9491753_2,complete,,htc-g014,"on,off",Quadro RTX 8000,GPU-21a9bc79-97ba-f21f-7134-0bde603dd5c9,10844.83,12382.13,18,18,657,551,0,17,0.04307672997163666,0.0423652919650048,-1537.3,-14.18
+RhCu-CH+CH-C2H2,9491753_3,complete,,htc-g075,"off,on",NVIDIA L40S,GPU-19590033-e1ec-5d69-3548-1d7d1e9d50ff,6213.17,6923.52,18,21,590,607,0,20,0.02339413901698885,0.021000958433416792,-710.35,-11.43

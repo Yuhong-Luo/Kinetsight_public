@@ -1,0 +1,18 @@
+SYSTEM = 06_srtio3_ovac
+PREC = Accurate
+ENCUT = 520
+EDIFF = 1E-6
+ALGO = Normal
+LREAL = Auto
+LASPH = .TRUE.
+ADDGRID = .TRUE.
+ISMEAR = 0
+SIGMA = 0.10
+NSW = 0
+IBRION = -1
+ISIF = 2
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+ISPIN = 1
+# Add DFT+U/SOC/dispersion consistently if required by case.json.
+ICHARG = 2

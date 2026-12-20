@@ -1,0 +1,56 @@
+system,segment,job,log_round,labels_after_query,selected_image,max_uncertainty_image,max_ucb_image,max_path_score_eV,target_fmax_eVA,criterion
+C–C/Ni,1,43015,2,4,4,4,4,0.213072,1.7557,uncertainty
+C–C/Ni,1,43015,3,5,5,5,4,0.249559,2.0288,uncertainty
+C–C/Ni,1,43015,4,6,6,6,4,0.124666,0.6773,uncertainty
+C–C/Ni,1,43015,5,7,3,3,4,0.089295,0.9656,uncertainty
+C–C/Ni,1,43015,6,8,5,5,4,0.056775,2.1466,uncertainty
+C–C/Ni,1,43015,7,9,4,2,4,0.041898,0.4091,upper confidence
+C–C/Ni,1,43015,8,10,4,2,4,0.034922,0.216,upper confidence
+C–C/Ni,1,43015,9,11,2,2,4,0.057797,0.4332,uncertainty
+C–C/Ni,1,43015,10,12,1,1,4,0.160499,0.4753,uncertainty
+C–C/Ni,1,43015,11,13,4,7,4,0.017087,0.1297,upper confidence
+C–C/Ni,1,43015,12,14,4,6,4,0.019721,0.1176,upper confidence
+C–C/Ni,1,43015,13,15,4,6,4,0.017455,0.0512,upper confidence
+C–C/Ni,1,43015,14,16,4,6,4,0.016819,0.0574,upper confidence
+C–C/Ni,1,43015,15,17,4,6,4,0.016708,0.0444,upper confidence
+Cu migration,1,43025,2,4,5,5,4,0.069702,0.4452,uncertainty
+Cu migration,1,43025,3,5,3,3,4,0.108696,0.1991,uncertainty
+Cu migration,1,43025,4,6,4,2,4,0.027263,0.062,upper confidence
+Cu migration,1,43025,5,7,4,2,4,0.026577,0.0304,upper confidence
+C–H/NiCu,1,43057,2,4,3,3,3,0.249097,1.6162,uncertainty
+C–H/NiCu,1,43057,3,5,2,2,4,0.249658,0.8444,uncertainty
+C–H/NiCu,1,43057,4,6,6,6,4,0.249891,0.525,uncertainty
+C–H/NiCu,1,43057,5,7,4,4,4,0.248771,1.0002,uncertainty
+C–H/NiCu,1,43057,6,8,1,1,4,0.086937,0.3293,uncertainty
+C–H/NiCu,1,43057,7,9,6,6,4,0.098976,0.5578,uncertainty
+C–H/NiCu,1,43057,8,10,6,6,4,0.05085,0.303,uncertainty
+C–H/NiCu,1,43057,9,11,4,3,4,0.04273,0.5521,upper confidence
+C–H/NiCu,1,43057,10,12,3,3,4,0.249504,1.4988,uncertainty
+C–H/NiCu,1,43057,11,13,5,5,4,0.187234,0.981,uncertainty
+C–H/NiCu,1,43057,12,14,6,6,4,0.084977,0.253,uncertainty
+C–H/NiCu,1,43057,13,15,2,2,4,0.051571,0.192,uncertainty
+C–H/NiCu,1,43057,14,16,4,7,4,0.027154,0.2684,upper confidence
+C–H/NiCu,1,43057,15,17,4,7,4,0.029098,0.1301,upper confidence
+C–H/NiCu,1,43057,16,18,4,3,4,0.032945,0.0639,upper confidence
+C–H/NiCu,1,43057,17,19,4,4,4,0.243418,1.7664,uncertainty
+C–H/NiCu,1,43057,18,20,4,3,4,0.035833,0.0408,upper confidence
+CH coupling/RhCu,1,43063,2,4,4,4,4,0.244093,1.4375,uncertainty
+CH coupling/RhCu,1,43063,3,5,5,5,4,0.249119,2.3035,uncertainty
+CH coupling/RhCu,1,43063,4,6,4,4,4,0.249569,2.8902,uncertainty
+CH coupling/RhCu,1,43063,5,7,5,5,4,0.247414,0.6718,uncertainty
+CH coupling/RhCu,1,43063,6,8,4,4,4,0.247993,1.5981,uncertainty
+CH coupling/RhCu,1,43063,7,9,6,6,4,0.249578,1.2438,uncertainty
+CH coupling/RhCu,1,43063,8,10,2,2,4,0.249017,0.7921,uncertainty
+CH coupling/RhCu,1,43063,9,11,5,5,4,0.249957,0.7469,uncertainty
+CH coupling/RhCu,1,43063,10,12,1,1,4,0.24877,0.5326,uncertainty
+CH coupling/RhCu,1,43063,11,13,4,4,4,0.249994,1.047,uncertainty
+CH coupling/RhCu,1,43063,12,14,7,7,4,0.098749,0.2753,uncertainty
+CH coupling/RhCu,1,43063,13,15,6,6,4,0.094509,0.5446,uncertainty
+CH coupling/RhCu,1,43063,14,16,2,2,4,0.077442,0.4051,uncertainty
+CH coupling/RhCu,1,43063,15,17,4,4,4,0.051703,0.3013,uncertainty
+CH coupling/RhCu,1,43063,16,18,4,5,4,0.02896,0.1244,upper confidence
+CH coupling/RhCu,1,43063,17,19,4,5,4,0.033435,0.2157,upper confidence
+CH coupling/RhCu,1,43063,18,20,4,5,4,0.027502,0.0637,upper confidence
+CH coupling/RhCu,2,47504,1,21,4,5,4,0.022791,0.1141,upper confidence
+CH coupling/RhCu,2,47504,2,22,4,5,4,0.023175,0.0694,upper confidence
+CH coupling/RhCu,2,47504,3,23,4,5,4,0.022095,0.0206,upper confidence

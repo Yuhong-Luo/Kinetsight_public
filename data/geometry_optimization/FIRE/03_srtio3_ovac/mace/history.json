@@ -1,0 +1,56 @@
+[
+  {
+    "ase_step": 0,
+    "dft_calls": 1,
+    "energy": -310.61999629,
+    "true_fmax": 0.5198270658671017
+  },
+  {
+    "ase_step": 1,
+    "dft_calls": 2,
+    "energy": -310.62960923,
+    "true_fmax": 0.3545480326838664
+  },
+  {
+    "ase_step": 2,
+    "dft_calls": 3,
+    "energy": -310.63700986,
+    "true_fmax": 0.08525676713317248
+  },
+  {
+    "ase_step": 3,
+    "dft_calls": 4,
+    "energy": -310.63398407,
+    "true_fmax": 0.18993827431299884
+  },
+  {
+    "ase_step": 4,
+    "dft_calls": 5,
+    "energy": -310.63459951,
+    "true_fmax": 0.17426223513142486
+  },
+  {
+    "ase_step": 5,
+    "dft_calls": 6,
+    "energy": -310.63563373,
+    "true_fmax": 0.14405494891186488
+  },
+  {
+    "ase_step": 6,
+    "dft_calls": 7,
+    "energy": -310.63674582,
+    "true_fmax": 0.10176576683738005
+  },
+  {
+    "ase_step": 7,
+    "dft_calls": 8,
+    "energy": -310.63758903,
+    "true_fmax": 0.05073608930534556
+  },
+  {
+    "ase_step": 8,
+    "dft_calls": 9,
+    "energy": -310.63792221,
+    "true_fmax": 0.029141834774083802
+  }
+]

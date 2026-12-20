@@ -1,0 +1,5 @@
+Reaction,MACE-only (MACE energy),MACE-only path (DFT energy),DFT CI-NEB,Excess
+I,0.26,1.21,0.79,+0.42
+II,0.57,0.68,0.51,+0.17
+III,0.00,1.70,1.10,+0.61
+IV,0.29,0.90,0.53,+0.37

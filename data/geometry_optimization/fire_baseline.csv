@@ -1,0 +1,17 @@
+system_id,system,start,method,dft_calls,final_fmax_eV_A,final_energy_eV,settings_match,source_path
+1,Graphene monovacancy,original,ASE FIRE,86,0.028821430,-647.12440564,no,FIRE/01_graphene_monovacancy/original
+1,Graphene monovacancy,MACE-preoptimized,ASE FIRE,35,0.028991682,-647.12842551,no,FIRE/01_graphene_monovacancy/mace
+2,Epoxide on graphene,original,ASE FIRE,71,0.028425298,-465.03495562,no,FIRE/02_graphene_epoxide/original
+2,Epoxide on graphene,MACE-preoptimized,ASE FIRE,39,0.029054490,-465.03586521,no,FIRE/02_graphene_epoxide/mace
+3,SrTiO₃ oxygen vacancy,original,ASE FIRE,33,0.027228080,-310.63813802,no,FIRE/03_srtio3_ovac/original
+3,SrTiO₃ oxygen vacancy,MACE-preoptimized,ASE FIRE,9,0.029141835,-310.63792221,no,FIRE/03_srtio3_ovac/mace
+4,CsPbBr₃ tilt,original,ASE FIRE,116,0.023260409,-128.63560468,no,FIRE/05_cspbbr3_tilt/original
+4,CsPbBr₃ tilt,MACE-preoptimized,ASE FIRE,5,0.029493651,-128.63639265,no,FIRE/05_cspbbr3_tilt/mace
+5,CO₂ on Cu(100),original,ASE FIRE,80,0.028808263,-242.17902113,yes,FIRE/06_co2_cu100/original
+5,CO₂ on Cu(100),MACE-preoptimized,ASE FIRE,29,0.022740176,-242.18447148,yes,FIRE/06_co2_cu100/mace
+6,Benzene on Ag(111),original,ASE FIRE,22,0.026486918,-39.45712238,yes,FIRE/13_benzene_ag111/original
+6,Benzene on Ag(111),MACE-preoptimized,ASE FIRE,21,0.021887973,-39.46074453,yes,FIRE/13_benzene_ag111/mace
+7,Thiophene on MoS₂,original,ASE FIRE,69,0.029618245,-279.35009466,yes,FIRE/17_thiophene_mos2/original
+7,Thiophene on MoS₂,MACE-preoptimized,ASE FIRE,28,0.021623908,-279.35494399,yes,FIRE/17_thiophene_mos2/mace
+8,CH₃ + CH/Cu(111),original,ASE FIRE,473,0.016816093,-69.18685948,no,FIRE/12_ch3_ch_cu_k3/original
+8,CH₃ + CH/Cu(111),MACE-preoptimized,ASE FIRE,30,0.018502187,-68.97844926,no,FIRE/12_ch3_ch_cu_k3/mace

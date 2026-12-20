@@ -1,0 +1,6 @@
+Quantity,Starting value,Bounds,Optimized
+Length scale ℓ (Å),"max(D/2, 0.05)","[0.1, D]",yes
+Signal variance σf² (eV²),10−3 + Var(energy targets),–,no
+Energy noise σE (eV),0.005,"[0.001, 0.005]",yes
+Force noise σF (eV Å−1),0.0005,"[0.0005, 0.002]",yes
+Added regularization,0,–,no

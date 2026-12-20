@@ -1,0 +1,113 @@
+system,mesh,images,method,Ea_eV
+CH_diffusion,111,9,CI-NEB,0.79481041
+CH_diffusion,331,9,CI-NEB,
+CH_diffusion,771,9,CI-NEB,
+CH_diffusion,991,9,CI-NEB,
+CH_diffusion,111,7,CI-NEB,0.79442831
+CH_diffusion,111,15,CI-NEB,0.79532641
+CH_diffusion,111,23,CI-NEB,0.79521397
+CH_diffusion,111,9,"KinetSight, uniform springs",0.79738614
+CH_diffusion,331,9,"KinetSight, uniform springs",0.76196737
+CH_diffusion,771,9,"KinetSight, uniform springs",0.7709797
+CH_diffusion,991,9,"KinetSight, uniform springs",0.76706563
+CH_diffusion,111,7,"KinetSight, uniform springs",0.79569959
+CH_diffusion,111,15,"KinetSight, uniform springs",0.80057572
+CH_diffusion,111,23,"KinetSight, uniform springs",0.79624237
+CH_diffusion,111,9,"KinetSight, EW springs (10×)",0.79034046
+CH_diffusion,331,9,"KinetSight, EW springs (10×)",0.7559225
+CH_diffusion,771,9,"KinetSight, EW springs (10×)",0.7661229
+CH_diffusion,991,9,"KinetSight, EW springs (10×)",0.76442014
+CH_diffusion,111,7,"KinetSight, EW springs (10×)",0.80200064
+CH_diffusion,111,15,"KinetSight, EW springs (10×)",0.78992779
+CH_diffusion,111,23,"KinetSight, EW springs (10×)",0.78880794
+CH_diffusion,111,9,Original ML-NEB,0.80269649
+CH_diffusion,331,9,Original ML-NEB,0.76757751
+CH_diffusion,771,9,Original ML-NEB,0.77673287
+CH_diffusion,991,9,Original ML-NEB,0.77288093
+CH_diffusion,111,7,Original ML-NEB,0.79946477
+CH_diffusion,111,15,Original ML-NEB,0.79894958
+CH_diffusion,111,23,Original ML-NEB,0.79713735
+Cu_migration,111,9,CI-NEB,0.50846556
+Cu_migration,331,9,CI-NEB,
+Cu_migration,771,9,CI-NEB,
+Cu_migration,991,9,CI-NEB,
+Cu_migration,111,7,CI-NEB,0.50793558
+Cu_migration,111,15,CI-NEB,0.51351349
+Cu_migration,111,23,CI-NEB,0.50940914
+Cu_migration,111,9,"KinetSight, uniform springs",0.51749222
+Cu_migration,331,9,"KinetSight, uniform springs",0.5599127
+Cu_migration,771,9,"KinetSight, uniform springs",0.55604943
+Cu_migration,991,9,"KinetSight, uniform springs",0.55303145
+Cu_migration,111,7,"KinetSight, uniform springs",0.51548125
+Cu_migration,111,15,"KinetSight, uniform springs",0.51887978
+Cu_migration,111,23,"KinetSight, uniform springs",0.51664328
+Cu_migration,111,9,"KinetSight, EW springs (10×)",0.51331424
+Cu_migration,331,9,"KinetSight, EW springs (10×)",0.56450755
+Cu_migration,771,9,"KinetSight, EW springs (10×)",0.55855084
+Cu_migration,991,9,"KinetSight, EW springs (10×)",0.55914691
+Cu_migration,111,7,"KinetSight, EW springs (10×)",0.51785755
+Cu_migration,111,15,"KinetSight, EW springs (10×)",0.516515
+Cu_migration,111,23,"KinetSight, EW springs (10×)",0.51477731
+Cu_migration,111,9,Original ML-NEB,0.51416673
+Cu_migration,331,9,Original ML-NEB,0.56831
+Cu_migration,771,9,Original ML-NEB,0.55781892
+Cu_migration,991,9,Original ML-NEB,0.56447832
+Cu_migration,111,7,Original ML-NEB,0.5192567
+Cu_migration,111,15,Original ML-NEB,0.51898126
+Cu_migration,111,23,Original ML-NEB,0.5159779
+Ni_coupling,111,9,CI-NEB,1.09736161
+Ni_coupling,331,9,CI-NEB,
+Ni_coupling,771,9,CI-NEB,
+Ni_coupling,991,9,CI-NEB,
+Ni_coupling,111,7,CI-NEB,1.09737929
+Ni_coupling,111,15,CI-NEB,1.09750271
+Ni_coupling,111,23,CI-NEB,1.09737904
+Ni_coupling,111,9,"KinetSight, uniform springs",1.09724016
+Ni_coupling,331,9,"KinetSight, uniform springs",0.95424372
+Ni_coupling,771,9,"KinetSight, uniform springs",0.98790887
+Ni_coupling,991,9,"KinetSight, uniform springs",0.97454144
+Ni_coupling,111,7,"KinetSight, uniform springs",1.10581394
+Ni_coupling,111,15,"KinetSight, uniform springs",1.10061608
+Ni_coupling,111,23,"KinetSight, uniform springs",1.10034962
+Ni_coupling,111,9,"KinetSight, EW springs (10×)",1.09550962
+Ni_coupling,331,9,"KinetSight, EW springs (10×)",0.95802042
+Ni_coupling,771,9,"KinetSight, EW springs (10×)",0.99662391
+Ni_coupling,991,9,"KinetSight, EW springs (10×)",0.97593748
+Ni_coupling,111,7,"KinetSight, EW springs (10×)",1.08702898
+Ni_coupling,111,15,"KinetSight, EW springs (10×)",1.09133865
+Ni_coupling,111,23,"KinetSight, EW springs (10×)",1.10196438
+Ni_coupling,111,9,Original ML-NEB,1.19428718
+Ni_coupling,331,9,Original ML-NEB,1.02432614
+Ni_coupling,771,9,Original ML-NEB,
+Ni_coupling,991,9,Original ML-NEB,1.03358636
+Ni_coupling,111,7,Original ML-NEB,1.19469138
+Ni_coupling,111,15,Original ML-NEB,1.18910876
+Ni_coupling,111,23,Original ML-NEB,1.17585312
+RhCu-CH+CH-C2H2,111,9,CI-NEB,0.528548
+RhCu-CH+CH-C2H2,331,9,CI-NEB,
+RhCu-CH+CH-C2H2,771,9,CI-NEB,
+RhCu-CH+CH-C2H2,991,9,CI-NEB,
+RhCu-CH+CH-C2H2,111,7,CI-NEB,0.5288757
+RhCu-CH+CH-C2H2,111,15,CI-NEB,0.52844893
+RhCu-CH+CH-C2H2,111,23,CI-NEB,0.52846318
+RhCu-CH+CH-C2H2,111,9,"KinetSight, uniform springs",0.53229418
+RhCu-CH+CH-C2H2,331,9,"KinetSight, uniform springs",0.65429312
+RhCu-CH+CH-C2H2,771,9,"KinetSight, uniform springs",0.68262228
+RhCu-CH+CH-C2H2,991,9,"KinetSight, uniform springs",0.66189405
+RhCu-CH+CH-C2H2,111,7,"KinetSight, uniform springs",0.52956856
+RhCu-CH+CH-C2H2,111,15,"KinetSight, uniform springs",
+RhCu-CH+CH-C2H2,111,23,"KinetSight, uniform springs",
+RhCu-CH+CH-C2H2,111,9,"KinetSight, EW springs (10×)",0.5335799
+RhCu-CH+CH-C2H2,331,9,"KinetSight, EW springs (10×)",0.6507787
+RhCu-CH+CH-C2H2,771,9,"KinetSight, EW springs (10×)",0.67672398
+RhCu-CH+CH-C2H2,991,9,"KinetSight, EW springs (10×)",0.6723122
+RhCu-CH+CH-C2H2,111,7,"KinetSight, EW springs (10×)",0.59699104
+RhCu-CH+CH-C2H2,111,15,"KinetSight, EW springs (10×)",0.53578377
+RhCu-CH+CH-C2H2,111,23,"KinetSight, EW springs (10×)",0.53401256
+RhCu-CH+CH-C2H2,111,9,Original ML-NEB,0.53262335
+RhCu-CH+CH-C2H2,331,9,Original ML-NEB,0.66015361
+RhCu-CH+CH-C2H2,771,9,Original ML-NEB,0.69102618
+RhCu-CH+CH-C2H2,991,9,Original ML-NEB,0.67849657
+RhCu-CH+CH-C2H2,111,7,Original ML-NEB,0.53223549
+RhCu-CH+CH-C2H2,111,15,Original ML-NEB,0.54335931
+RhCu-CH+CH-C2H2,111,23,Original ML-NEB,0.52870032

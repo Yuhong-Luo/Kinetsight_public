@@ -1,0 +1,97 @@
+system,sweep,value,series,dft_calls,status
+C-C coupling,kpoints,111,Uniform,17.0,finished
+C-C coupling,kpoints,331,Uniform,11.0,finished
+C-C coupling,kpoints,771,Uniform,13.0,finished
+C-C coupling,kpoints,991,Uniform,14.0,finished
+C-C coupling,kpoints,111,EW 3×,15.0,finished
+C-C coupling,kpoints,331,EW 3×,15.0,finished
+C-C coupling,kpoints,771,EW 3×,14.0,finished
+C-C coupling,kpoints,991,EW 3×,,not converged
+C-C coupling,kpoints,111,EW 10×,16.0,finished
+C-C coupling,kpoints,331,EW 10×,14.0,finished
+C-C coupling,kpoints,771,EW 10×,14.0,finished
+C-C coupling,kpoints,991,EW 10×,13.0,finished
+C-C coupling,images,7,Uniform,14.0,finished
+C-C coupling,images,9,Uniform,17.0,finished
+C-C coupling,images,15,Uniform,13.0,finished
+C-C coupling,images,23,Uniform,16.0,finished
+C-C coupling,images,7,EW 3×,16.0,finished
+C-C coupling,images,9,EW 3×,15.0,finished
+C-C coupling,images,15,EW 3×,20.0,finished
+C-C coupling,images,23,EW 3×,22.0,finished
+C-C coupling,images,7,EW 10×,18.0,finished
+C-C coupling,images,9,EW 10×,16.0,finished
+C-C coupling,images,15,EW 10×,16.0,finished
+C-C coupling,images,23,EW 10×,17.0,finished
+Cu migration,kpoints,111,Uniform,7.0,finished
+Cu migration,kpoints,331,Uniform,6.0,finished
+Cu migration,kpoints,771,Uniform,7.0,finished
+Cu migration,kpoints,991,Uniform,6.0,finished
+Cu migration,kpoints,111,EW 3×,7.0,finished
+Cu migration,kpoints,331,EW 3×,7.0,finished
+Cu migration,kpoints,771,EW 3×,7.0,finished
+Cu migration,kpoints,991,EW 3×,7.0,finished
+Cu migration,kpoints,111,EW 10×,7.0,finished
+Cu migration,kpoints,331,EW 10×,7.0,finished
+Cu migration,kpoints,771,EW 10×,7.0,finished
+Cu migration,kpoints,991,EW 10×,7.0,finished
+Cu migration,images,7,Uniform,7.0,finished
+Cu migration,images,9,Uniform,7.0,finished
+Cu migration,images,15,Uniform,7.0,finished
+Cu migration,images,23,Uniform,7.0,finished
+Cu migration,images,7,EW 3×,7.0,finished
+Cu migration,images,9,EW 3×,7.0,finished
+Cu migration,images,15,EW 3×,7.0,finished
+Cu migration,images,23,EW 3×,7.0,finished
+Cu migration,images,7,EW 10×,7.0,finished
+Cu migration,images,9,EW 10×,7.0,finished
+Cu migration,images,15,EW 10×,7.0,finished
+Cu migration,images,23,EW 10×,7.0,finished
+NiCu CH activation,kpoints,111,Uniform,20.0,finished
+NiCu CH activation,kpoints,331,Uniform,16.0,finished
+NiCu CH activation,kpoints,771,Uniform,15.0,finished
+NiCu CH activation,kpoints,991,Uniform,16.0,finished
+NiCu CH activation,kpoints,111,EW 3×,20.0,finished
+NiCu CH activation,kpoints,331,EW 3×,18.0,finished
+NiCu CH activation,kpoints,771,EW 3×,16.0,finished
+NiCu CH activation,kpoints,991,EW 3×,18.0,finished
+NiCu CH activation,kpoints,111,EW 10×,17.0,finished
+NiCu CH activation,kpoints,331,EW 10×,20.0,finished
+NiCu CH activation,kpoints,771,EW 10×,17.0,finished
+NiCu CH activation,kpoints,991,EW 10×,17.0,finished
+NiCu CH activation,images,7,Uniform,30,finished
+NiCu CH activation,images,9,Uniform,20.0,finished
+NiCu CH activation,images,15,Uniform,17.0,finished
+NiCu CH activation,images,23,Uniform,29,finished
+NiCu CH activation,images,7,EW 3×,21.0,finished
+NiCu CH activation,images,9,EW 3×,20.0,finished
+NiCu CH activation,images,15,EW 3×,26.0,finished
+NiCu CH activation,images,23,EW 3×,26.0,finished
+NiCu CH activation,images,7,EW 10×,19.0,finished
+NiCu CH activation,images,9,EW 10×,17.0,finished
+NiCu CH activation,images,15,EW 10×,31.0,finished
+NiCu CH activation,images,23,EW 10×,21.0,finished
+RhCu coupling,kpoints,111,Uniform,23.0,finished
+RhCu coupling,kpoints,331,Uniform,14.0,finished
+RhCu coupling,kpoints,771,Uniform,14.0,finished
+RhCu coupling,kpoints,991,Uniform,15.0,finished
+RhCu coupling,kpoints,111,EW 3×,26.0,finished
+RhCu coupling,kpoints,331,EW 3×,19.0,finished
+RhCu coupling,kpoints,771,EW 3×,21.0,finished
+RhCu coupling,kpoints,991,EW 3×,18.0,finished
+RhCu coupling,kpoints,111,EW 10×,21.0,finished
+RhCu coupling,kpoints,331,EW 10×,14.0,finished
+RhCu coupling,kpoints,771,EW 10×,14.0,finished
+RhCu coupling,kpoints,991,EW 10×,14.0,finished
+RhCu coupling,images,7,Uniform,24.0,finished
+RhCu coupling,images,9,Uniform,23.0,finished
+RhCu coupling,images,15,Uniform,,not converged
+RhCu coupling,images,23,Uniform,,not converged
+RhCu coupling,images,7,EW 3×,27.0,finished
+RhCu coupling,images,9,EW 3×,26.0,finished
+RhCu coupling,images,15,EW 3×,35.0,finished
+RhCu coupling,images,23,EW 3×,27.0,finished
+RhCu coupling,images,7,EW 10×,81,finished
+RhCu coupling,images,9,EW 10×,21.0,finished
+RhCu coupling,images,15,EW 10×,27.0,finished
+RhCu coupling,images,23,EW 10×,36.0,finished

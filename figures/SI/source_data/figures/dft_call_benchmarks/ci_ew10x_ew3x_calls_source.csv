@@ -1,0 +1,117 @@
+case,method,status,dft_calls,mlp_calls,group,value
+C-C coupling,KinetSight,finished,17.0,24265,kpoints,111
+C-C coupling,KinetSight,finished,17.0,24265,images,9
+C-C coupling,KinetSight,finished,11.0,6661,kpoints,331
+C-C coupling,KinetSight,finished,13.0,8945,kpoints,771
+C-C coupling,KinetSight,finished,14.0,12161,kpoints,991
+C-C coupling,KinetSight,finished,14.0,9154,images,7
+C-C coupling,KinetSight,finished,13.0,28028,images,15
+C-C coupling,KinetSight,finished,16.0,64580,images,23
+Cu migration,KinetSight,finished,7.0,2828,kpoints,111
+Cu migration,KinetSight,finished,7.0,2828,images,9
+Cu migration,KinetSight,finished,6.0,2568,kpoints,331
+Cu migration,KinetSight,finished,7.0,3238,kpoints,771
+Cu migration,KinetSight,finished,6.0,2666,kpoints,991
+Cu migration,KinetSight,finished,7.0,1427,images,7
+Cu migration,KinetSight,finished,7.0,4222,images,15
+Cu migration,KinetSight,finished,7.0,8323,images,23
+NiCu CH activation,KinetSight,finished,20.0,39661,kpoints,111
+NiCu CH activation,KinetSight,finished,30.0,34718,images,7
+NiCu CH activation,KinetSight,finished,16.0,45026,kpoints,331
+NiCu CH activation,KinetSight,finished,15.0,32299,kpoints,771
+NiCu CH activation,KinetSight,finished,16.0,45692,kpoints,991
+NiCu CH activation,KinetSight,finished,20.0,39661,images,9
+NiCu CH activation,KinetSight,finished,17.0,112571,images,15
+NiCu CH activation,KinetSight,finished,29.0,418267,images,23
+RhCu coupling,KinetSight,finished,23.0,61370,kpoints,111
+RhCu coupling,KinetSight,finished,23.0,61370,images,9
+RhCu coupling,KinetSight,finished,14.0,30429,kpoints,331
+RhCu coupling,KinetSight,finished,14.0,29204,kpoints,771
+RhCu coupling,KinetSight,finished,15.0,50128,kpoints,991
+RhCu coupling,KinetSight,finished,24.0,43064,images,7
+RhCu coupling,KinetSight,not converged,,107153,images,15
+RhCu coupling,KinetSight,not converged,,105947,images,23
+C-C coupling,EW-CI-NEB (10×),finished,16.0,27042,images,15
+C-C coupling,EW-CI-NEB (10×),finished,17.0,61924,images,23
+C-C coupling,EW-CI-NEB (10×),finished,18.0,11742,images,7
+C-C coupling,EW-CI-NEB (10×),finished,16.0,14001,kpoints,111
+C-C coupling,EW-CI-NEB (10×),finished,16.0,14001,images,9
+C-C coupling,EW-CI-NEB (10×),finished,14.0,38730,kpoints,331
+C-C coupling,EW-CI-NEB (10×),finished,14.0,10736,kpoints,771
+C-C coupling,EW-CI-NEB (10×),finished,13.0,10524,kpoints,991
+Cu migration,EW-CI-NEB (10×),finished,7.0,6507,images,15
+Cu migration,EW-CI-NEB (10×),finished,7.0,13573,images,23
+Cu migration,EW-CI-NEB (10×),finished,7.0,1827,images,7
+Cu migration,EW-CI-NEB (10×),finished,7.0,2786,kpoints,111
+Cu migration,EW-CI-NEB (10×),finished,7.0,2786,images,9
+Cu migration,EW-CI-NEB (10×),finished,7.0,4102,kpoints,331
+Cu migration,EW-CI-NEB (10×),finished,7.0,4046,kpoints,771
+Cu migration,EW-CI-NEB (10×),finished,7.0,4116,kpoints,991
+NiCu CH activation,EW-CI-NEB (10×),finished,31.0,199554,images,15
+NiCu CH activation,EW-CI-NEB (10×),finished,21.0,218862,images,23
+NiCu CH activation,EW-CI-NEB (10×),finished,19.0,28146,images,7
+NiCu CH activation,EW-CI-NEB (10×),finished,17.0,40454,kpoints,111
+NiCu CH activation,EW-CI-NEB (10×),finished,17.0,40454,images,9
+NiCu CH activation,EW-CI-NEB (10×),finished,20.0,71538,kpoints,331
+NiCu CH activation,EW-CI-NEB (10×),finished,17.0,44067,kpoints,771
+NiCu CH activation,EW-CI-NEB (10×),finished,17.0,41105,kpoints,991
+RhCu coupling,EW-CI-NEB (10×),finished,27.0,171378,images,15
+RhCu coupling,EW-CI-NEB (10×),finished,36.0,407603,images,23
+RhCu coupling,EW-CI-NEB (10×),finished,81.0,423400,images,7
+RhCu coupling,EW-CI-NEB (10×),finished,21.0,47919,kpoints,111
+RhCu coupling,EW-CI-NEB (10×),finished,21.0,47919,images,9
+RhCu coupling,EW-CI-NEB (10×),finished,14.0,14734,kpoints,331
+RhCu coupling,EW-CI-NEB (10×),finished,14.0,14258,kpoints,771
+RhCu coupling,EW-CI-NEB (10×),finished,14.0,12095,kpoints,991
+C-C coupling,EW-CI-NEB (3×),finished,16.0,20170,images,7
+C-C coupling,EW-CI-NEB (3×),finished,15.0,11200,kpoints,111
+C-C coupling,EW-CI-NEB (3×),finished,15.0,11200,images,9
+C-C coupling,EW-CI-NEB (3×),finished,20.0,73378,images,15
+C-C coupling,EW-CI-NEB (3×),finished,22.0,113884,images,23
+C-C coupling,EW-CI-NEB (3×),finished,15.0,13587,kpoints,331
+C-C coupling,EW-CI-NEB (3×),finished,14.0,13446,kpoints,771
+C-C coupling,EW-CI-NEB (3×),not converged,12.0,12149,kpoints,991
+Cu migration,EW-CI-NEB (3×),finished,7.0,1752,images,7
+Cu migration,EW-CI-NEB (3×),finished,7.0,2058,kpoints,111
+Cu migration,EW-CI-NEB (3×),finished,7.0,2058,images,9
+Cu migration,EW-CI-NEB (3×),finished,7.0,3374,images,15
+Cu migration,EW-CI-NEB (3×),finished,7.0,7777,images,23
+Cu migration,EW-CI-NEB (3×),finished,7.0,2821,kpoints,331
+Cu migration,EW-CI-NEB (3×),finished,7.0,2044,kpoints,771
+Cu migration,EW-CI-NEB (3×),finished,7.0,2247,kpoints,991
+NiCu CH activation,EW-CI-NEB (3×),finished,21.0,47494,images,7
+NiCu CH activation,EW-CI-NEB (3×),finished,20.0,55473,kpoints,111
+NiCu CH activation,EW-CI-NEB (3×),finished,20.0,55473,images,9
+NiCu CH activation,EW-CI-NEB (3×),finished,26.0,214395,images,15
+NiCu CH activation,EW-CI-NEB (3×),finished,26.0,324602,images,23
+NiCu CH activation,EW-CI-NEB (3×),finished,18.0,60713,kpoints,331
+NiCu CH activation,EW-CI-NEB (3×),finished,16.0,53865,kpoints,771
+NiCu CH activation,EW-CI-NEB (3×),finished,18.0,65095,kpoints,991
+RhCu coupling,EW-CI-NEB (3×),finished,27.0,50620,images,7
+RhCu coupling,EW-CI-NEB (3×),finished,26.0,93293,kpoints,111
+RhCu coupling,EW-CI-NEB (3×),finished,26.0,93293,images,9
+RhCu coupling,EW-CI-NEB (3×),finished,35.0,245422,images,15
+RhCu coupling,EW-CI-NEB (3×),finished,27.0,292746,images,23
+RhCu coupling,EW-CI-NEB (3×),finished,19.0,38194,kpoints,331
+RhCu coupling,EW-CI-NEB (3×),finished,21.0,42396,kpoints,771
+RhCu coupling,EW-CI-NEB (3×),finished,18.0,53032,kpoints,991
+C-C coupling,CI-NEB,finished,420.0,0,kpoints,111
+Cu migration,CI-NEB,finished,301.0,0,kpoints,111
+NiCu CH activation,CI-NEB,finished,1827.0,0,kpoints,111
+RhCu coupling,CI-NEB,finished,2002.0,0,kpoints,111
+C-C coupling,CI-NEB,finished,420.0,0,images,9
+C-C coupling,CI-NEB,finished,345.0,0,images,7
+Cu migration,CI-NEB,finished,235.0,0,images,7
+Cu migration,CI-NEB,finished,301.0,0,images,9
+Cu migration,CI-NEB,finished,520.0,0,images,15
+NiCu CH activation,CI-NEB,finished,1105.0,0,images,7
+NiCu CH activation,CI-NEB,finished,1827.0,0,images,9
+NiCu CH activation,CI-NEB,finished,3107.0,0,images,15
+RhCu coupling,CI-NEB,finished,2002.0,0,images,9
+C-C coupling,CI-NEB,finished,767.0,0,images,15
+Cu migration,CI-NEB,finished,1218.0,0,images,23
+NiCu CH activation,CI-NEB,finished,7371.0,0,images,23
+RhCu coupling,CI-NEB,finished,11011.0,0,images,15
+C-C coupling,CI-NEB,finished,1470.0,0,images,23
+RhCu coupling,CI-NEB,finished,265.0,0,images,7
+RhCu coupling,CI-NEB,finished,9891.0,0,images,23

@@ -1,0 +1,18 @@
+SYSTEM = 08_cspbbr3_tilt
+PREC = Accurate
+ENCUT = 520
+EDIFF = 1E-6
+ALGO = Normal
+LREAL = Auto
+LASPH = .TRUE.
+ADDGRID = .TRUE.
+ISMEAR = 0
+SIGMA = 0.10
+NSW = 200
+IBRION = 2
+ISIF = 2
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+ISPIN = 1
+# Add DFT+U/SOC/dispersion consistently if required by case.json.
+EDIFFG = -0.03

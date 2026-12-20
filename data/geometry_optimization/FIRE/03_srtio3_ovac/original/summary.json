@@ -1,0 +1,7 @@
+{
+  "optimizer": "ASE_FIRE",
+  "converged": true,
+  "target_fmax_ev_a": 0.03,
+  "dft_calls": 33,
+  "final_true_fmax_ev_a": 0.027228079568709946
+}

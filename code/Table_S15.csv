@@ -1,0 +1,9 @@
+Setting,Value
+DFT force tolerance,0.03 eV Å−1
+Surrogate force tolerance,0.01 eV Å−1
+Limits on energy and force uncertainty,"0.08 eV, 0.08 eV Å−1"
+Largest displacement sent to DFT,0.12 Å per free atom; trust radius 0.25–0.015 Å RMSD
+Surrogate steps between DFT calculations,at most 80
+Acceptance,Eq. S11
+"Rejections before fallback, fallback length","2, 3 DFT steps"
+"Noise (energy, force), added regularization","0.005 eV, 0.0005 eV Å−1, 10−6"

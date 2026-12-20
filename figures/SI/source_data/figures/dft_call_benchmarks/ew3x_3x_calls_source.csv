@@ -1,0 +1,29 @@
+case,kpoints,n_images,job_id,status,bo_steps,dft_calls,mlp_calls,wall_seconds
+C-C coupling,111,7,23385875,finished,14,16,20170,5059
+C-C coupling,111,9,23385876,finished,13,15,11200,4054
+C-C coupling,111,15,23385873,finished,18,20,73378,11164
+C-C coupling,111,23,23385874,finished,20,22,113884,15842
+C-C coupling,331,9,23385877,finished,13,15,13587,13942
+C-C coupling,771,9,23385878,finished,12,14,13446,58788
+C-C coupling,991,9,23385879,not converged,10,12,12149,87284
+Cu migration,111,7,23385477,finished,5,7,1752,1121
+Cu migration,111,9,23385882,finished,5,7,2058,1150
+Cu migration,111,15,23385880,finished,5,7,3374,1260
+Cu migration,111,23,23385881,finished,5,7,7777,1662
+Cu migration,331,9,23385883,finished,5,7,2821,4496
+Cu migration,771,9,23385885,finished,5,7,2044,18442
+Cu migration,991,9,23385886,finished,5,7,2247,30938
+NiCu CH activation,111,7,23385889,finished,19,21,47494,5342
+NiCu CH activation,111,9,23385890,finished,18,20,55473,6025
+NiCu CH activation,111,15,23385887,finished,24,26,214395,18257
+NiCu CH activation,111,23,23385888,finished,24,26,324602,29920
+NiCu CH activation,331,9,23385891,finished,16,18,60713,8156
+NiCu CH activation,771,9,23385892,finished,14,16,53865,15204
+NiCu CH activation,991,9,23385893,finished,16,18,65095,25345
+RhCu coupling,111,7,23385900,finished,25,27,50620,5959
+RhCu coupling,111,9,23385896,finished,24,26,93293,8666
+RhCu coupling,111,15,23385894,finished,33,35,245422,21454
+RhCu coupling,111,23,23385895,finished,25,27,292746,26447
+RhCu coupling,331,9,23385897,finished,17,19,38194,5852
+RhCu coupling,771,9,23385898,finished,19,21,42396,16634
+RhCu coupling,991,9,23385899,finished,16,18,53032,22021

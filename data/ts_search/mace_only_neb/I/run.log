@@ -1,0 +1,60 @@
+environment/lib/python3.9/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+data/ts_search/I/EW10 1.9100004107664497 mace-mpa-0-medium.model
+environment/lib/python3.9/site-packages/mace/calculators/mace.py:226: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+WARNING:root:Default dtype float32 does not match model dtype float64, converting models to float32.
+      Step     Time          Energy          fmax
+FIRE:    0 23:26:50     -483.237549        4.481826
+FIRE:    1 23:26:56     -483.526550        2.414126
+FIRE:    2 23:27:01     -483.721100        1.948113
+FIRE:    3 23:27:06     -483.834595        2.042030
+FIRE:    4 23:27:11     -483.945984        2.191939
+FIRE:    5 23:27:16     -484.046234        1.856218
+FIRE:    6 23:27:21     -484.139954        1.952448
+FIRE:    7 23:27:26     -484.232452        1.877915
+FIRE:    8 23:27:31     -484.301575        2.385726
+FIRE:    9 23:27:36     -484.341705        2.408452
+FIRE:   10 23:27:41     -484.377441        1.276729
+FIRE:   11 23:27:47     -484.428986        1.119716
+FIRE:   12 23:27:52     -484.479614        1.170696
+FIRE:   13 23:27:57     -484.509186        1.382653
+FIRE:   14 23:28:03     -484.524384        0.993353
+FIRE:   15 23:28:08     -484.543060        0.747870
+FIRE:   16 23:28:13     -484.570374        0.518800
+FIRE:   17 23:28:19     -484.593109        0.651751
+FIRE:   18 23:28:25     -484.605499        0.783109
+FIRE:   19 23:28:30     -484.613708        0.760533
+FIRE:   20 23:28:36     -484.624512        0.544528
+FIRE:   21 23:28:42     -484.637085        0.375121
+FIRE:   22 23:28:48     -484.647858        0.523502
+FIRE:   23 23:28:56     -484.655365        0.573007
+FIRE:   24 23:29:03     -484.664276        0.422830
+FIRE:   25 23:29:11     -484.673706        0.457660
+FIRE:   26 23:29:18     -484.678833        0.463963
+FIRE:   27 23:29:26     -484.681274        0.370413
+FIRE:   28 23:29:33     -484.684998        0.252650
+FIRE:   29 23:29:41     -484.688538        0.206295
+FIRE:   30 23:29:52     -484.690979        0.195804
+FIRE:   31 23:30:02     -484.692322        0.271011
+FIRE:   32 23:30:10     -484.693420        0.278781
+FIRE:   33 23:30:19     -484.694885        0.207741
+FIRE:   34 23:30:27     -484.696869        0.159507
+FIRE:   35 23:30:35     -484.698700        0.147819
+FIRE:   36 23:30:45     -484.699890        0.209770
+FIRE:   37 23:30:57     -484.701050        0.176731
+FIRE:   38 23:31:05     -484.702576        0.147252
+FIRE:   39 23:31:12     -484.702667        0.140151
+FIRE:   40 23:31:21     -484.703064        0.130058
+FIRE:   41 23:31:30     -484.703400        0.117127
+FIRE:   42 23:31:40     -484.703827        0.113395
+FIRE:   43 23:31:51     -484.704407        0.113185
+FIRE:   44 23:32:02     -484.704742        0.094091
+FIRE:   45 23:32:11     -484.704987        0.077063
+FIRE:   46 23:32:19     -484.705475        0.072862
+FIRE:   47 23:32:26     -484.705902        0.085369
+FIRE:   48 23:32:35     -484.706543        0.048447
+[ 0.         -0.41326904 -0.27197266 -0.33288574 -0.10406494  0.26318359
+ -0.53683472 -0.98587036 -0.57714844] [0.         0.11594117 0.22997765 0.34265509 0.45275114 0.55773148
+ 0.702526   0.84896878 1.        ]

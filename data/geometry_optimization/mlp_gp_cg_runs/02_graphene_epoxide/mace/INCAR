@@ -1,0 +1,18 @@
+SYSTEM = 02_graphene_epoxide
+PREC = Accurate
+ENCUT = 450
+EDIFF = 1E-6
+ALGO = Fast
+LREAL = Auto
+ISMEAR = 0
+SIGMA = 0.20
+NSW = 0
+IBRION = -1
+ISIF = 2
+LCHARG = .FALSE.
+LWAVE = .FALSE.
+ISPIN = 2
+# Add DFT+U/SOC/dispersion consistently if required by case.json.
+ISYM = 2
+NELM = 500
+NELMDL = -5

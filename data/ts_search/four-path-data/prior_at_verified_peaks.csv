@@ -1,0 +1,5 @@
+system,initial_target_minus_prior_eV,peak_target_minus_prior_eV,relative_target_minus_prior_eV,relative_DFT_at_KinetSight_peak_eV,relative_bare_MACE_at_same_peak_eV,initial_source,final_source
+C–C/Ni,-4.729864,-4.5859,0.14396400000000042,0.8015686299999629,0.6576046299999625,data/ts_search/I/uniform/kinetsight_output.43015,data/ts_search/I/uniform/kinetsight_output.43015
+Cu migration,-3.729613,-3.9445,-0.21488700000000005,0.509508540000013,0.724395540000013,data/ts_search/II/uniform/kinetsight_output.43025,data/ts_search/II/uniform/kinetsight_output.43025
+C–H/NiCu,213.111203,214.0139,0.9026970000000176,1.09990466,0.19720765999998235,data/ts_search/III/uniform/kinetsight_output.43057,data/ts_search/III/uniform/kinetsight_output.43057
+CH coupling/RhCu,214.842655,214.7553,-0.08735500000000229,0.5303989700000002,0.6177539700000025,data/ts_search/IV/uniform/kinetsight_output.43063,data/ts_search/IV/uniform/kinetsight_restart_output.47504

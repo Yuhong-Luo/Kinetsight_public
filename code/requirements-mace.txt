@@ -1,0 +1,4 @@
+# Separate Python 3.9 environment, MACE-MPA-0 medium, float32
+ase==3.26.0
+mace-torch==0.3.16
+torch==2.8.0

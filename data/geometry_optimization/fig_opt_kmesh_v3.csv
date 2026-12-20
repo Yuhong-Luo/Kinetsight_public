@@ -1,0 +1,17 @@
+system,label,source_key,start,method,dft_calls,final_energy_eV,signed_delta_eV,absolute_delta,unit,different_settings
+8,CH₃ + CH/Cu(111),1x1x1,Original start,VASP-CG,74,-63.300556,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),1x1x1,Original start,MLP–GP CG,79,-63.300096,0.000460,0.460000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,Original start,VASP-CG,216,-69.197818,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,Original start,MLP–GP CG,138,-69.196827,0.000991,0.991000,meV,False
+8,CH₃ + CH/Cu(111),7x7x1,Original start,VASP-CG,222,-69.302503,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),7x7x1,Original start,MLP–GP CG,163,-69.299793,0.002710,2.710000,meV,False
+8,CH₃ + CH/Cu(111),9x9x1,Original start,VASP-CG,250,-69.304693,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),9x9x1,Original start,MLP–GP CG,108,-69.301469,0.003224,3.224000,meV,False
+8,CH₃ + CH/Cu(111),1x1x1,MACE-preoptimised start,VASP-CG,207,-63.482446,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),1x1x1,MACE-preoptimised start,MLP–GP CG,81,-63.167673,0.314773,314.773000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,MACE-preoptimised start,VASP-CG,47,-68.990503,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),3x3x1,MACE-preoptimised start,MLP–GP CG,6,-68.987802,0.002701,2.701000,meV,False
+8,CH₃ + CH/Cu(111),7x7x1,MACE-preoptimised start,VASP-CG,69,-69.090603,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),7x7x1,MACE-preoptimised start,MLP–GP CG,5,-69.087764,0.002839,2.839000,meV,False
+8,CH₃ + CH/Cu(111),9x9x1,MACE-preoptimised start,VASP-CG,56,-69.093703,0.000000,0.000000,meV,False
+8,CH₃ + CH/Cu(111),9x9x1,MACE-preoptimised start,MLP–GP CG,8,-69.093383,0.000320,0.320000,meV,False
