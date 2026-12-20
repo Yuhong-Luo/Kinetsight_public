@@ -38,7 +38,7 @@ The numerical results are unchanged. Historical paths and machine names have bee
 |I|C–C coupling on Ni(111)|CH_diffusion|
 |II|Cu migration on Ni(111)|Cu_migration|
 |III|C–H activation on NiCu|Ni_coupling|
-|IV|CH + CH forming C₂H₂ on RhCu|RhCu|
+|IV|CH + CH forming C2H2 on RhCu|RhCu|
 
 Each reaction includes uniform, EW10, MLNEB and direct calculations. The initial and final endpoint files are distinct from the whole band in ML-NEB.traj. For direct CI-NEB use final_band.traj, the last nine structures with endpoint energies restored from separate calculations. The original trajectory records successive bands. Available query histories, training sets, inputs and logs accompany the runs. gamma_profiles.csv and four-path-data contain the profile and observation data. The uniform training counts including endpoints are 17, 7, 20 and 23. Figure 6 uses EW 10×, including 81 calls for IV at seven images.
 
@@ -55,11 +55,11 @@ The sweeps folders hold available mesh and image-count runs. EW3_inputs provides
 |1|01|Graphene monovacancy|
 |2|02|Graphene epoxide|
 |3|03|SrTiO₃ oxygen vacancy|
-|4|05|Tilted CsPbBr₃|
+|4|05|Tilted CsPbBr3|
 |5|06|CO₂ on Cu(100)|
 |6|13|Benzene on Ag(111)|
-|7|17|Thiophene on MoS₂|
-|8|12|CH₃ + CH on Cu(111), no Rh|
+|7|17|Thiophene on MoS2|
+|8|12|CH3 + CH on Cu(111), no Rh|
 
 For systems 1, 2, 5, 6 and 7 the VASP-CG starting structures and inputs were reconstructed from the first ionic configuration and settings in the XML records. Systems 3 and 4 have differing electronic settings across methods. System 8 uses the matched 3×3×1 reference with 216 and 47 VASP-CG calls. The 473-call FIRE run includes three segments of 201, 201 and 71. Use Table S18 for the matched FIRE subset.
 
