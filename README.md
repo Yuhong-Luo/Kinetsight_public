@@ -1,4 +1,4 @@
-# KinetSight | JCTC research archive
+# KinetSight | Research archive
 
 [Software · GPL-3.0-only](LICENSE)  |  [Research data · CC BY 4.0](LICENSES/CC-BY-4.0.txt)  |  [Scope](#licensing)
 
