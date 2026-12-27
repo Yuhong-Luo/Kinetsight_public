@@ -1,0 +1,104 @@
+[
+  {
+    "dft_step": 0,
+    "true_energy": -310.63840206,
+    "true_fmax": 0.0355733962112138,
+    "reason": "initial",
+    "mode": "path_repair",
+    "surrogate_optimizer": "cg"
+  },
+  {
+    "dft_step": 1,
+    "true_energy": -310.63778335,
+    "true_fmax": 0.10467970182418367,
+    "reason": "cg_precision_loss: Warning: Desired error not necessarily achieved due to precision loss",
+    "start": "current",
+    "accepted": false,
+    "improved_current": false,
+    "improved_best": false,
+    "best_fmax": 0.0355733962112138,
+    "checkpoint_fmax": null,
+    "candidate_rmsd_from_start": 0.0013260885926045394,
+    "trust_radius": 0.015,
+    "trust_clipped": false,
+    "next_maxstep": 0.02,
+    "repair_reason": "near_previous_query_rmsd=0.00132609",
+    "repair_selection": null,
+    "consecutive_rejects": 1,
+    "fallback_due": false,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -310.63840206,
+        "fmax": 0.11010571902580903,
+        "uncertainty": 0.010192492529546545
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -310.6393171347879,
+        "fmax": 0.012540339561795488,
+        "uncertainty": 0.010192482280580728
+      }
+    ]
+  },
+  {
+    "dft_step": 2,
+    "true_energy": -310.63855992,
+    "true_fmax": 0.03796964130723386,
+    "reason": "surrogate_converged_or_max_steps",
+    "start": "current",
+    "accepted": false,
+    "improved_current": false,
+    "improved_best": false,
+    "best_fmax": 0.0355733962112138,
+    "checkpoint_fmax": 0.03796964130723386,
+    "candidate_rmsd_from_start": 0.0013935343172095467,
+    "trust_radius": 0.015,
+    "trust_clipped": false,
+    "next_maxstep": 0.01,
+    "repair_reason": "previous_rejected",
+    "repair_selection": null,
+    "consecutive_rejects": 2,
+    "fallback_due": true,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -310.63847193335766,
+        "fmax": 0.035572727976551095,
+        "uncertainty": 0.012243664602105183
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -310.63858000762116,
+        "fmax": 0.02001074035607673,
+        "uncertainty": 0.012242697555489667
+      },
+      {
+        "surrogate_step": 2,
+        "energy": -310.6386751231507,
+        "fmax": 0.014066380322200336,
+        "uncertainty": 0.01224598319375685
+      },
+      {
+        "surrogate_step": 3,
+        "energy": -310.63875810134044,
+        "fmax": 0.006069832414453382,
+        "uncertainty": 0.012255896315733174
+      }
+    ]
+  },
+  {
+    "dft_step": 3,
+    "true_energy": -310.63865372,
+    "true_fmax": 0.01331059142187153,
+    "reason": "reject_triggered_dft_fallback",
+    "fallback_anchor": "checkpoint_2xfmax",
+    "fallback_steps": 3,
+    "accepted": true,
+    "improved_current": true,
+    "improved_best": true,
+    "best_fmax": 0.01331059142187153,
+    "checkpoint_fmax": 0.01331059142187153,
+    "consecutive_rejects_before_fallback": 2
+  }
+]

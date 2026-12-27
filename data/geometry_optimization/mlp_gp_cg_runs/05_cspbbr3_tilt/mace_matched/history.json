@@ -1,0 +1,62 @@
+[
+  {
+    "dft_step": 0,
+    "true_energy": -128.63578771,
+    "true_fmax": 0.031084324683029546,
+    "reason": "initial",
+    "mode": "path_repair",
+    "surrogate_optimizer": "cg"
+  },
+  {
+    "dft_step": 1,
+    "true_energy": -128.63988496,
+    "true_fmax": 0.016366999633408683,
+    "reason": "surrogate_converged_or_max_steps",
+    "start": "current",
+    "accepted": true,
+    "improved_current": true,
+    "improved_best": true,
+    "best_fmax": 0.016366999633408683,
+    "checkpoint_fmax": 0.016366999633408683,
+    "candidate_rmsd_from_start": 0.015,
+    "trust_radius": 0.015,
+    "trust_clipped": true,
+    "next_maxstep": 0.04,
+    "repair_reason": "",
+    "repair_selection": null,
+    "consecutive_rejects": 0,
+    "fallback_due": false,
+    "surrogate_records": [
+      {
+        "surrogate_step": 0,
+        "energy": -128.63578771,
+        "fmax": 0.025921014269614746,
+        "uncertainty": 0.010192492529546545
+      },
+      {
+        "surrogate_step": 1,
+        "energy": -128.63815631259692,
+        "fmax": 0.02179905066967642,
+        "uncertainty": 0.01019181215308989
+      },
+      {
+        "surrogate_step": 2,
+        "energy": -128.63884232395378,
+        "fmax": 0.014986829435178234,
+        "uncertainty": 0.010191310329356962
+      },
+      {
+        "surrogate_step": 3,
+        "energy": -128.63948139441544,
+        "fmax": 0.010971033683189194,
+        "uncertainty": 0.010190747559121999
+      },
+      {
+        "surrogate_step": 4,
+        "energy": -128.63983302053805,
+        "fmax": 0.006900433499553912,
+        "uncertainty": 0.010190602482150436
+      }
+    ]
+  }
+]
