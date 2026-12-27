@@ -63,13 +63,13 @@ def make_panel():
     for ax,(n,title) in zip(axes.flat, ROUNDS.items()):
         rr = data[data["round"]==n]
         x, s = rr["coordinate"], rr["ucb_eV"]
-        smooth_ucb(ax, x, s[1:-1], linewidth=1.4, markersize=3)
-        ax.scatter(x[[0,-1]],[0,0],s=10,color="white",edgecolor=PURPLE,linewidth=.7,zorder=3)
+        smooth_ucb(ax, x, s[1:-1], linewidth=1.5, markersize=6)
+        ax.scatter(x[[0,-1]],[0,0],s=22,facecolors="white",edgecolors="#1f77b4",linewidth=1.2,zorder=3)
         peak = rr[rr["ucb_max"]==1][0]
         q = rr[rr["dft_query"]==1][0]
-        ax.scatter(q["coordinate"],q["ucb_eV"],s=120,facecolors="white",
-                   edgecolors="#c73535",lw=1.35,zorder=4)
-        ax.scatter(peak["coordinate"],peak["ucb_eV"],marker="*",s=73,
+        ax.scatter(q["coordinate"],q["ucb_eV"],s=165,facecolors="none",
+                   edgecolors="#c73535",lw=1.7,zorder=6)
+        ax.scatter(peak["coordinate"],peak["ucb_eV"],marker="*",s=95,
                    color="#f5cb59",edgecolor="#383838",lw=.65,zorder=5)
         ax.annotate(f'img {int(q["image"])}',(q["coordinate"],q["ucb_eV"]),
                     xytext=(6,-12) if n == 9 else (7,3),

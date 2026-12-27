@@ -25,8 +25,8 @@ STYLES = {
 }
 
 plt.rcParams.update({
-    "font.family": "sans-serif",
-    "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+    "font.family": "Times New Roman",
+    "mathtext.fontset": "stix",
     "svg.fonttype": "none",
     "pdf.fonttype": 42,
 })
@@ -54,7 +54,7 @@ def draw(data, column, stem):
                 ymax = max(ymax * 1.22, 1)
 
             for method in METHODS:
-                sub = panel[(panel.method == method) & (panel.status == "finished")]
+                sub = panel[(panel.method == method) & (panel.status == "finished")].sort_values('value')
                 if sub.empty:
                     continue
                 pos = [ticks.index(int(v)) for v in sub.value]

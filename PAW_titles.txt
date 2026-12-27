@@ -1,0 +1,30 @@
+# PAW potentials (POTCAR TITEL lines)
+
+POTCAR files are not distributed because of the VASP licence. With a VASP licence,
+the calculations can be repeated with the potentials below, concatenated in the
+species order of each POSCAR. All methods and all runs of a system use the same titles.
+Collected from the POTCAR and OUTCAR files of the original calculations.
+
+Reactions
+I     PAW_PBE Ni 02Aug2007, PAW_PBE C 08Apr2002, PAW_PBE H 15Jun2001
+II    PAW_PBE Ni 02Aug2007, PAW_PBE Cu 22Jun2005
+III   PAW_PBE Cu 22Jun2005, PAW_PBE Ni 02Aug2007, PAW_PBE O 08Apr2002, PAW_PBE C 08Apr2002, PAW_PBE H 15Jun2001
+IV    PAW_PBE C 08Apr2002, PAW_PBE Cu 22Jun2005, PAW_PBE H 15Jun2001, PAW_PBE Rh 04Feb2005
+
+Geometry optimizations
+1     PAW_PBE C 08Apr2002
+2     PAW_PBE C 08Apr2002, PAW_PBE O 08Apr2002
+3     PAW_PBE O 08Apr2002, PAW_PBE Sr_sv 07Sep2000, PAW_PBE Ti_pv 07Sep2000
+4     PAW_PBE Br 06Sep2000, PAW_PBE Cs_sv 08Apr2002, PAW_PBE Pb_d 06Sep2000
+5     PAW_PBE C 08Apr2002, PAW_PBE Cu 22Jun2005, PAW_PBE O 08Apr2002
+6     PAW_PBE Ag 02Apr2005, PAW_PBE C 08Apr2002, PAW_PBE H 15Jun2001
+7     PAW_PBE C 08Apr2002, PAW_PBE H 15Jun2001, PAW_PBE Mo 08Apr2002, PAW_PBE S 06Sep2000
+8     PAW_PBE C 08Apr2002, PAW_PBE Cu 22Jun2005, PAW_PBE H 15Jun2001
+
+SHA256 lines in the POTCAR files of the direct CI-NEB runs with 15 and 23 images
+Ni    0534bc51ca8003dfef23f56753fef9fdd3e22eac8d719fccacb59f3e6b7a69c7
+Cu    0e71e558f37a4e8407882b4609ceaae59938afaad9ced71dfe8490308a0ab630
+C     253f7b50bb8d59471dbedb8285d89021f4a42ed1a2c5d38a03a736e69125dd95
+H     030f79b5d3ab3cf0e668861823c8fb652ff669f3e15e46930bd03bfd63a607b6
+O     818f92134a0a090dccd8ba1447fa70422a3b330e708bb4f08108d8ae51209ddf
+Rh    8917824fe8e7f3e9d1aed50f5493f78c602213528fa09be2ed78f30f1f264853

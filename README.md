@@ -2,7 +2,11 @@
 
 [Software · GPL-3.0-only](LICENSE)  |  [Research data · CC BY 4.0](LICENSES/CC-BY-4.0.txt)  |  [Scope](#licensing)
 
-This deposit accompanies the KinetSight study of transition-state searches and geometry optimisation. The numbered image references follow the supplied manuscript and Supporting Information (SI). File paths below are relative to this directory. The calculations used several installations. Preserve the method, starting geometry and electronic settings when making comparisons.
+This repository accompanies the KinetSight paper on transition-state searches and geometry optimisation. Figure and table numbers follow the final main text and Supporting Information (SI). File paths below are relative to this directory. The calculations used several installations. Preserve the method, starting geometry and electronic settings when making comparisons.
+
+## What is included
+
+All files needed to repeat the calculations are provided except the VASP POTCAR files and the van der Waals kernel file (vdw_kernel.bindat, used for reactions III and IV and the optB86b-vdW optimisations). They are part of VASP and cannot be redistributed under its licence. [PAW_titles.txt](PAW_titles.txt) lists the title of every PAW potential, so that VASP licence holders can assemble the same POTCAR files. Wavefunctions and charge densities are not provided. The MACE-MPA-0 model is publicly available and is not copied here.
 
 ## Minimal example
 
@@ -15,19 +19,19 @@ python -m pip install -r code/requirements.txt
 python -B code/example.py
 ~~~
 
-The direct CI-NEB column should read 0.7948, 0.5085, 1.0974 and 0.5285 eV. Verify the unpacked files before running scripts with **shasum -a 256 -c SHA256SUMS** on macOS or **sha256sum -c SHA256SUMS** on Linux.
+The direct CI-NEB column should read 0.7948, 0.5085, 1.0974 and 0.5285 eV.
 
 ## Implementation and environments
 
-The five archived implementations include post-run changes. The GP coordinate selector in optimize/gp_coordinates.py uses ASE FixAtoms.get_indices(). It accepts unconstrained structures or one or more FixAtoms constraints. Other constraint types raise NotImplementedError. Run `python -B code/test_free_dofs.py` for a short check. Iteration logs now print one line per step. The first interior query uses integer arithmetic for the same one-third rule. See [software and comparison methods](THIRD_PARTY.md).
+The five archived implementations include post-run changes. The GP coordinate selector in optimize/gp_coordinates.py uses ASE FixAtoms.get_indices(). It accepts unconstrained structures or one or more FixAtoms constraints. Other constraint types raise NotImplementedError. Run `python -B code/test_free_dofs.py` for a short check. Iteration logs now print one line per step. The first interior query uses integer arithmetic for the same one-third rule. See [software records](code/environments.md) for package versions.
 
-The numerical results are unchanged. Historical paths and machine names have been removed or mapped to archive locations. Logs and method labels have been edited for distribution. Blank source paths indicate that the exact historical file is unavailable. Original hashes in four-path-data/source_hashes.csv refer to pre-edit files. Use SHA256SUMS for this edition.
+The numerical results are unchanged. Historical paths and machine names have been removed or mapped to archive locations. Logs and method labels have been edited for distribution. Blank source paths indicate that the exact historical file is unavailable. Original hashes in four-path-data/source_hashes.csv refer to pre-edit files.
 
 * [code/KinetSight](code/KinetSight/) contains the main KinetSight implementation. See optimize/mlneb.py for the band search and charge-density reuse, optimize/acquisitions.py for query rules, regression/gaussian_process.py for GP regression and optimize/mace_calc.py for the baseline calculator.
 * code/young contains the installed Young snapshot. code/ew3 contains the EW 3× input package. code/ew_control corresponds to the earlier Young spring tests. Use the appropriate parent directory on PYTHONPATH, one snapshot at a time. Job drivers and input settings live with the data. The snapshots do not establish a unique historical commit or environment for every job, particularly the cloud EW 10× runs.
 * [code/geometry](code/geometry/) contains the MLP–GP CG driver run_gp_delta_relax_vasp_inputs.py, trial_v6_mic_20260912.py, gp_delta_active_utils.py, its accompanying package and run_ase_vasp_fire.py.
 * [Software records](code/environments.md) distinguish the verification environment from the production installations. Local MACE-only bands used Python 3.9, ASE 3.26.0, mace-torch 0.3.16, torch 2.8.0 and MACE-MPA-0 medium in float32. Install code/requirements-mace.txt separately and set MACE_MODEL_PATH to the independently obtained model. From an empty work directory run **python /path/to/code/mace_run.py I** for I, II or III, changing the argument accordingly. For IV use **python /path/to/code/mace_staged.py IV** for ordinary NEB followed by climbing-image relaxation.
-* For production calculations work on fresh copies. Replace sanitised machine paths, configure ASE_VASP_COMMAND and VASP_PP_PATH, supply licensed potentials in species order and obtain any required vdW kernel. Check each driver's restart behaviour. No VASP executable, PAW datasets, kernel, pretrained weights, charge densities or wavefunctions are distributed. [PAW_titles.txt](PAW_titles.txt) gives available titles or header identifications. Original ZSM-5 titles were absent. Some comparison drivers require a modified MLNEB2 installation.
+* For production calculations work on fresh copies. Replace sanitised machine paths, configure ASE_VASP_COMMAND and VASP_PP_PATH, supply licensed potentials in species order and obtain any required vdW kernel. Check each driver's restart behaviour. No VASP executable, PAW datasets, kernel, pretrained weights, charge densities or wavefunctions are distributed. The potentials are listed in [PAW_titles.txt](PAW_titles.txt).
 
 ## Transition-state searches
 
@@ -40,11 +44,15 @@ The numerical results are unchanged. Historical paths and machine names have bee
 |III|C–H activation on NiCu|Ni_coupling|
 |IV|CH + CH forming C2H2 on RhCu|RhCu|
 
-Each reaction includes uniform, EW10, MLNEB and direct calculations. The initial and final endpoint files are distinct from the whole band in ML-NEB.traj. For direct CI-NEB use final_band.traj, the last nine structures with endpoint energies restored from separate calculations. The original trajectory records successive bands. Available query histories, training sets, inputs and logs accompany the runs. gamma_profiles.csv and four-path-data contain the profile and observation data. The uniform training counts including endpoints are 17, 7, 20 and 23. Figure 6 uses EW 10×, including 81 calls for IV at seven images.
+Each reaction includes uniform, EW10, MLNEB and direct calculations. MLNEB (method ML-NEB in the tables) is the CatLearn ML-NEB reference. The initial and final endpoint files are distinct from the whole band in ML-NEB.traj. For direct CI-NEB use final_band.traj, the last nine structures with endpoint energies restored from separate calculations. The original trajectory records successive bands. Query histories, training sets, inputs and logs accompany the runs. The 28 EW10 runs also have path_history.traj, the surrogate band of every round. gamma_profiles.csv and four-path-data contain the profile and observation data. The uniform training counts including endpoints are 17, 7, 20 and 23. Figure 6 uses EW 10×, including 81 calls for IV at seven images.
 
-The sweeps folders hold available mesh and image-count runs. EW3_inputs provides configurations with tabulated results elsewhere, without full per-job trajectories. EW_Young holds earlier controls, incomplete for III and IV. Do not substitute these for EW10. Each frequency folder contains the geometry, electronic inputs and signed modes.csv extracted from the VASP frequency calculation. Each saddle has one imaginary frequency.
+The sweeps folders hold the mesh and image-count runs. sweeps/direct holds the direct CI-NEB runs with 7, 15 and 23 images. The seven runs marked Cloud CI in barriers.csv include the full trajectory of successive bands. The others include the log and final band, and their electronic settings are those of the direct folder of the same reaction. The settings of the 23-image run for IV are those of its 15-image run. The 7-image run for IV starts from seed_n7.traj, which make_seed_n7.py resampled from the 15-image band. EW3_inputs provides the drivers and endpoints of the EW 3× series, with the VASP settings in each driver. The call counts of this series are in the source data of Figure S9, and its trajectories are not included. The 2×, 3× and 5× spring settings of Table S13 are likewise given as summary data. Direct CI-NEB runs that did not converge are listed in barriers.csv without a band. EW_Young holds earlier controls, incomplete for III and IV. Do not substitute these for EW10. Each frequency folder contains the geometry, electronic inputs and signed modes.csv extracted from the VASP frequency calculation. Each saddle has one imaginary frequency.
 
-[mace_only_neb](data/ts_search/mace_only_neb/) contains final.traj, profile.csv and dft_sp/img0 through img8 per reaction. All 36 VASP 6.4.1 single-point E0 values were checked against dft_on_mace_path.csv using the corresponding initial reference. Inputs used ICHARG=2. Follow image order even if projected coordinates reverse. A zero maximum above the initial state on the sampled MACE band does not establish a barrierless DFT reaction. ZSM5 contains both 14-image KinetSight and MLNEB2 paths and energies.csv.
+[mace_only_neb](data/ts_search/mace_only_neb/) contains final.traj, profile.csv and dft_sp/img0 through img8 per reaction. All 36 VASP 6.4.1 single-point E0 values were checked against dft_on_mace_path.csv using the corresponding initial reference. Inputs used ICHARG=2. Follow image order even if projected coordinates reverse. A zero maximum above the initial state on the sampled MACE band does not establish a barrierless DFT reaction.
+
+[charge_density_reuse](data/ts_search/charge_density_reuse/) holds the paired KinetSight searches of Table S14 and Figure S12b. For each reaction, on and off contain result.json and dft_calls.jsonl, with one record per DFT call. run_path.py is the driver.
+
+ZSM5 is an earlier test that is not part of the paper.
 
 ## Geometry optimisation
 
@@ -65,22 +73,25 @@ For systems 1, 2, 5, 6 and 7 the VASP-CG starting structures and inputs were rec
 
 ## Figure index
 
-Manuscript image exports and the optional logo are excluded. To redraw, work on a copy and run e.g. **MPLBACKEND=Agg python -B figures/main/fig_profiles_v4.py**. Fonts and rendering libraries can change rasterisation. Scripts may write beside their inputs.
+To redraw a figure, install [requirements.txt](code/requirements.txt), work on a copy and run a script from its own folder, e.g. **cd figures/main && MPLBACKEND=Agg python -B fig_profiles_v5.py**. Times New Roman is needed for identical lettering. Scripts write beside their inputs. Rendered figures are not stored here.
 
-|Main figure|Source and purpose|
+|Main figure|Script and data|
 |---|---|
-|1 and 3|Workflow artwork omitted. There is no underlying numerical series.|
-|2|figures/Fig2/compose_abc_v6.py, nicu9_acquisition.csv and nicu9_ucb_rounds.csv. Panel c uses the saved panel_C artwork. map_source contains projection code and trajectories. The historical version of the direct trajectory cannot be independently established. Regenerating the acquisition CSVs from scratch requires additional path_history.traj files, which are absent. Redraw using the supplied CSVs.|
+|1 and 3|Workflow diagrams without numerical data|
+|2|figures/Fig2/fig2.py. Rows a and b use nicu9_acquisition.csv and nicu9_ucb_rounds.csv, extracted from data/ts_search/III/EW10. Row c uses landscape.py and surface/|
 |4|figures/main/fig_relax_trace_v3.py, benzene_ag111_trajectory.csv and system 13 history|
-|5|figures/main/fig_profiles_v4.py, neb_plot_111_four_systems_source.csv, four-path-data and mace_only_neb|
+|5|figures/main/fig_profiles_v5.py, gamma_profiles.csv (KinetSight, EW 10×), neb_plot_111_four_systems_source.csv, four-path-data and mace_only_neb|
 |6|figures/main/fig_cost_combined_v4.py, benchmark_calls_converged_source.csv and source_data.csv|
 |7|figures/main/fig_opt_eight_v3.py, fig_opt_eight_v2.csv converted to meV and the eight final structures|
+|Table of contents graphic|figures/TOC/toc.py. The energy surface and curves are schematic|
+
+For Figure 2c, surface/structures.traj holds the 579 DFT structures of reaction I with energies and forces, and model_predictions.csv holds their MACE + GP energies, uncertainties and force residuals. collect_structures.py gathers the structures from data/ts_search/I. predict.py recomputes the predictions with the model in model.py, trained on the 17 structures of the uniform run. It needs mace-torch and MACE_MODEL_PATH. The BoTorch logo in panel a is not distributed and is skipped when absent.
 
 SI scripts are in [figures/SI](figures/SI/). The shared driver is make_figures.py. Its input tables are under source_data and the relevant data folders.
 
 |SI figure|Script or shared driver input|
 |---|---|
-|S1|structures/make_figure.py, local XYZ structures and saved xyzrender tiles. The embedded image is resized.|
+|S1|structures/make_figure.py, local XYZ structures and saved xyzrender tiles|
 |S2|Shared driver, illustrative rollback schematic|
 |S3|Shared driver, peak checks and barrier errors|
 |S4|plot_mace_path_dft.py, DFT energies along MACE bands|
@@ -92,8 +103,7 @@ SI scripts are in [figures/SI](figures/SI/). The shared driver is make_figures.p
 |S10|Shared driver, spring ablation|
 |S11|Shared driver, RhCu resolution|
 |S12|Shared driver, paired charge-density runs|
-|S13|fig_zsm5.py, zsm5_profiles.csv|
-|S14|Shared driver, geometry mesh comparison|
+|S13|Shared driver, geometry mesh comparison|
 
 **Figure S9 correction.** The uniform NiCu runs converged after restart with 30 DFT calls at seven images and 29 at 23 images, including both endpoints. Restart logs 157391 and 157392 and the training trajectories confirm Table S11. The S9 plotting data replace the earlier NC labels. This correction concerns DFT counts only. The MLP counts for these rows are partial and remain unreported in Table S12.
 
@@ -123,4 +133,6 @@ When sharing or adapting the data, credit the creators, retain supplied attribut
 
 ### Other material
 
-Third-party software, notices, logos and third-party content in logs retain their respective terms. The licences above do not cover separately supplied artwork or rendered images, including `panel_C` and the structure rendering panels. See [external software and comparison methods](THIRD_PARTY.md).
+Third-party software, notices, logos and third-party content in logs retain their respective terms. The licences above do not cover separately supplied artwork or rendered images, including the structure rendering panels.
+
+The comparison method is the ML-NEB of [Garrido Torres et al.](https://doi.org/10.1103/PhysRevLett.122.156001) as implemented in [CatLearn](https://github.com/SUNCAT-Center/CatLearn) 0.6.2 (GNU GPL v3). Its drivers under data/ts_search import CatLearn, which is not bundled.

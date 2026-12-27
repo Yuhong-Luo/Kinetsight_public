@@ -7,7 +7,7 @@ titles = ['C–C coupling\non Ni(111)','Cu migration\non Ni(111)','C–H activat
           'C$_2$H$_2$ formation\non RhCu']
 label_colors = ['#4f97b5','#76a776','#c77f43','#9275aa']
 colors = ['#3787aa','#5c975f','#ba6b2e','#815fa0']
-methods = ['KinetSight','Original ML-NEB','ASE CI-NEB']
+methods = ['KinetSight','CatLearn ML-NEB','ASE CI-NEB']
 ci_style = dict(fc='#CFCFCF',ec='#888888',lw=.55)
 width, height = 180*72/25.4, 115*72/25.4
 
@@ -78,9 +78,9 @@ def main():
                         ax.text(pos-offset,h+2+lift,'160+' if n is None else str(n),
                                 fontsize=7,ha='center',va='bottom',color=label_colors[col])
     handles = [Patch(fc='#aaa',ec='#777',label='KinetSight'),
-               Patch(fc='white',ec='#555',label='Original ML-NEB'),
+               Patch(fc='white',ec='#555',label='CatLearn ML-NEB'),
                Patch(label='CI-NEB (axis break)',**ci_style),
-               Patch(fc='white',ec='#555',ls='--',hatch='///',label='Unconverged ML-NEB')]
+               Patch(fc='white',ec='#555',ls='--',hatch='///',label='Unconverged CatLearn')]
     fig.legend(handles=handles,ncol=4,loc='lower center',frameon=False,fontsize=9.5,
                handlelength=1.65,handletextpad=.55,columnspacing=1.7,bbox_to_anchor=(.5,-.002))
     for ext in ('pdf','svg'):

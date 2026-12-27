@@ -6,7 +6,7 @@ from scipy.interpolate import PchipInterpolator
 from plots import layout, rows, save
 
 styles = {"KinetSight ML-NEB": ("#2f86b7", "-", "o"),
-          "Original ML-NEB": ("#d47c32", (0, (4, 2)), "s"),
+          "CatLearn ML-NEB": ("#d47c32", (0, (4, 2)), "s"),
           "CI-NEB": ("#3f3f3f", (0, (1.5, 1.5)), "D")}
 titles = {"C-C coupling": "C–C coupling on Ni", "Cu migration": "Cu migration on Ni",
           "NiCu CH activation": "C–H activation on NiCu",

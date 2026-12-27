@@ -40,7 +40,7 @@ def bars(group):
     ticks = [7, 9, 15, 23] if images else [111, 331, 771, 991]
     cases = {"C-C coupling": "#4f97b5", "Cu migration": "#76a776",
              "NiCu CH activation": "#c77f43", "RhCu coupling": "#9275aa"}
-    methods = ["KinetSight", "Original ML-NEB", "ASE CI-NEB"]
+    methods = ["KinetSight", "CatLearn ML-NEB", "ASE CI-NEB"]
     calls = {(r["case"], int(r["x"]), r["method"]): int(r["dft_calls"])
              for r in rows("benchmark_calls_converged_source.csv")
              if r["group"] == group and r["converged"] == "True"}
@@ -92,8 +92,8 @@ def bars(group):
     assert list(map(len, reductions)) == ([16, 16] if images else [15, 4])
     for method, values in zip(methods[1:], reductions):
         print(method, len(values), f"{min(values):.1f}–{max(values):.1f}%")
-    fig.text(.5, .021, "Labels inside ML-NEB and CI-NEB bars: DFT-call ratio relative to KinetSight",
+    fig.text(.5, .021, "Labels inside CatLearn and CI-NEB bars: DFT-call ratio relative to KinetSight",
              color="#555555", ha="center", fontsize=9)
     save(fig, group, [Patch(facecolor="#aaaaaa", edgecolor="#777777", label="KinetSight"),
-                      Patch(facecolor="white", edgecolor="#555555", label="Original ML-NEB"),
+                      Patch(facecolor="white", edgecolor="#555555", label="CatLearn ML-NEB"),
                       Patch(facecolor="#4a4a4a", edgecolor="#222222", label="CI-NEB (above axis range; exact values shown)")])

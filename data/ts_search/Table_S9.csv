@@ -1,4 +1,4 @@
-Reaction,Mesh,Images,Direct CI-NEB,ML-NEB,"KinetSight, uniform","KinetSight, EW 10×"
+Reaction,Mesh,Images,Direct CI-NEB,CatLearn,"KinetSight, uniform","KinetSight, EW 10×"
 I,1×1×1,9,0.7948,0.8027,0.7974,0.7903
 I,3×3×1,9,–,0.7676,0.7620,0.7559
 I,7×7×1,9,–,0.7767,0.7710,0.7661

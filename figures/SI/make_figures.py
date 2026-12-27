@@ -12,12 +12,12 @@ FIG=B/'rendered'
 FIG.mkdir(exist_ok=True)
 SD=B/'source_data'
 R=SD
-mpl.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','Helvetica'],'font.size':8,'axes.linewidth':.7,
+mpl.rcParams.update({'font.family':'Times New Roman','mathtext.fontset':'stix','font.size':8,'axes.linewidth':.7,
  'axes.spines.top':False,'axes.spines.right':False,'axes.titlesize':8.5,'axes.titleweight':'bold','legend.frameon':False,
  'pdf.fonttype':42,'xtick.major.width':.7,'ytick.major.width':.7,'axes.grid.axis':'y','axes.grid':True,'grid.color':'#e6e6e6','grid.linewidth':.6,'axes.axisbelow':True})
 KS,CL,EW,CI='#1f78b4','#d4691e','#8a5fd0','#333333'; SYSC=['#1f78b4','#d4691e','#1b9e77','#8a5fd0']
 SYS=['CH_diffusion','Cu_migration','Ni_coupling','RhCu-CH+CH-C2H2']; NAME=['C–C coupling, Ni(111)','Cu migration, Cu$_7$/Ni(111)','C–H activation, NiCu','CH + CH coupling, RhCu']
-def save(f,n): f.savefig(FIG/f'{n}.png',dpi=400,bbox_inches='tight'); f.savefig(FIG/f'{n}.pdf',bbox_inches='tight'); plt.close(f)
+def save(f,n): f.savefig(FIG/f'{n}.png',dpi=600,bbox_inches='tight'); f.savefig(FIG/f'{n}.pdf',bbox_inches='tight'); plt.close(f)
 def tag(ax,s,x=-.02,y=1.04): ax.text(x,y,s,transform=ax.transAxes,fontweight='bold',fontsize=10,ha='right',va='bottom')
 
 b=pd.read_csv(T/'barriers.csv',dtype={'mesh':str}); b=b[b.status=='converged']
@@ -28,7 +28,7 @@ def pick(s,m,n,kind):
     if kind=='U': q=q[(q.method=='KinetSight')&(q.series=='Young')]
     if kind=='EW': q=q[(q.method=='KinetSight')&(q.series=='EW 10x')]
     assert len(q)<=1,(s,m,n,kind); return float(q.Ea_eV.iloc[0]) if len(q) else np.nan
-ST={'CI':dict(color=CI,marker='D',label='CI-NEB'),'U':dict(color=KS,marker='o',label='KinetSight, uniform springs'),'EW':dict(color=EW,marker='^',label='KinetSight, EW springs (10×)'),'CL':dict(color=CL,marker='s',label='Original ML-NEB')}
+ST={'CI':dict(color=CI,marker='D',label='CI-NEB'),'U':dict(color=KS,marker='o',label='KinetSight, uniform springs'),'EW':dict(color=EW,marker='^',label='KinetSight, EW springs (10×)'),'CL':dict(color=CL,marker='s',label='CatLearn ML-NEB')}
 MESH=['111','331','771','991']; IM=[7,9,15,23]; rows=[]
 # ---- barriers
 f,A=plt.subplots(3,4,figsize=(7.2,6.0),gridspec_kw=dict(hspace=.62,wspace=.45))
@@ -60,7 +60,7 @@ for ax,m,t in zip(A,['KinetSight','ML-NEB'],'ab'):
         v=[1000*(q.band_barrier_eV-q.target_at_peak_eV),1000*(q.target_at_peak_eV-d.band_barrier_eV),1000*(q.band_barrier_eV-d.band_barrier_eV)]
         for x,dy,c,mk,l in zip(v,[-.22,0,.22],[KS,CL,CI],'osD',['Surrogate error at its own peak','DFT energy of that peak relative to CI-NEB','Total barrier error']):
             ax.plot([0,x],[j+dy]*2,color=c,lw=1.2); ax.plot(x,j+dy,mk,color=c,ms=5,mec='white',mew=.5,label=l if j==0 else None)
-    ax.axvline(0,color='#999',lw=.8); ax.set_yticks(range(4)); ax.set_yticklabels([n.replace(', ',',\n') for n in NAME]); ax.set_title(m); ax.set_xlabel('Energy difference (meV)'); ax.grid(axis='x',color='#e6e6e6'); ax.grid(axis='y',visible=False); tag(ax,t)
+    ax.axvline(0,color='#999',lw=.8); ax.set_yticks(range(4)); ax.set_yticklabels([n.replace(', ',',\n') for n in NAME]); ax.set_title({'ML-NEB':'CatLearn'}.get(m,m)); ax.set_xlabel('Energy difference (meV)'); ax.grid(axis='x',color='#e6e6e6'); ax.grid(axis='y',visible=False); tag(ax,t)
 A[0].invert_yaxis()
 h,l=A[0].get_legend_handles_labels(); f.legend(h,l,loc='lower center',ncol=3,bbox_to_anchor=(.5,-.17),fontsize=7.5); save(f,'S_peak_decomposition')
 

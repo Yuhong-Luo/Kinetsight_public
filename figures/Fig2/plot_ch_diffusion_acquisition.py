@@ -123,7 +123,7 @@ def smooth_ucb(ax, x, interior, linewidth, markersize):
     grid = display_grid(x)
     curve = PchipInterpolator(x, np.r_[0., interior, 0.])(grid)
     ax.plot(grid, curve, "-", color="#842592", lw=linewidth)
-    ax.plot(x[1:-1], interior, "o", color="#842592", ms=markersize)
+    ax.plot(x[1:-1], interior, "o", color="#1f77b4", mec="white", mew=.8, ms=markersize, zorder=3)
 
 
 def make_panel(case="ch_diffusion"):
@@ -145,18 +145,21 @@ def make_panel(case="ch_diffusion"):
     ax.fill_between(grid, mean-width, mean+width, color=band_color, alpha=.85 if nine_images else .7,
                     lw=0, label="GP uncertainty (±2σ)")
     if nine_images:
-        ax.errorbar(x[1:-1], gp[1:-1], yerr=u[1:-1], fmt="none", ecolor="#197d82",
-                    capsize=3, capthick=.65, elinewidth=.65, zorder=4, label="_nolegend_")
+        logo_file = HERE / "botorch_logo.png"  # third-party logo, not distributed
+        if logo_file.exists():
+            logo = ax.inset_axes([.02, .84, .23, .11])
+            logo.imshow(plt.imread(logo_file))
+            logo.set_axis_off()
     ref_x, dft = ref["coordinate"], ref["dft_relative_eV"]
     ref_grid = display_grid(ref_x) if nine_images else ref_x
     dft_curve = PchipInterpolator(ref_x, dft)(ref_grid) if nine_images else dft
     ax.plot(ref_grid, dft_curve, color="#222222", lw=1.35,
             label="DFT CI-NEB")
     saddle = ref[ref["dft_relative_eV"].argmax()]
-    ax.scatter(saddle["coordinate"], saddle["dft_relative_eV"], s=92, facecolors="none",
+    ax.scatter(saddle["coordinate"], saddle["dft_relative_eV"], s=175 if nine_images else 92, facecolors="none",
                edgecolors="#222222", linewidths=1, zorder=7)
     ax.annotate("CI-NEB saddle", (saddle["coordinate"], saddle["dft_relative_eV"]),
-                xytext=(4, 22), textcoords="offset points", fontsize=9,
+                xytext=(12, 24) if nine_images else (4, 22), textcoords="offset points", fontsize=9,
                 arrowprops={"arrowstyle": "-", "color": "#555555", "lw": .7,
                             "relpos": (0., 0.)})
     baseline = ref if case in ("nicu", "nicu9") else bo
@@ -165,8 +168,8 @@ def make_panel(case="ch_diffusion"):
     mace_curve = PchipInterpolator(mace_x, mace)(mace_grid) if nine_images else mace
     ax.plot(mace_grid, mace_curve, "--", color="#e66101",
             lw=1.6, label="MACE on CI-NEB path" if case in ("nicu", "nicu9") else "MACE")
-    ax.plot(grid, mean, "o-", markevery=np.searchsorted(grid, x).tolist(), ms=1.8 if nine_images else 3.4, lw=.8 if nine_images else 1.7,
-            color="#1f77b4", label="MACE + GP")
+    ax.plot(grid, mean, "o-", markevery=np.searchsorted(grid, x).tolist(), ms=7 if nine_images else 3.4, lw=1.3 if nine_images else 1.7,
+            color="#1f77b4", label="MACE + GP", **(dict(mec="white", mew=.8, zorder=5) if nine_images else {}))
     if nine_images:
         # Pair predictions at the same BO geometry for each correction arrow.
         for index, bend in [(2, -.14), (4, .14), (7, -.14)]:
@@ -178,13 +181,14 @@ def make_panel(case="ch_diffusion"):
             arrow = ax.annotate("", xy=end, xytext=start, zorder=5,
                                 arrowprops=dict(arrowstyle="->", color="#006d77", lw=1.8,
                                                 mutation_scale=13, shrinkA=1,
-                                                shrinkB=7 if index == selected else 4,
+                                                shrinkB=10 if index == selected else 6,
                                                 connectionstyle=f"arc3,rad={bend}"))
             arrow.arrow_patch.set_gid(f"gp-correction-image-{index}")
-    ax.scatter(prior["coordinate"], prior["dft_relative_eV"], marker="s", s=29,
-               color="#007481", edgecolors="white", linewidths=.6, zorder=4, label="Prior DFT (projected)")
-    ax.scatter(query["coordinate"], query["dft_relative_eV"], marker="D", s=43,
-               color="#d62728", edgecolors="white", linewidths=.7, zorder=6, label="Selected DFT")
+    ax.scatter(prior["coordinate"], prior["dft_relative_eV"], marker="s", s=62 if nine_images else 29,
+               facecolors="#ffd166" if nine_images else "#007481", edgecolors="#222222" if nine_images else "white",
+               linewidths=1.1 if nine_images else .6, zorder=4, label="Prior DFT (projected)")
+    ax.scatter(query["coordinate"], query["dft_relative_eV"], marker="D", s=62 if nine_images else 43,
+               color="#d62728", edgecolors="white", linewidths=.8 if nine_images else .7, zorder=8 if nine_images else 6, label="Selected DFT")
     if case != "nicu9":
         # Compare pre-query predictions with the VASP label at the same geometry.
         evaluation = bo[bo["index"] == selected][0]
@@ -203,17 +207,17 @@ def make_panel(case="ch_diffusion"):
                               textcoords="offset points", va="center", fontsize=8)
     score = bo["relative_ucb_eV"][1:-1]
     if nine_images:
-        smooth_ucb(acq, x, score, linewidth=1.45, markersize=3.5)
+        smooth_ucb(acq, x, score, linewidth=1.6, markersize=7)
     else:
         acq.plot(x[1:-1], score, "o-", color="#842592", ms=3.5, lw=1.45)
         # Fixed endpoints are excluded from acquisition; zero is a display convention.
         acq.plot(x[:2], [0, score[0]], "--", color="#842592", lw=1)
         acq.plot(x[-2:], [score[-1], 0], "--", color="#842592", lw=1)
-    acq.plot(x[[0, -1]], [0, 0], "o", mfc="white", mec="#842592", ms=4,
+    acq.plot(x[[0, -1]], [0, 0], "o", mfc="white", mec="#1f77b4" if nine_images else "#842592", mew=1.3 if nine_images else 1, ms=5.5 if nine_images else 4, zorder=3,
              label="Fixed endpoints (set to 0)")
     if not nine_images:
         acq.legend(loc="upper left", fontsize=7.5, frameon=False, handlelength=1)
-    acq.scatter(query["coordinate"], max(score), marker="*", s=115, color="#f5cb59",
+    acq.scatter(query["coordinate"], max(score), marker="*", s=170 if nine_images else 115, color="#f5cb59",
                 edgecolors="#343434", linewidths=.65, zorder=4)
     acq.annotate(f"Image {selected}", (query["coordinate"], max(score)), xytext=(9, 0),
                  textcoords="offset points", va="center", fontsize=9)
@@ -221,7 +225,7 @@ def make_panel(case="ch_diffusion"):
     if nine_images:
         ax.set_ylim(bottom=min(baseline["mace_relative_eV"].min(), (gp-u).min(),
                                prior["dft_relative_eV"].min()) - .1)
-    ax.set_title(f"{name}  ·  BO iteration {iteration}", loc="left", fontsize=11)
+    ax.set_title(f"{name}  ·  BO round {iteration}", loc="left", fontsize=11)
     acq.set(xlabel="Normalized CI-NEB reaction coordinate", ylabel="UCB (eV)", xticks=np.linspace(0,1,6),
             xlim=(-.025,1.025), ylim=(min(0,min(score))-.1, max(score)+.15), yticks=[0, .5, 1] if case in ("nicu", "nicu9") else [-.5, 0, .5])
     for axis in (ax, acq):

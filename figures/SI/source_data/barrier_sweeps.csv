@@ -20,13 +20,13 @@ CH_diffusion,991,9,"KinetSight, EW springs (10×)",0.76442014
 CH_diffusion,111,7,"KinetSight, EW springs (10×)",0.80200064
 CH_diffusion,111,15,"KinetSight, EW springs (10×)",0.78992779
 CH_diffusion,111,23,"KinetSight, EW springs (10×)",0.78880794
-CH_diffusion,111,9,Original ML-NEB,0.80269649
-CH_diffusion,331,9,Original ML-NEB,0.76757751
-CH_diffusion,771,9,Original ML-NEB,0.77673287
-CH_diffusion,991,9,Original ML-NEB,0.77288093
-CH_diffusion,111,7,Original ML-NEB,0.79946477
-CH_diffusion,111,15,Original ML-NEB,0.79894958
-CH_diffusion,111,23,Original ML-NEB,0.79713735
+CH_diffusion,111,9,CatLearn ML-NEB,0.80269649
+CH_diffusion,331,9,CatLearn ML-NEB,0.76757751
+CH_diffusion,771,9,CatLearn ML-NEB,0.77673287
+CH_diffusion,991,9,CatLearn ML-NEB,0.77288093
+CH_diffusion,111,7,CatLearn ML-NEB,0.79946477
+CH_diffusion,111,15,CatLearn ML-NEB,0.79894958
+CH_diffusion,111,23,CatLearn ML-NEB,0.79713735
 Cu_migration,111,9,CI-NEB,0.50846556
 Cu_migration,331,9,CI-NEB,
 Cu_migration,771,9,CI-NEB,
@@ -48,13 +48,13 @@ Cu_migration,991,9,"KinetSight, EW springs (10×)",0.55914691
 Cu_migration,111,7,"KinetSight, EW springs (10×)",0.51785755
 Cu_migration,111,15,"KinetSight, EW springs (10×)",0.516515
 Cu_migration,111,23,"KinetSight, EW springs (10×)",0.51477731
-Cu_migration,111,9,Original ML-NEB,0.51416673
-Cu_migration,331,9,Original ML-NEB,0.56831
-Cu_migration,771,9,Original ML-NEB,0.55781892
-Cu_migration,991,9,Original ML-NEB,0.56447832
-Cu_migration,111,7,Original ML-NEB,0.5192567
-Cu_migration,111,15,Original ML-NEB,0.51898126
-Cu_migration,111,23,Original ML-NEB,0.5159779
+Cu_migration,111,9,CatLearn ML-NEB,0.51416673
+Cu_migration,331,9,CatLearn ML-NEB,0.56831
+Cu_migration,771,9,CatLearn ML-NEB,0.55781892
+Cu_migration,991,9,CatLearn ML-NEB,0.56447832
+Cu_migration,111,7,CatLearn ML-NEB,0.5192567
+Cu_migration,111,15,CatLearn ML-NEB,0.51898126
+Cu_migration,111,23,CatLearn ML-NEB,0.5159779
 Ni_coupling,111,9,CI-NEB,1.09736161
 Ni_coupling,331,9,CI-NEB,
 Ni_coupling,771,9,CI-NEB,
@@ -76,13 +76,13 @@ Ni_coupling,991,9,"KinetSight, EW springs (10×)",0.97593748
 Ni_coupling,111,7,"KinetSight, EW springs (10×)",1.08702898
 Ni_coupling,111,15,"KinetSight, EW springs (10×)",1.09133865
 Ni_coupling,111,23,"KinetSight, EW springs (10×)",1.10196438
-Ni_coupling,111,9,Original ML-NEB,1.19428718
-Ni_coupling,331,9,Original ML-NEB,1.02432614
-Ni_coupling,771,9,Original ML-NEB,
-Ni_coupling,991,9,Original ML-NEB,1.03358636
-Ni_coupling,111,7,Original ML-NEB,1.19469138
-Ni_coupling,111,15,Original ML-NEB,1.18910876
-Ni_coupling,111,23,Original ML-NEB,1.17585312
+Ni_coupling,111,9,CatLearn ML-NEB,1.19428718
+Ni_coupling,331,9,CatLearn ML-NEB,1.02432614
+Ni_coupling,771,9,CatLearn ML-NEB,
+Ni_coupling,991,9,CatLearn ML-NEB,1.03358636
+Ni_coupling,111,7,CatLearn ML-NEB,1.19469138
+Ni_coupling,111,15,CatLearn ML-NEB,1.18910876
+Ni_coupling,111,23,CatLearn ML-NEB,1.17585312
 RhCu-CH+CH-C2H2,111,9,CI-NEB,0.528548
 RhCu-CH+CH-C2H2,331,9,CI-NEB,
 RhCu-CH+CH-C2H2,771,9,CI-NEB,
@@ -104,10 +104,10 @@ RhCu-CH+CH-C2H2,991,9,"KinetSight, EW springs (10×)",0.6723122
 RhCu-CH+CH-C2H2,111,7,"KinetSight, EW springs (10×)",0.59699104
 RhCu-CH+CH-C2H2,111,15,"KinetSight, EW springs (10×)",0.53578377
 RhCu-CH+CH-C2H2,111,23,"KinetSight, EW springs (10×)",0.53401256
-RhCu-CH+CH-C2H2,111,9,Original ML-NEB,0.53262335
-RhCu-CH+CH-C2H2,331,9,Original ML-NEB,0.66015361
-RhCu-CH+CH-C2H2,771,9,Original ML-NEB,0.69102618
-RhCu-CH+CH-C2H2,991,9,Original ML-NEB,0.67849657
-RhCu-CH+CH-C2H2,111,7,Original ML-NEB,0.53223549
-RhCu-CH+CH-C2H2,111,15,Original ML-NEB,0.54335931
-RhCu-CH+CH-C2H2,111,23,Original ML-NEB,0.52870032
+RhCu-CH+CH-C2H2,111,9,CatLearn ML-NEB,0.53262335
+RhCu-CH+CH-C2H2,331,9,CatLearn ML-NEB,0.66015361
+RhCu-CH+CH-C2H2,771,9,CatLearn ML-NEB,0.69102618
+RhCu-CH+CH-C2H2,991,9,CatLearn ML-NEB,0.67849657
+RhCu-CH+CH-C2H2,111,7,CatLearn ML-NEB,0.53223549
+RhCu-CH+CH-C2H2,111,15,CatLearn ML-NEB,0.54335931
+RhCu-CH+CH-C2H2,111,23,CatLearn ML-NEB,0.52870032

@@ -89,8 +89,8 @@ def render_xyz(records):
 
 def assemble(records):
     mpl.rcParams.update({
-        "font.family": "sans-serif",
-        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+        "font.family": "Times New Roman",
+        "mathtext.fontset": "stix",
         "svg.fonttype": "none",
         "pdf.fonttype": 42,
     })

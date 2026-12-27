@@ -15,7 +15,8 @@ mace=src/'mace_only_neb'
 data=pd.read_csv(mace/'dft_on_mace_path.csv')
 summary=pd.read_csv(mace/'dft_on_mace_path_summary.csv',index_col=0)
 main=pd.read_csv(root/'figures/main/neb_plot_111_four_systems_source.csv')
-plt.rcParams.update({'font.family':'Times New Roman','font.size':9,'pdf.fonttype':42,
+ew10=pd.read_csv(src/'gamma_profiles.csv')  # KinetSight: energy-weighted springs, as in Fig. 5
+plt.rcParams.update({'font.family':'Times New Roman','mathtext.fontset':'stix','font.size':9,'pdf.fonttype':42,
  'axes.spines.top':False,'axes.spines.right':False,'axes.linewidth':.7,
  'xtick.major.width':.7,'ytick.major.width':.7,'axes.axisbelow':True})
 names=['C–C coupling on Ni(111)','Cu migration on Ni(111)','C–H activation on NiCu','C$_2$H$_2$ formation on RhCu']
@@ -43,6 +44,10 @@ for i,(ax,sys) in enumerate(zip(axes.flat,['I','II','III','IV'])):
             p=main[(main.case==cases[i])&(main.method==method)]
             assert list(p.image_index)==list(range(9))
             x,y=p.s_projected.to_numpy(),p.relative_energy_eV.to_numpy()
+            if j==1:
+                p=ew10[(ew10.system==sys)&(ew10.method=='EW10')].sort_values('image')
+                assert list(p.image)==list(range(9))
+                x,y=p.projected_coordinate.to_numpy(),p.relative_eV.to_numpy(); print(sys,'KinetSight max',round(y.max(),4))
             if j==0: ci=y.max()
             order=x.argsort()
             xx=np.linspace(x.min(),x.max(),400)
