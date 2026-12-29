@@ -1,8 +1,5 @@
 system,mesh,images,method,Ea_eV
 CH_diffusion,111,9,CI-NEB,0.79481041
-CH_diffusion,331,9,CI-NEB,
-CH_diffusion,771,9,CI-NEB,
-CH_diffusion,991,9,CI-NEB,
 CH_diffusion,111,7,CI-NEB,0.79442831
 CH_diffusion,111,15,CI-NEB,0.79532641
 CH_diffusion,111,23,CI-NEB,0.79521397
@@ -28,9 +25,6 @@ CH_diffusion,111,7,CatLearn ML-NEB,0.79946477
 CH_diffusion,111,15,CatLearn ML-NEB,0.79894958
 CH_diffusion,111,23,CatLearn ML-NEB,0.79713735
 Cu_migration,111,9,CI-NEB,0.50846556
-Cu_migration,331,9,CI-NEB,
-Cu_migration,771,9,CI-NEB,
-Cu_migration,991,9,CI-NEB,
 Cu_migration,111,7,CI-NEB,0.50793558
 Cu_migration,111,15,CI-NEB,0.51351349
 Cu_migration,111,23,CI-NEB,0.50940914
@@ -56,9 +50,6 @@ Cu_migration,111,7,CatLearn ML-NEB,0.5192567
 Cu_migration,111,15,CatLearn ML-NEB,0.51898126
 Cu_migration,111,23,CatLearn ML-NEB,0.5159779
 Ni_coupling,111,9,CI-NEB,1.09736161
-Ni_coupling,331,9,CI-NEB,
-Ni_coupling,771,9,CI-NEB,
-Ni_coupling,991,9,CI-NEB,
 Ni_coupling,111,7,CI-NEB,1.09737929
 Ni_coupling,111,15,CI-NEB,1.09750271
 Ni_coupling,111,23,CI-NEB,1.09737904
@@ -84,9 +75,6 @@ Ni_coupling,111,7,CatLearn ML-NEB,1.19469138
 Ni_coupling,111,15,CatLearn ML-NEB,1.18910876
 Ni_coupling,111,23,CatLearn ML-NEB,1.17585312
 RhCu-CH+CH-C2H2,111,9,CI-NEB,0.528548
-RhCu-CH+CH-C2H2,331,9,CI-NEB,
-RhCu-CH+CH-C2H2,771,9,CI-NEB,
-RhCu-CH+CH-C2H2,991,9,CI-NEB,
 RhCu-CH+CH-C2H2,111,7,CI-NEB,0.5288757
 RhCu-CH+CH-C2H2,111,15,CI-NEB,0.52844893
 RhCu-CH+CH-C2H2,111,23,CI-NEB,0.52846318

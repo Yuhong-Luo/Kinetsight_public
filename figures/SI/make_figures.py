@@ -39,7 +39,8 @@ for j,s in enumerate(SYS):
         kw=dict(ms=4.5,lw=1.2,mec='white',mew=.5,**ST[k])
         A[0,j].plot(range(4),y,**kw); A[1,j].plot(range(4),z,**kw)
         if k!='CI': A[2,j].plot(range(4),1000*(np.array(z)-c),**kw)
-        for m,v in zip(MESH,y): rows.append([s,m,9,ST[k]['label'],v])
+        for m,v in zip(MESH,y):
+            if k!='CI' or m=='111': rows.append([s,m,9,ST[k]['label'],v])
         for n,v in zip(IM,z):
             if n!=9: rows.append([s,'111',n,ST[k]['label'],v])
     A[2,j].axhline(0,color=CI,lw=.9)
