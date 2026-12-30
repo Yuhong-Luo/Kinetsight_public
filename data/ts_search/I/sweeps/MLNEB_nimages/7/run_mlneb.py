@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Original ML-NEB run for CH diffusion, KPOINT=111, n_images=7."""
+"""Original CatLearn MLNEB run for CH diffusion, KPOINT=111, n_images=7, EDIFF=1e-7."""
 
 from __future__ import annotations
 
@@ -41,11 +41,17 @@ ase_calculator = Vasp(
     sigma=0.1,
     algo="Fast",
     ediffg=-0.02,
-    ediff=1e-5,
+    ediff=1e-7,
+    isif=2,
+    istart=0,
+    isym=0,
+    nelm=400,
+    nelmdl=-15,
+    lplane=True,
+    lreal="Auto",
+    lvtot=False,
     prec="Accurate",
     ispin=2,
-    nelm=300,
-    lreal="Auto",
     npar=8,
 
     kpts=(1, 1, 1),
@@ -53,7 +59,7 @@ ase_calculator = Vasp(
     ibrion=-1,
 )
 
-neb = MLNEB(
+neb_catlearn = MLNEB(
     start="initial.traj",
     end="final.traj",
     ase_calc=copy.deepcopy(ase_calculator),
@@ -62,5 +68,5 @@ neb = MLNEB(
     mic=True,
 )
 
-neb.run(fmax=0.05, trajectory="ML-NEB.traj")
+neb_catlearn.run(fmax=0.05, trajectory="ML-NEB.traj")
 plotneb(trajectory="ML-NEB.traj", view_path=False)
