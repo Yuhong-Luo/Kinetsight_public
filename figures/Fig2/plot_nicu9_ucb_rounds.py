@@ -11,7 +11,7 @@ from plot_ch_diffusion_acquisition import HERE, ROOT, displacement, path_coordin
 
 RUN = ROOT / "III/EW10"
 ROUNDS = {9: "Highest uncertainty", 10: "Highest UCB",
-          14: "Repeat guard", 15: "Highest UCB"}
+          14: "Repeated geometry", 15: "Highest UCB"}
 PURPLE = "#842592"
 
 

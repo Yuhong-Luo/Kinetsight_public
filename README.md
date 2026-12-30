@@ -73,13 +73,13 @@ For systems 1, 2, 5, 6 and 7 the VASP-CG starting structures and inputs were rec
 
 ## Figure index
 
-To redraw a figure, install [requirements.txt](code/requirements.txt), work on a copy and run a script from its own folder, e.g. **cd figures/main && MPLBACKEND=Agg python -B fig_profiles_v5.py**. Times New Roman is needed for identical lettering. Scripts write beside their inputs. Rendered figures are not stored here.
+To redraw a figure, install [requirements.txt](code/requirements.txt), work on a copy and run a script from its own folder, e.g. **cd figures/main && MPLBACKEND=Agg python -B fig_profiles_v5.py**. Times New Roman is needed for identical lettering. Scripts write beside their inputs. Rendered figures are not stored here, except figures/Fig2/fig2.png.
 
 |Main figure|Script and data|
 |---|---|
 |1 and 3|Workflow diagrams without numerical data|
-|2|figures/Fig2/fig2.py. Rows a and b use nicu9_acquisition.csv and nicu9_ucb_rounds.csv, extracted from data/ts_search/III/EW10. Row c uses landscape.py and surface/|
-|4|figures/main/fig_relax_trace_v3.py, benzene_ag111_trajectory.csv and system 13 history|
+|2|figures/Fig2/fig2.py. Rows a and b use nicu9_acquisition.csv and nicu9_ucb_rounds.csv, extracted from data/ts_search/III/EW10. In row a the MACE and MACE + GP energies belong to the same KinetSight path. Row b shows the UCB scores and uncertainties of four rounds. Row c uses landscape.py and surface/. The script writes a vector PDF and, with pdftoppm, the PNG|
+|4|figures/main/fig_relax_trace_v4.py, benzene_ag111_trajectory.csv and system 13 history|
 |5|figures/main/fig_profiles_v5.py, gamma_profiles.csv (KinetSight, EW 10×), neb_plot_111_four_systems_source.csv, four-path-data and mace_only_neb|
 |6|figures/main/fig_cost_combined_v4.py, benchmark_calls_converged_source.csv and source_data.csv|
 |7|figures/main/fig_opt_eight_v3.py, fig_opt_eight_v2.csv converted to meV and the eight final structures|

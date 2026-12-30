@@ -148,7 +148,7 @@ def make_panel(case="ch_diffusion"):
         logo_file = HERE / "botorch_logo.png"  # third-party logo, not distributed
         if logo_file.exists():
             logo = ax.inset_axes([.02, .84, .23, .11])
-            logo.imshow(plt.imread(logo_file))
+            logo.imshow(plt.imread(logo_file), interpolation='none')
             logo.set_axis_off()
     ref_x, dft = ref["coordinate"], ref["dft_relative_eV"]
     ref_grid = display_grid(ref_x) if nine_images else ref_x
@@ -162,12 +162,12 @@ def make_panel(case="ch_diffusion"):
                 xytext=(12, 24) if nine_images else (4, 22), textcoords="offset points", fontsize=9,
                 arrowprops={"arrowstyle": "-", "color": "#555555", "lw": .7,
                             "relpos": (0., 0.)})
-    baseline = ref if case in ("nicu", "nicu9") else bo
+    baseline = ref if case == "nicu" else bo
     mace_x, mace = baseline["coordinate"], baseline["mace_relative_eV"]
-    mace_grid = ref_grid if nine_images else mace_x
+    mace_grid = grid if nine_images else mace_x
     mace_curve = PchipInterpolator(mace_x, mace)(mace_grid) if nine_images else mace
     ax.plot(mace_grid, mace_curve, "--", color="#e66101",
-            lw=1.6, label="MACE on CI-NEB path" if case in ("nicu", "nicu9") else "MACE")
+            lw=1.6, label="MACE on CI-NEB path" if case == "nicu" else "MACE")
     ax.plot(grid, mean, "o-", markevery=np.searchsorted(grid, x).tolist(), ms=7 if nine_images else 3.4, lw=1.3 if nine_images else 1.7,
             color="#1f77b4", label="MACE + GP", **(dict(mec="white", mew=.8, zorder=5) if nine_images else {}))
     if nine_images:
