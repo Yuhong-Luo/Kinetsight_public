@@ -85,7 +85,7 @@ RhCu coupling,kpoints,771,EW 10×,14.0,finished
 RhCu coupling,kpoints,991,EW 10×,14.0,finished
 RhCu coupling,images,7,Uniform,24.0,finished
 RhCu coupling,images,9,Uniform,23.0,finished
-RhCu coupling,images,15,Uniform,,not converged
+RhCu coupling,images,15,Uniform,33.0,finished
 RhCu coupling,images,23,Uniform,,not converged
 RhCu coupling,images,7,EW 3×,27.0,finished
 RhCu coupling,images,9,EW 3×,26.0,finished

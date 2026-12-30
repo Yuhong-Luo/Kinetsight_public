@@ -29,7 +29,7 @@ RhCu coupling,KinetSight,finished,14.0,30429,kpoints,331
 RhCu coupling,KinetSight,finished,14.0,29204,kpoints,771
 RhCu coupling,KinetSight,finished,15.0,50128,kpoints,991
 RhCu coupling,KinetSight,finished,24.0,43064,images,7
-RhCu coupling,KinetSight,not converged,,107153,images,15
+RhCu coupling,KinetSight,finished,33.0,,images,15
 RhCu coupling,KinetSight,not converged,,105947,images,23
 C-C coupling,EW-CI-NEB (10×),finished,16.0,27042,images,15
 C-C coupling,EW-CI-NEB (10×),finished,17.0,61924,images,23

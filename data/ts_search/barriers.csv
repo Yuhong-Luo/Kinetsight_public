@@ -65,7 +65,7 @@ RhCu-CH+CH-C2H2,991,9,ML-NEB,converged,0.67849657,-0.86468353,0.045545,data/ts_s
 RhCu-CH+CH-C2H2,111,7,KinetSight,converged,0.52956856,-1.60392079,0.01397,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/7/ML-NEB.traj,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/7/training_set.traj,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/7/ML-NEB.traj,Young,0.00069286,no
 RhCu-CH+CH-C2H2,111,7,ML-NEB,converged,0.53223549,-1.60392079,0.040654,data/ts_search/IV/sweeps/MLNEB_nimages/7/ML-NEB.traj,data/ts_search/IV/sweeps/MLNEB_nimages/7/evaluated_structures.traj,data/ts_search/IV/sweeps/MLNEB_nimages/7/ML-NEB.traj,Young,0.00335979,yes
 RhCu-CH+CH-C2H2,111,7,CI-NEB,unconverged,,,0.723861,,,,Young,,no
-RhCu-CH+CH-C2H2,111,15,KinetSight,unconverged,,,,,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/15/training_set.traj,,Young,,no
+RhCu-CH+CH-C2H2,111,15,KinetSight,converged,0.52744394,-1.60392079,0.028216,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/15/ML-NEB.traj,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/15/training_set.traj,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/15/ML-NEB.traj,Young,-0.00100499,no
 RhCu-CH+CH-C2H2,111,15,ML-NEB,converged,0.54335931,-1.60392079,0.040532,data/ts_search/IV/sweeps/MLNEB_nimages/15/ML-NEB.traj,data/ts_search/IV/sweeps/MLNEB_nimages/15/evaluated_structures.traj,data/ts_search/IV/sweeps/MLNEB_nimages/15/ML-NEB.traj,Young,0.01491038,yes
 RhCu-CH+CH-C2H2,111,15,CI-NEB,unconverged,,,0.26414,,,,Young,,no
 RhCu-CH+CH-C2H2,111,23,KinetSight,unconverged,,,,,data/ts_search/IV/sweeps/KinetSight_MLNEB_nimages/23/training_set.traj,,Young,,no
