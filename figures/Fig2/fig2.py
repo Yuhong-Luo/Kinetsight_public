@@ -38,17 +38,18 @@ def embed(fig,left,w):
 
 a=acquisition('nicu9')
 energy,ucb=a.axes
-for ax,y,h in [(energy,45,194),(ucb,265,85)]:
-    ax.set_position([77/462,1-(y+h)/403,373/462,h/403])
-    ax.tick_params(labelsize=18)
-    ax.yaxis.label.set_size(18.5)
-    for t in ax.texts:
-        if t.get_text():t.set_fontsize(15.5)
-energy.set_title(energy.get_title(loc='left'),loc='left',fontsize=16,pad=10)
+xlabel,xticks=ucb.get_xlabel(),ucb.get_xticks()
+ucb.remove()                       # the acquisition scores are shown in panel b
+energy.set_position([77/462,1-(45+305)/403,373/462,305/403])
+energy.set_xticks(xticks)
+energy.xaxis.set_major_formatter(FormatStrFormatter('%g'))
+energy.tick_params(labelsize=18,labelbottom=True)
+energy.set_xlabel(xlabel,fontsize=18.5,labelpad=8.5)
+energy.yaxis.label.set_size(18.5)
+for t in energy.texts:
+    if t.get_text():t.set_fontsize(15.5)
+energy.set_title(energy.get_title(loc='left').split('  ·')[0],loc='left',fontsize=16,pad=10)
 energy.set_yticks([-.5,0,.5,1,1.5,2])
-ucb.texts[0].set_position((12,0))
-ucb.xaxis.set_major_formatter(FormatStrFormatter('%g'))
-ucb.xaxis.label.set_size(18.5)
 embed(a,0,462)
 import csv
 import numpy as np
