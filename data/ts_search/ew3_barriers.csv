@@ -5,7 +5,7 @@ I,111,15,converged,0.79433,20,73378,data/ts_search/I/sweeps/EW3/111_n15
 I,111,23,converged,0.79451,22,113884,data/ts_search/I/sweeps/EW3/111_n23
 I,331,9,converged,0.75701,15,13587,data/ts_search/I/sweeps/EW3/331_n9
 I,771,9,converged,0.76097,14,13446,data/ts_search/I/sweeps/EW3/771_n9
-I,991,9,unconverged,,12,12149,data/ts_search/I/sweeps/EW3/991_n9
+I,991,9,converged,0.75632,14,14837,data/ts_search/I/sweeps/EW3/991_n9
 II,111,7,converged,0.51798,7,1752,data/ts_search/II/sweeps/EW3/111_n7
 II,111,9,converged,0.51354,7,2058,data/ts_search/II/sweeps/EW3/111_n9
 II,111,15,converged,0.51538,7,3374,data/ts_search/II/sweeps/EW3/111_n15
