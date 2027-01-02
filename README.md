@@ -2,7 +2,7 @@
 
 [Software · GPL-3.0-only](LICENSE)  |  [Research data · CC BY 4.0](LICENSES/CC-BY-4.0.txt)  |  [Scope](#licensing)
 
-This repository accompanies the KinetSight paper on transition-state searches and geometry optimisation. Figure and table numbers follow the final main text and Supporting Information (SI). File paths below are relative to this directory. The calculations used several installations. Preserve the method, starting geometry and electronic settings when making comparisons.
+This repository accompanies the KinetSight paper on transition-state searches and geometry optimisation. It contains the code, the input and output structures, and the source data for the figures in the main text. File paths below are relative to this directory. The calculations used several installations. Preserve the method, starting geometry and electronic settings when making comparisons.
 
 ## What is included
 
@@ -46,11 +46,11 @@ The numerical results are unchanged. Historical paths and machine names have bee
 
 Each reaction includes uniform, EW10, MLNEB and direct calculations. MLNEB (method ML-NEB in the tables) is the CatLearn ML-NEB reference. The initial and final endpoint files are distinct from the whole band in ML-NEB.traj. For direct CI-NEB use final_band.traj, the last nine structures with endpoint energies restored from separate calculations. The original trajectory records successive bands. Query histories, training sets, inputs and logs accompany the runs. The 28 EW10 runs also have path_history.traj, the surrogate band of every round. gamma_profiles.csv and four-path-data contain the profile and observation data. The uniform training counts including endpoints are 17, 7, 20 and 23. Figure 6 uses EW 10×, including 81 calls for IV at seven images.
 
-The sweeps folders hold the mesh and image-count runs. sweeps/direct holds the direct CI-NEB runs with 7, 15 and 23 images. The seven runs marked Cloud CI in barriers.csv include the full trajectory of successive bands. The others include the log and final band, and their electronic settings are those of the direct folder of the same reaction. The settings of the 23-image run for IV are those of its 15-image run. The 7-image run for IV starts from seed_n7.traj, which make_seed_n7.py resampled from the 15-image band. EW3 holds the 28 runs of the EW 3× series, with inputs, logs, training sets, path histories and final bands. ew3_barriers.csv lists their barriers and call counts. The run for I on the 9×9×1 mesh did not converge and has no final band. IV/sweeps/spring_range holds the uniform, 2×, 3× and 5× runs of Table S13, and the 10× run is IV/sweeps/EW10/111_n7. In both sets the MACE model path in the driver is read from MACE_MODEL_PATH, and the account-specific directory prefix was removed from two warning lines of each log. Searches that did not converge are listed in barriers.csv without a band. These are several direct CI-NEB runs at the Γ point, the CatLearn run for III on the 7×7×1 mesh, and the uniform KinetSight run for IV with 23 images. The uniform run for IV with 15 images had stopped at a time limit and was continued from its 19 stored DFT structures. It converged after 33 DFT calls. The files with continue or continued in the name belong to this last part, and training_set.traj covers the whole search. Its MACE evaluation count is not reported in Table S12. The CatLearn run for I with seven images was repeated with EDIFF = 1e-7, the setting of the other runs for I. The CatLearn runs for I with 15 and 23 images still use EDIFF = 1e-5. The seven-image log ends with an error from the plotting call after the search had converged and its results were saved. I/sweeps/new_endpoint holds EW 3× and EW 10× runs on the 3×3×1 mesh that start from a final state relaxed further, to a maximum force of 0.042 eV Å⁻¹. Their barriers are 0.7597 and 0.7580 eV with 16 and 14 DFT calls. The tables still list the earlier 3×3×1 runs, so that all methods in a row share the same endpoints. charge_density_timing holds the CatLearn timing test of Figure S12a without (off) and with (on) charge-density reuse, including endpoints, evaluated structures and final bands. In the on folder, KPOINTS and the kpts line of run.py are not the original files. The archived copies had been changed to 1×1×1 after the run, and both were restored to the 4×5×1 mesh recorded in the VASP output of that run. EW_Young holds earlier controls, incomplete for III and IV. Do not substitute these for EW10. Each frequency folder contains the geometry, electronic inputs and signed modes.csv extracted from the VASP frequency calculation. Each saddle has one imaginary frequency.
+The sweeps folders hold the mesh and image-count runs. sweeps/direct holds the direct CI-NEB runs with 7, 15 and 23 images. The seven runs marked Cloud CI in barriers.csv include the full trajectory of successive bands. The others include the log and final band, and their electronic settings are those of the direct folder of the same reaction. The settings of the 23-image run for IV are those of its 15-image run. The 7-image run for IV starts from seed_n7.traj, which make_seed_n7.py resampled from the 15-image band. EW3 holds the 28 runs of the EW 3× series, with inputs, logs, training sets, path histories and final bands. ew3_barriers.csv lists their barriers and call counts. The run for I on the 9×9×1 mesh did not converge and has no final band. IV/sweeps/spring_range holds the uniform, 2×, 3× and 5× runs of Table S13, and the 10× run is IV/sweeps/EW10/111_n7. In both sets the MACE model path in the driver is read from MACE_MODEL_PATH, and the account-specific directory prefix was removed from two warning lines of each log. Searches that did not converge are listed in barriers.csv without a band. These are several direct CI-NEB runs at the Γ point, the CatLearn run for III on the 7×7×1 mesh, and the uniform KinetSight run for IV with 23 images. The uniform run for IV with 15 images had stopped at a time limit and was continued from its 19 stored DFT structures. It converged after 33 DFT calls. The files with continue or continued in the name belong to this last part, and training_set.traj covers the whole search. Its MACE evaluation count is not reported in Table S12. The CatLearn run for I with seven images was repeated with EDIFF = 1e-7, the setting of the other runs for I. The CatLearn runs for I with 15 and 23 images still use EDIFF = 1e-5. The seven-image log ends with an error from the plotting call after the search had converged and its results were saved. I/sweeps/new_endpoint holds EW 3× and EW 10× runs on the 3×3×1 mesh that start from a final state relaxed further, to a maximum force of 0.042 eV Å⁻¹. Their barriers are 0.7597 and 0.7580 eV with 16 and 14 DFT calls. The tables still list the earlier 3×3×1 runs, so that all methods in a row share the same endpoints. charge_density_timing holds the CatLearn timing test without (off) and with (on) charge-density reuse, including endpoints, evaluated structures and final bands. In the on folder, KPOINTS and the kpts line of run.py are not the original files. The archived copies had been changed to 1×1×1 after the run, and both were restored to the 4×5×1 mesh recorded in the VASP output of that run. EW_Young holds earlier controls, incomplete for III and IV. Do not substitute these for EW10. Each frequency folder contains the geometry, electronic inputs and signed modes.csv extracted from the VASP frequency calculation. Each saddle has one imaginary frequency.
 
 [mace_only_neb](data/ts_search/mace_only_neb/) contains final.traj, profile.csv and dft_sp/img0 through img8 per reaction. All 36 VASP 6.4.1 single-point E0 values were checked against dft_on_mace_path.csv using the corresponding initial reference. Inputs used ICHARG=2. Follow image order even if projected coordinates reverse. A zero maximum above the initial state on the sampled MACE band does not establish a barrierless DFT reaction.
 
-[charge_density_reuse](data/ts_search/charge_density_reuse/) holds the paired KinetSight searches of Table S14 and Figure S12b. For each reaction, on and off contain result.json and dft_calls.jsonl, with one record per DFT call, together with the final band, training set and path history. run_path.py is the driver.
+[charge_density_reuse](data/ts_search/charge_density_reuse/) holds the paired KinetSight searches of Table S14. For each reaction, on and off contain result.json and dft_calls.jsonl, with one record per DFT call, together with the final band, training set and path history. run_path.py is the driver.
 
 ZSM5 is an earlier test that is not part of the paper.
 
@@ -87,29 +87,9 @@ To redraw a figure, install [requirements.txt](code/requirements.txt), work on a
 
 For Figure 2c, surface/structures.traj holds the 579 DFT structures of reaction I with energies and forces, and model_predictions.csv holds their MACE + GP energies, uncertainties and force residuals. collect_structures.py gathers the structures from data/ts_search/I. predict.py recomputes the predictions with the model in model.py, trained on the 17 structures of the uniform run. It needs mace-torch and MACE_MODEL_PATH. The BoTorch logo in panel a is not distributed and is skipped when absent.
 
-SI scripts are in [figures/SI](figures/SI/). The shared driver is make_figures.py. Its input tables are under source_data and the relevant data folders.
-
-|SI figure|Script or shared driver input|
-|---|---|
-|S1|structures/make_figure.py, local XYZ structures and saved xyzrender tiles|
-|S2|Shared driver, illustrative rollback schematic|
-|S3|Shared driver, peak checks and barrier errors|
-|S4|plot_mace_path_dft.py, DFT energies along MACE bands|
-|S5|Shared driver, direct band traces and conventional acquisitions|
-|S6|fig_queries.py, DFT queries|
-|S7|Shared driver, NiCu acquisition history and candidate scores|
-|S8|Shared driver, barrier sweeps|
-|S9|series_S9.py, ci_ew10x_ew3x_calls_source.csv|
-|S10|Shared driver, spring ablation|
-|S11|Shared driver, RhCu resolution|
-|S12|Shared driver, charge_density_timing (a) and charge_density_reuse (b)|
-|S13|Shared driver, geometry mesh comparison|
-
-**Figure S9 correction.** The uniform NiCu runs converged after restart with 30 DFT calls at seven images and 29 at 23 images, including both endpoints. Restart logs 157391 and 157392 and the training trajectories confirm Table S11. The S9 plotting data replace the earlier NC labels. This correction concerns DFT counts only. The MLP counts for these rows are partial and remain unreported in Table S12.
-
 ## SI tables
 
-Table_S1.csv through Table_S19.csv are plain-text exports of the supplied SI tables. Mathematical formatting is flattened and merged cells may be blank.
+Table_S1.csv through Table_S19.csv are plain-text exports of tables from an earlier version of the Supporting Information (SI). Their numbers, and the table numbers quoted in this README, can differ from the final SI. Mathematical formatting is flattened and merged cells may be blank.
 
 * code/ holds S1 GP parameters, S2 acquisition scores and S15 CG settings.
 * data/ts_search/ holds S3 barriers, S4 peak validation, S5 bare MACE, S6 DFT on MACE paths, S7 vibrations, S8 NiCu rounds, S9 barrier sweeps, S10 mesh calls, S11 image-count calls, S12 model evaluations, S13 spring ablation and S14 charge-density reuse.
@@ -133,6 +113,6 @@ When sharing or adapting the data, credit the creators, retain supplied attribut
 
 ### Other material
 
-Third-party software, notices, logos and third-party content in logs retain their respective terms. The licences above do not cover separately supplied artwork or rendered images, including the structure rendering panels.
+Third-party software, notices, logos and third-party content in logs retain their respective terms. The licences above do not cover separately supplied artwork or rendered images.
 
 The comparison method is the ML-NEB of [Garrido Torres et al.](https://doi.org/10.1103/PhysRevLett.122.156001) as implemented in [CatLearn](https://github.com/SUNCAT-Center/CatLearn) 0.6.2 (GNU GPL v3). Its drivers under data/ts_search import CatLearn, which is not bundled.
