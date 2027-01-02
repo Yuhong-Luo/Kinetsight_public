@@ -40,8 +40,8 @@ images,C-C coupling,KinetSight,15,True,16,data/ts_search/I/sweeps/EW10/111_n15/t
 images,C-C coupling,KinetSight,23,True,17,data/ts_search/I/sweeps/EW10/111_n23/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls
 images,C-C coupling,CatLearn ML-NEB,7,True,67,evaluated_structures.traj,converged_output
 images,C-C coupling,CatLearn ML-NEB,9,True,64,evaluated_structures.traj,converged_output
-images,C-C coupling,CatLearn ML-NEB,15,True,76,evaluated_structures.traj,converged_output
-images,C-C coupling,CatLearn ML-NEB,23,True,87,evaluated_structures.traj,converged_output
+images,C-C coupling,CatLearn ML-NEB,15,True,69,evaluated_structures.traj,converged_output
+images,C-C coupling,CatLearn ML-NEB,23,True,84,evaluated_structures.traj,converged_output
 images,C-C coupling,ASE CI-NEB,9,True,420,60_BFGS_x_7_images,fmax=0.041632
 images,C-C coupling,ASE CI-NEB,7,True,345,69_BFGS_x_5_images,fmax=0.037817
 images,Cu migration,KinetSight,7,True,7,data/ts_search/II/sweeps/EW10/111_n7/training_set.traj,EW-CI-NEB; converged; total training-set DFT calls

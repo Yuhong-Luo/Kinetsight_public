@@ -1,4 +1,4 @@
-"""Drawing helpers for fig_opt_eight_v3.py (and an earlier layout of the band profiles with uniform springs)."""
+"""Drawing helpers for fig_opt_eight_v5.py (and an earlier layout of the band profiles with uniform springs)."""
 from pathlib import Path
 import numpy as np
 from ase.io import Trajectory

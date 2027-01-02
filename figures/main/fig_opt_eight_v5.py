@@ -10,7 +10,7 @@ from fig_profiles_v2 import W, H, frame, palette, highlight, radii
 
 runs = ROOT.parents[1] / 'data/geometry_optimization/mlp_gp_cg_runs'
 cases = ['01','02','03','05','06','13','17','12']
-starts = ['Original start','MACE-preoptimised start']
+starts = ['Original start','MACE-preoptimized start']
 names = ['Graphene\nvacancy','Graphene\nepoxide','SrTiO$_3$\nO vacancy','CsPbBr$_3$\ntilt',
          'CO$_2$ on\nCu(100)','Benzene on\nAg(111)','Thiophene\non MoS$_2$','CH$_3$ + CH\non Cu(111)']
 colors = ['#777777','#7566C7']
@@ -89,14 +89,14 @@ def structures(fig,data,mesh):
 
 def draw(mesh=False):
     stem = 'fig_opt_kmesh' if mesh else 'fig_opt_eight'
-    data = rows(stem+'_v2.csv')
+    data = rows(stem+('_v2.csv' if mesh else '_v5_data.csv'))
     for r in data:
         if not mesh:
             r['absolute_delta'] = Decimal(r['absolute_delta'])*1000
             r['unit'] = 'meV'
         if r['start']!='Original start': r['start']=starts[1]
         if r['method']=='MLP–GP': r['method']='MLP–GP CG'
-    with (ROOT/(stem+'_v3.csv')).open('w',newline='') as f:
+    with (ROOT/(stem+'_v5.csv')).open('w',newline='') as f:
         writer = csv.DictWriter(f,fieldnames=data[0])
         writer.writeheader()
         writer.writerows(data)
@@ -127,20 +127,28 @@ def draw(mesh=False):
         for j,method in enumerate(['VASP-CG','MLP–GP CG']):
             subset = [r for r in data if r['start']==start and r['method']==method]
             vals = [int(r['dft_calls']) for r in subset]
+            hold = [j==0 and r['different_settings']=='pending' for r in subset]
+            for k in np.flatnonzero(hold):
+                vals[k]=0
+                calls.annotate('running',(k-.2,0),xytext=(0,4),textcoords='offset points',rotation=90,ha='center',va='bottom',fontsize=9,color='#c00000')
             bars = calls.bar(x+(j-.5)*.4,vals,width=.36,color=colors[j],edgecolor='#252525',lw=.85,label=method)
-            calls.bar_label(bars,padding=2,fontsize=9)
+            calls.bar_label(bars,labels=['' if h else str(v) for h,v in zip(hold,vals)],padding=2,fontsize=9)
         calls.legend(loc='lower center',bbox_to_anchor=(.5,1.105),borderaxespad=0,ncol=2,frameon=False,
                      handlelength=1.15,handletextpad=.45,columnspacing=1.5,fontsize=9.5)
         energy.set_xlabel('K-point mesh' if mesh else 'System',fontsize=10,labelpad=2)
         energy.set_ylabel('|ΔE| (meV)',fontsize=10,labelpad=2)
-        energy.set_yticks([0,1,2,3,4] if mesh else [0,50,100,150])
-        energy.set_ylim(0,4.05 if mesh else 180)
+        energy.set_yticks([0,1,2,3,4] if mesh else [0,3,6,9,12])
+        energy.set_ylim(0,4.05 if mesh else 12)
         vals = [float(r['absolute_delta']) for r in subset]
         style = dict(width=.48,color=colors[1],edgecolor='#252525',lw=.85)
-        bars = energy.bar(x,vals,**style)
+        wait = [r['different_settings']=='pending' for r in subset]
+        bars = energy.bar(x,[0 if p else v for p,v in zip(wait,vals)],**style)
         if broken: bars[0].remove()
         for k,(r,v) in enumerate(zip(subset,vals)):
             if broken and k==0: continue
+            if wait[k]:
+                energy.annotate('running',(k,0),xytext=(0,4),textcoords='offset points',rotation=90,ha='center',va='bottom',fontsize=9,color='#c00000')
+                continue
             label = f'{v:.3f}' if mesh else f'{v:.1f}'
             if r['different_settings']=='True': label+='†'
             energy.annotate(label,(k,v),xytext=(0,3),textcoords='offset points',
@@ -159,7 +167,7 @@ def draw(mesh=False):
                 for p in [0,1]:
                     ax.plot(p,y,marker=[(-1,-.65),(1,.65)],ms=6,mew=.9,color='#262626',transform=ax.transAxes,clip_on=False)
     for ext in ('png','pdf','svg'):
-        fig.savefig(ROOT/f'{stem}_v3.{ext}',dpi=600)
+        fig.savefig(ROOT/f'{stem}_v5.{ext}',dpi=600)
     plt.close(fig)
 
 
